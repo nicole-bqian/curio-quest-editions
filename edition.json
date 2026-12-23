@@ -1,0 +1,335 @@
+{
+ "format": 1,
+ "edition": "2026-12-23",
+ "trivia": {
+  "q": "Counting all its territories, which country has the most time zones?",
+  "options": [
+   "France",
+   "Russia",
+   "China"
+  ],
+  "answer": 0,
+  "why": "France uses 12, thanks to islands and territories from the Caribbean to the Pacific. Russia has 11. China is about as wide as the mainland United States but uses just one!"
+ },
+ "joke": {
+  "setup": "Why can't your nose be 12 inches long?",
+  "punchline": "Because then it would be a foot! 👃"
+ },
+ "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
+ "words": {
+  "1": [
+   {
+    "word": "predict",
+    "say": "prih-DIKT",
+    "part": "verb",
+    "meaning": "To say what you think will happen before it does.",
+    "example": "Dark clouds helped us predict the storm.",
+    "origin": "Latin prae (before) + dicere (to say).",
+    "synonym": "forecast, foretell",
+    "antonym": "look back, recall"
+   },
+   {
+    "word": "vanish",
+    "say": "VAN-ish",
+    "part": "verb",
+    "meaning": "To disappear suddenly.",
+    "example": "The rabbit seemed to vanish into the bushes.",
+    "origin": "Latin evanescere (to fade away).",
+    "synonym": "disappear, fade",
+    "antonym": "appear, emerge"
+   },
+   {
+    "word": "courageous",
+    "say": "kuh-RAY-juhs",
+    "part": "adjective",
+    "meaning": "Brave, even when you feel afraid.",
+    "example": "It was courageous to speak up for a friend.",
+    "origin": "Latin cor (heart).",
+    "synonym": "brave, bold",
+    "antonym": "cowardly, timid"
+   }
+  ],
+  "2": [
+   {
+    "word": "resilient",
+    "say": "rih-ZIL-yuhnt",
+    "part": "adjective",
+    "meaning": "Able to recover quickly after something difficult.",
+    "example": "The resilient team lost its first game and came back stronger.",
+    "origin": "Latin resilire (to leap back).",
+    "synonym": "tough, adaptable",
+    "antonym": "fragile, brittle"
+   },
+   {
+    "word": "novice",
+    "say": "NOV-is",
+    "part": "noun",
+    "meaning": "A person who is new to something and still learning.",
+    "example": "Even as a novice, she could play a simple melody.",
+    "origin": "Latin novus (new).",
+    "synonym": "beginner, newcomer",
+    "antonym": "expert, veteran"
+   },
+   {
+    "word": "skeptical",
+    "say": "SKEP-tih-kuhl",
+    "part": "adjective",
+    "meaning": "Having doubts; wanting proof before believing.",
+    "example": "I was skeptical of the ad's promise, so I checked the facts.",
+    "origin": "Greek skeptesthai (to look at, consider).",
+    "synonym": "doubtful, questioning",
+    "antonym": "trusting, convinced"
+   }
+  ],
+  "3": [
+   {
+    "word": "succinct",
+    "say": "suhk-SINGKT",
+    "part": "adjective",
+    "meaning": "Expressed clearly in very few words.",
+    "example": "Her succinct summary fit on one index card.",
+    "origin": "Latin succingere (to tuck up, as with a belt).",
+    "synonym": "concise, brief",
+    "antonym": "wordy, rambling"
+   },
+   {
+    "word": "mitigate",
+    "say": "MIT-ih-gayt",
+    "part": "verb",
+    "meaning": "To make something less severe or harmful.",
+    "example": "Planting trees can mitigate the heat in a city.",
+    "origin": "Latin mitis (soft, mild).",
+    "synonym": "lessen, ease",
+    "antonym": "worsen, intensify"
+   },
+   {
+    "word": "anomaly",
+    "say": "uh-NOM-uh-lee",
+    "part": "noun",
+    "meaning": "Something that does not fit the usual pattern.",
+    "example": "One strange reading was an anomaly, so they ran the test again.",
+    "origin": "Greek an (not) + homalos (even).",
+    "synonym": "irregularity, exception",
+    "antonym": "norm, regularity"
+   }
+  ],
+  "4": [
+   {
+    "word": "esoteric",
+    "say": "es-uh-TAIR-ik",
+    "part": "adjective",
+    "meaning": "Understood by only a small group with special knowledge.",
+    "example": "The professor's talk was full of esoteric terms.",
+    "origin": "Greek esoterikos (inner).",
+    "synonym": "obscure, specialized",
+    "antonym": "common, familiar"
+   },
+   {
+    "word": "capricious",
+    "say": "kuh-PRISH-uhs",
+    "part": "adjective",
+    "meaning": "Changing suddenly and without a clear reason.",
+    "example": "Capricious winds kept turning the sailboat around.",
+    "origin": "Italian capriccio (a sudden start).",
+    "synonym": "unpredictable, fickle",
+    "antonym": "steady, constant"
+   },
+   {
+    "word": "quintessential",
+    "say": "kwin-tuh-SEN-shuhl",
+    "part": "adjective",
+    "meaning": "Being the most perfect or typical example of something.",
+    "example": "For many people, a snowman is the quintessential sign of winter.",
+    "origin": "Latin quinta essentia (fifth essence).",
+    "synonym": "classic, ultimate",
+    "antonym": "atypical, unusual"
+   }
+  ]
+ },
+ "tracks": {
+  "e": {
+   "facts": [
+    {
+     "q": "Why does ice float on water?",
+     "options": [
+      "Ice is colder than water",
+      "Water spreads out and gets less dense when it freezes",
+      "Air pushes the ice upward"
+     ],
+     "answer": 1,
+     "why": "Most liquids shrink when they freeze, but water expands by about 9 percent as its molecules lock into an open pattern. The same amount of water takes up more space, so ice floats. That is why lakes freeze from the top down, and fish can survive below."
+    },
+    {
+     "q": "Under all that fur, what color is a polar bear's skin?",
+     "options": [
+      "Pink",
+      "White",
+      "Black"
+     ],
+     "answer": 2,
+     "why": "The skin is black, and the hairs have no white coloring in them at all! They are see-through and scatter light, which makes the bear look white, much like snow does."
+    },
+    {
+     "q": "🏛️ History: The Rosetta Stone helped scholars learn to read which kind of writing?",
+     "options": [
+      "Egyptian hieroglyphs",
+      "Viking runes",
+      "Maya glyphs"
+     ],
+     "answer": 0,
+     "why": "The stone was found in Egypt in 1799. It carries the same message in three scripts, including ancient Greek, which scholars could already read. Jean-François Champollion used clues like these to crack hieroglyphs in 1822."
+    }
+   ],
+   "news": [
+    {
+     "title": "🚀 Both halves of a giant rocket are caught",
+     "date": "Dec 22",
+     "source": "SpacePolicyOnline",
+     "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+     "text": "SpaceX launched its Starship rocket from Texas on Monday. About six and a half minutes later, the bottom half flew back, and giant mechanical arms on the launch tower caught it. The top half circled Earth for almost a day. On Tuesday, the same tower caught that part too! No one was on board.",
+     "why": "It is the first time both main parts of a rocket that reached orbit came back whole. Reusing rockets, like reusing airplanes, could make space trips cheaper.",
+     "question": "What would you send into space if launches cost much less?"
+    },
+    {
+     "title": "🦕 A rare armored dinosaur skull goes on display",
+     "date": "Dec 17",
+     "source": "Smithsonian",
+     "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2026/12/17/ankylosaurus-the-smithsonians-newest-dinosaur-fossil-is-a-scientific-present-paleontologists-cant-wait-to-unwrap/",
+     "text": "The Smithsonian's natural history museum in Washington, D.C., is showing a new Ankylosaurus skull through January 3. It is only the fourth ever found! Ankylosaurus was a plant eater with bony armor and a tail club. It lived about 67 million years ago, alongside T. rex. A fossil hunter dug up the skull in Montana in 2024.",
+     "why": "Scientists will use CT scans to see inside the skull. They hope to learn about its twisting nose passages, which may have helped moisten the air it breathed.",
+     "question": "What question would you ask if you could scan the inside of a dinosaur's skull?"
+    },
+    {
+     "title": "🌊 What is El Niño?",
+     "date": "Dec 10",
+     "source": "SnowBrains, reporting NOAA's update",
+     "url": "https://snowbrains.com/noaa-el-nino-update-december-2026/",
+     "text": "El Niño is a natural pattern in which surface water in the tropical Pacific Ocean becomes warmer than usual. It comes back every few years. That warm water shifts winds and storms, so it can change weather far away. A very strong El Niño is happening now, and U.S. forecasters expect it to peak in the next month or two, then fade in spring.",
+     "why": "El Niño can tilt the odds toward rain in some places and dry weather in others. Knowing it is coming helps farmers and cities get ready.",
+     "question": "How could warm water in one ocean change the weather where you live?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What was new about this week's Starship flight?",
+     "options": [
+      "It landed on the Moon",
+      "It carried astronauts",
+      "Both main parts were caught"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Ice floats because it is...",
+     "options": [
+      "less dense than water",
+      "heavier than water",
+      "full of salt"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "El Niño starts with unusually warm water in the...",
+     "options": [
+      "Arctic Ocean",
+      "Pacific Ocean",
+      "Atlantic Ocean"
+     ],
+     "answer": 1
+    }
+   ]
+  },
+  "c": {
+   "facts": [
+    {
+     "q": "How many different orders can a deck of 52 cards be shuffled into?",
+     "options": [
+      "About 2,700",
+      "About 8 billion, one per person on Earth",
+      "More than the number of atoms in Earth"
+     ],
+     "answer": 2,
+     "why": "There are 52 choices for the first card, 51 for the second, and so on. Multiply them all and you get 52 factorial, about 8 followed by 67 zeros. Earth has roughly 1 followed by 50 zeros atoms. A well-shuffled deck is almost surely in an order nobody has ever seen."
+    },
+    {
+     "q": "If the Sun suddenly vanished, when would Earth's orbit start to change?",
+     "options": [
+      "Immediately",
+      "About 8 minutes later",
+      "About a year later"
+     ],
+     "answer": 1,
+     "why": "Changes in gravity travel at the speed of light, just as sunlight does, and light needs a little over 8 minutes to get here. Until then, Earth would keep curving around a Sun that was already gone. Einstein's general relativity predicts this, and measurements of gravitational waves agree."
+    },
+    {
+     "q": "🏛️ Civics: If no presidential candidate wins a majority of electoral votes, who chooses the president?",
+     "options": [
+      "The Supreme Court",
+      "The House of Representatives",
+      "The state governors"
+     ],
+     "answer": 1,
+     "why": "The House picks, but with a twist: each state's delegation gets a single vote, whatever its size. The House has decided two elections this way, those of 1800 (Thomas Jefferson) and 1824 (John Quincy Adams)."
+    }
+   ],
+   "news": [
+    {
+     "title": "🚀 Both halves of a giant rocket are caught",
+     "date": "Dec 22",
+     "source": "SpacePolicyOnline",
+     "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+     "text": "SpaceX has recovered both stages of a rocket that reached orbit, a first. Starship lifted off from Texas on Monday, and the launch tower's arms caught its booster about six and a half minutes later. The upper stage released 24 satellites, spent over 21 hours in orbit, survived the heat of reentry, and was caught by the same tower on Tuesday. Partly reusable rockets, such as Falcon 9, throw away their upper stage every time.",
+     "why": "Full reuse could cut launch costs, though that depends on how much repair each flight needs. NASA's Moon lander plans also need refueling in orbit, which has not yet been shown to work with these supercold fuels.",
+     "question": "What evidence would convince you that reusing a rocket is really cheaper than building a new one?"
+    },
+    {
+     "title": "🦠 A computer that runs on living bacteria",
+     "date": "Dec 21",
+     "source": "ScienceDaily / McGill University",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+     "text": "A team led by McGill University in Canada built a computer from microscopic channels and living bacteria. The channels form a maze that represents a math problem, and each route is a possible answer. As the bacteria swim and multiply, they explore many routes at once, while software watches to see which routes meet the rules. Each bacterium is far slower than a chip; the power comes from having so many.",
+     "why": "Some problems have so many possible answers that checking them one at a time takes too long. This is an early design meant to work beside ordinary computers, not replace them.",
+     "question": "What other problems could be solved by many slow workers better than by one fast one?"
+    },
+    {
+     "title": "🛡️ What is the ozone hole?",
+     "date": "Hole closed Dec 5",
+     "source": "World Meteorological Organization",
+     "url": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes",
+     "text": "Ozone is a form of oxygen high in the atmosphere that absorbs much of the Sun's ultraviolet light. The “hole” is a region over Antarctica where that layer thins each southern spring, because chlorine from old human-made chemicals destroys ozone in extreme cold. This year's hole peaked at about 27 million square km, larger than North America. A strong, cold polar vortex let it grow, and it closed on December 5.",
+     "why": "Under a 1987 treaty, the Montreal Protocol, about 99% of those chemicals have been phased out. Scientists say one big year is natural variation, and they expect full recovery over Antarctica in the 2060s.",
+     "question": "Why might countries have managed to agree on this problem when others are harder to solve together?"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where does the bacteria computer get its power?",
+     "options": [
+      "Each cell is faster than a chip",
+      "It uses quantum physics",
+      "Many cells explore routes at once"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Why did the 2026 ozone hole grow so large?",
+     "options": [
+      "A strong, cold polar vortex",
+      "A volcano in Antarctica",
+      "The treaty was cancelled"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "In a House vote for president, each state gets...",
+     "options": [
+      "one vote per member",
+      "one vote",
+      "two votes"
+     ],
+     "answer": 1
+    }
+   ]
+  }
+ }
+}

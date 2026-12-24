@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-23",
+ "edition": "2026-12-24",
  "trivia": {
-  "q": "Counting all its territories, which country has the most time zones?",
+  "q": "Which letter does not appear in the name of any U.S. state?",
   "options": [
-   "France",
-   "Russia",
-   "China"
+   "J",
+   "Q",
+   "Z"
   ],
-  "answer": 0,
-  "why": "France uses 12, thanks to islands and territories from the Caribbean to the Pacific. Russia has 11. China is about as wide as the mainland United States but uses just one!"
+  "answer": 1,
+  "why": "Q is the only letter missing from all 50 names. J appears just once, in New Jersey, and so does Z, in Arizona."
  },
  "joke": {
-  "setup": "Why can't your nose be 12 inches long?",
-  "punchline": "Because then it would be a foot! 👃"
+  "setup": "What do you get when you cross a snowman with a vampire?",
+  "punchline": "Frostbite! ⛄"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "predict",
-    "say": "prih-DIKT",
+    "word": "hesitate",
+    "say": "HEZ-ih-tayt",
     "part": "verb",
-    "meaning": "To say what you think will happen before it does.",
-    "example": "Dark clouds helped us predict the storm.",
-    "origin": "Latin prae (before) + dicere (to say).",
-    "synonym": "forecast, foretell",
-    "antonym": "look back, recall"
+    "meaning": "To pause before doing something because you are unsure.",
+    "example": "Do not hesitate to ask a question.",
+    "origin": "Latin haesitare (to stick fast).",
+    "synonym": "pause, waver",
+    "antonym": "rush, charge ahead"
    },
    {
-    "word": "vanish",
-    "say": "VAN-ish",
-    "part": "verb",
-    "meaning": "To disappear suddenly.",
-    "example": "The rabbit seemed to vanish into the bushes.",
-    "origin": "Latin evanescere (to fade away).",
-    "synonym": "disappear, fade",
-    "antonym": "appear, emerge"
-   },
-   {
-    "word": "courageous",
-    "say": "kuh-RAY-juhs",
+    "word": "generous",
+    "say": "JEN-er-uhs",
     "part": "adjective",
-    "meaning": "Brave, even when you feel afraid.",
-    "example": "It was courageous to speak up for a friend.",
-    "origin": "Latin cor (heart).",
-    "synonym": "brave, bold",
-    "antonym": "cowardly, timid"
+    "meaning": "Happy to give and share with others.",
+    "example": "A generous neighbor shared her garden tomatoes.",
+    "origin": "Latin generosus (noble).",
+    "synonym": "giving, unselfish",
+    "antonym": "selfish, stingy"
+   },
+   {
+    "word": "ordinary",
+    "say": "OR-duh-nair-ee",
+    "part": "adjective",
+    "meaning": "Normal; not special or unusual.",
+    "example": "It began as an ordinary day at school.",
+    "origin": "Latin ordo (order).",
+    "synonym": "usual, normal",
+    "antonym": "extraordinary, unusual"
    }
   ],
   "2": [
    {
-    "word": "resilient",
-    "say": "rih-ZIL-yuhnt",
-    "part": "adjective",
-    "meaning": "Able to recover quickly after something difficult.",
-    "example": "The resilient team lost its first game and came back stronger.",
-    "origin": "Latin resilire (to leap back).",
-    "synonym": "tough, adaptable",
-    "antonym": "fragile, brittle"
+    "word": "anticipate",
+    "say": "an-TIS-uh-payt",
+    "part": "verb",
+    "meaning": "To expect something and get ready for it.",
+    "example": "We anticipated a crowd, so we arrived early.",
+    "origin": "Latin ante (before) + capere (to take).",
+    "synonym": "expect, foresee",
+    "antonym": "be surprised by, overlook"
    },
    {
-    "word": "novice",
-    "say": "NOV-is",
-    "part": "noun",
-    "meaning": "A person who is new to something and still learning.",
-    "example": "Even as a novice, she could play a simple melody.",
-    "origin": "Latin novus (new).",
-    "synonym": "beginner, newcomer",
-    "antonym": "expert, veteran"
+    "word": "versatile",
+    "say": "VUR-suh-tuhl",
+    "part": "adjective",
+    "meaning": "Able to do many different things or be used in many ways.",
+    "example": "A versatile musician can play jazz, folk and classical.",
+    "origin": "Latin versare (to turn often).",
+    "synonym": "adaptable, flexible",
+    "antonym": "limited, inflexible"
    },
    {
-    "word": "skeptical",
-    "say": "SKEP-tih-kuhl",
-    "part": "adjective",
-    "meaning": "Having doubts; wanting proof before believing.",
-    "example": "I was skeptical of the ad's promise, so I checked the facts.",
-    "origin": "Greek skeptesthai (to look at, consider).",
-    "synonym": "doubtful, questioning",
-    "antonym": "trusting, convinced"
+    "word": "diminish",
+    "say": "dih-MIN-ish",
+    "part": "verb",
+    "meaning": "To become or make smaller, weaker or less.",
+    "example": "The noise diminished as the parade moved away.",
+    "origin": "Latin minuere (to lessen).",
+    "synonym": "decrease, shrink",
+    "antonym": "increase, grow"
    }
   ],
   "3": [
    {
-    "word": "succinct",
-    "say": "suhk-SINGKT",
-    "part": "adjective",
-    "meaning": "Expressed clearly in very few words.",
-    "example": "Her succinct summary fit on one index card.",
-    "origin": "Latin succingere (to tuck up, as with a belt).",
-    "synonym": "concise, brief",
-    "antonym": "wordy, rambling"
-   },
-   {
-    "word": "mitigate",
-    "say": "MIT-ih-gayt",
-    "part": "verb",
-    "meaning": "To make something less severe or harmful.",
-    "example": "Planting trees can mitigate the heat in a city.",
-    "origin": "Latin mitis (soft, mild).",
-    "synonym": "lessen, ease",
-    "antonym": "worsen, intensify"
-   },
-   {
-    "word": "anomaly",
-    "say": "uh-NOM-uh-lee",
+    "word": "paradox",
+    "say": "PAIR-uh-doks",
     "part": "noun",
-    "meaning": "Something that does not fit the usual pattern.",
-    "example": "One strange reading was an anomaly, so they ran the test again.",
-    "origin": "Greek an (not) + homalos (even).",
-    "synonym": "irregularity, exception",
-    "antonym": "norm, regularity"
+    "meaning": "A statement or situation that seems to contradict itself but may still be true.",
+    "example": "It is a paradox that resting more can help you get more done.",
+    "origin": "Greek para (contrary to) + doxa (opinion).",
+    "synonym": "contradiction, puzzle",
+    "antonym": "certainty, truism"
+   },
+   {
+    "word": "pervasive",
+    "say": "per-VAY-siv",
+    "part": "adjective",
+    "meaning": "Spreading through every part of something.",
+    "example": "The pervasive smell of cinnamon filled the whole house.",
+    "origin": "Latin per (through) + vadere (to go).",
+    "synonym": "widespread, prevalent",
+    "antonym": "rare, contained"
+   },
+   {
+    "word": "concede",
+    "say": "kuhn-SEED",
+    "part": "verb",
+    "meaning": "To admit that something is true, or to accept defeat, often unwillingly.",
+    "example": "He conceded that her chess strategy was better.",
+    "origin": "Latin concedere (to yield).",
+    "synonym": "admit, yield",
+    "antonym": "deny, dispute"
    }
   ],
   "4": [
    {
-    "word": "esoteric",
-    "say": "es-uh-TAIR-ik",
+    "word": "ineffable",
+    "say": "in-EF-uh-buhl",
     "part": "adjective",
-    "meaning": "Understood by only a small group with special knowledge.",
-    "example": "The professor's talk was full of esoteric terms.",
-    "origin": "Greek esoterikos (inner).",
-    "synonym": "obscure, specialized",
-    "antonym": "common, familiar"
+    "meaning": "Too great or beautiful to be put into words.",
+    "example": "The view from the summit filled them with ineffable joy.",
+    "origin": "Latin in (not) + effari (to speak out).",
+    "synonym": "indescribable, inexpressible",
+    "antonym": "describable, expressible"
    },
    {
-    "word": "capricious",
-    "say": "kuh-PRISH-uhs",
+    "word": "recalcitrant",
+    "say": "rih-KAL-sih-truhnt",
     "part": "adjective",
-    "meaning": "Changing suddenly and without a clear reason.",
-    "example": "Capricious winds kept turning the sailboat around.",
-    "origin": "Italian capriccio (a sudden start).",
-    "synonym": "unpredictable, fickle",
-    "antonym": "steady, constant"
+    "meaning": "Stubbornly refusing to obey or cooperate.",
+    "example": "The recalcitrant mule would not take another step.",
+    "origin": "Latin recalcitrare (to kick back).",
+    "synonym": "defiant, unruly",
+    "antonym": "obedient, cooperative"
    },
    {
-    "word": "quintessential",
-    "say": "kwin-tuh-SEN-shuhl",
-    "part": "adjective",
-    "meaning": "Being the most perfect or typical example of something.",
-    "example": "For many people, a snowman is the quintessential sign of winter.",
-    "origin": "Latin quinta essentia (fifth essence).",
-    "synonym": "classic, ultimate",
-    "antonym": "atypical, unusual"
+    "word": "sycophant",
+    "say": "SIK-uh-fuhnt",
+    "part": "noun",
+    "meaning": "A person who flatters powerful people to gain favor.",
+    "example": "The king trusted honest advisers more than any sycophant.",
+    "origin": "Greek sykophantes (accuser).",
+    "synonym": "flatterer, toady",
+    "antonym": "critic, straight talker"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "Why does ice float on water?",
+     "q": "Why do snowflakes have six sides or six arms?",
      "options": [
-      "Ice is colder than water",
-      "Water spreads out and gets less dense when it freezes",
-      "Air pushes the ice upward"
+      "Wind carves them into that shape",
+      "Water molecules link up in six-sided patterns as they freeze",
+      "They start as six drops stuck together"
      ],
      "answer": 1,
-     "why": "Most liquids shrink when they freeze, but water expands by about 9 percent as its molecules lock into an open pattern. The same amount of water takes up more space, so ice floats. That is why lakes freeze from the top down, and fish can survive below."
+     "why": "When water freezes, its molecules lock into a pattern of hexagons. A growing ice crystal keeps that six-way shape. Each flake falls through its own mix of temperature and moisture, so the details of its arms come out different."
     },
     {
-     "q": "Under all that fur, what color is a polar bear's skin?",
+     "q": "How does a honeybee tell its hive where to find flowers?",
      "options": [
-      "Pink",
-      "White",
-      "Black"
+      "It leaves a trail of pollen",
+      "It hums a special note",
+      "It does a waggle dance"
      ],
      "answer": 2,
-     "why": "The skin is black, and the hairs have no white coloring in them at all! They are see-through and scatter light, which makes the bear look white, much like snow does."
+     "why": "The bee waggles in a straight line, then circles back and repeats. The angle of the line shows the direction compared with the Sun, and a longer waggle means the flowers are farther away. It is a map made of movement!"
     },
     {
-     "q": "🏛️ History: The Rosetta Stone helped scholars learn to read which kind of writing?",
+     "q": "🏛️ History: On December 24, 1968, what did the three Apollo 8 astronauts become the first people to do?",
      "options": [
-      "Egyptian hieroglyphs",
-      "Viking runes",
-      "Maya glyphs"
+      "Orbit the Moon",
+      "Walk on the Moon",
+      "Live on a space station"
      ],
      "answer": 0,
-     "why": "The stone was found in Egypt in 1799. It carries the same message in three scripts, including ancient Greek, which scholars could already read. Jean-François Champollion used clues like these to crack hieroglyphs in 1822."
+     "why": "Frank Borman, Jim Lovell and Bill Anders circled the Moon ten times. That day Anders took “Earthrise,” a famous photo of our blue planet rising over the gray Moon. The first Moon landing came seven months later."
     }
    ],
    "news": [
     {
-     "title": "🚀 Both halves of a giant rocket are caught",
-     "date": "Dec 22",
-     "source": "SpacePolicyOnline",
-     "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
-     "text": "SpaceX launched its Starship rocket from Texas on Monday. About six and a half minutes later, the bottom half flew back, and giant mechanical arms on the launch tower caught it. The top half circled Earth for almost a day. On Tuesday, the same tower caught that part too! No one was on board.",
-     "why": "It is the first time both main parts of a rocket that reached orbit came back whole. Reusing rockets, like reusing airplanes, could make space trips cheaper.",
-     "question": "What would you send into space if launches cost much less?"
+     "title": "🪵 Scientists turn wood into a see-through film",
+     "date": "Dec 23",
+     "source": "ScienceDaily / Linköping University",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+     "text": "Researchers in Sweden have turned balsa wood into a clear, bendy film. They used chemical baths to remove the parts that make wood stiff and brown. What was left was cellulose, the tough fiber in plants, which packed itself tightly together. For its weight, the film is about as strong as aluminum!",
+     "why": "Trees can be regrown, so materials like this might one day replace some plastics. It is still a lab experiment, and the team needs a simpler, greener way to make a lot of it.",
+     "question": "What would you make out of bendy, see-through wood?"
     },
     {
-     "title": "🦕 A rare armored dinosaur skull goes on display",
+     "title": "🦎 1,000 iguanas return to the wild",
+     "date": "Dec 2",
+     "source": "Mongabay",
+     "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+     "text": "People once thought the Jamaican rock iguana was extinct. Then, in 1990, a small group was found in a dry forest. Since that time, a rescue team has raised baby iguanas at a zoo until they are big enough to protect themselves, then set them free. The total has now passed 1,000! For the latest release, helpers took a boat and hiked for two hours.",
+     "why": "These iguanas spread seeds, which helps the forest grow. The species is still in danger from habitat loss and hunters such as mongooses, cats and dogs.",
+     "question": "Is it better to spend money saving one rare animal, or protecting a whole forest? Could one do both?"
+    },
+    {
+     "title": "📡 What is NORAD?",
      "date": "Dec 17",
-     "source": "Smithsonian",
-     "url": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2026/12/17/ankylosaurus-the-smithsonians-newest-dinosaur-fossil-is-a-scientific-present-paleontologists-cant-wait-to-unwrap/",
-     "text": "The Smithsonian's natural history museum in Washington, D.C., is showing a new Ankylosaurus skull through January 3. It is only the fourth ever found! Ankylosaurus was a plant eater with bony armor and a tail club. It lived about 67 million years ago, alongside T. rex. A fossil hunter dug up the skull in Montana in 2024.",
-     "why": "Scientists will use CT scans to see inside the skull. They hope to learn about its twisting nose passages, which may have helped moisten the air it breathed.",
-     "question": "What question would you ask if you could scan the inside of a dinosaur's skull?"
-    },
-    {
-     "title": "🌊 What is El Niño?",
-     "date": "Dec 10",
-     "source": "SnowBrains, reporting NOAA's update",
-     "url": "https://snowbrains.com/noaa-el-nino-update-december-2026/",
-     "text": "El Niño is a natural pattern in which surface water in the tropical Pacific Ocean becomes warmer than usual. It comes back every few years. That warm water shifts winds and storms, so it can change weather far away. A very strong El Niño is happening now, and U.S. forecasters expect it to peak in the next month or two, then fade in spring.",
-     "why": "El Niño can tilt the odds toward rain in some places and dry weather in others. Knowing it is coming helps farmers and cities get ready.",
-     "question": "How could warm water in one ocean change the weather where you live?"
+     "source": "Earth.com",
+     "url": "https://www.earth.com/lifestyle/norad-tracks-santa-1955-harry-shoup-wrong-number/",
+     "text": "NORAD is the North American Aerospace Defense Command. The United States and Canada run it together. It uses radar, satellites and jets to watch the sky for aircraft, missiles and space launches. Every December 24, it also tracks Santa! That began in 1955, when a child who wanted to call Santa reached a military command center by mistake. The colonel who answered played along.",
+     "why": "Two countries share one job here, so each can warn the other quickly. And one kind answer to a wrong number became a tradition of more than 70 years.",
+     "question": "What small, kind act could turn into a tradition at your school?"
     }
    ],
    "quiz": [
     {
-     "q": "What was new about this week's Starship flight?",
+     "q": "What pattern do water molecules form when they freeze?",
      "options": [
-      "It landed on the Moon",
-      "It carried astronauts",
-      "Both main parts were caught"
+      "Squares",
+      "Triangles",
+      "Hexagons"
      ],
      "answer": 2
     },
     {
-     "q": "Ice floats because it is...",
+     "q": "Why does the iguana team raise babies at a zoo first?",
      "options": [
-      "less dense than water",
-      "heavier than water",
-      "full of salt"
+      "So they grow big enough to protect themselves",
+      "So they learn tricks",
+      "So visitors can take them home"
      ],
      "answer": 0
     },
     {
-     "q": "El Niño starts with unusually warm water in the...",
+     "q": "Which two countries run NORAD together?",
      "options": [
-      "Arctic Ocean",
-      "Pacific Ocean",
-      "Atlantic Ocean"
+      "Mexico and the United States",
+      "The United States and Canada",
+      "Canada and France"
      ],
      "answer": 1
     }
@@ -242,90 +242,90 @@
   "c": {
    "facts": [
     {
-     "q": "How many different orders can a deck of 52 cards be shuffled into?",
+     "q": "Why does spreading salt help clear ice from roads?",
      "options": [
-      "About 2,700",
-      "About 8 billion, one per person on Earth",
-      "More than the number of atoms in Earth"
+      "Salt is warm",
+      "Salt lowers water's freezing point",
+      "Salt absorbs sunlight"
+     ],
+     "answer": 1,
+     "why": "Dissolved salt gets in the way of water molecules locking into ice, so the mixture stays liquid below 32°F (0°C). There is a limit: ordinary road salt works poorly below about 15°F, so crews may switch to other salts, such as calcium chloride."
+    },
+    {
+     "q": "How many people must be in a room for a better than 50% chance that two share a birthday?",
+     "options": [
+      "23",
+      "100",
+      "183"
+     ],
+     "answer": 0,
+     "why": "It feels too small, but what matters is the number of pairs, not people. With 23 people there are 253 possible pairs, and each is a chance for a match. The probability works out to about 50.7%. This is known as the birthday problem."
+    },
+    {
+     "q": "🏛️ History: What was strange about the Battle of New Orleans in January 1815?",
+     "options": [
+      "Neither side had weapons",
+      "It was fought entirely at sea",
+      "Negotiators had already signed a peace treaty"
      ],
      "answer": 2,
-     "why": "There are 52 choices for the first card, 51 for the second, and so on. Multiply them all and you get 52 factorial, about 8 followed by 67 zeros. Earth has roughly 1 followed by 50 zeros atoms. A well-shuffled deck is almost surely in an order nobody has ever seen."
-    },
-    {
-     "q": "If the Sun suddenly vanished, when would Earth's orbit start to change?",
-     "options": [
-      "Immediately",
-      "About 8 minutes later",
-      "About a year later"
-     ],
-     "answer": 1,
-     "why": "Changes in gravity travel at the speed of light, just as sunlight does, and light needs a little over 8 minutes to get here. Until then, Earth would keep curving around a Sun that was already gone. Einstein's general relativity predicts this, and measurements of gravitational waves agree."
-    },
-    {
-     "q": "🏛️ Civics: If no presidential candidate wins a majority of electoral votes, who chooses the president?",
-     "options": [
-      "The Supreme Court",
-      "The House of Representatives",
-      "The state governors"
-     ],
-     "answer": 1,
-     "why": "The House picks, but with a twist: each state's delegation gets a single vote, whatever its size. The House has decided two elections this way, those of 1800 (Thomas Jefferson) and 1824 (John Quincy Adams)."
+     "why": "American and British negotiators signed the Treaty of Ghent on December 24, 1814, to end the War of 1812. But news crossed the Atlantic by ship, so the armies fought two weeks later without knowing. The treaty took full effect in February, after the U.S. Senate approved it."
     }
    ],
    "news": [
     {
-     "title": "🚀 Both halves of a giant rocket are caught",
-     "date": "Dec 22",
-     "source": "SpacePolicyOnline",
-     "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
-     "text": "SpaceX has recovered both stages of a rocket that reached orbit, a first. Starship lifted off from Texas on Monday, and the launch tower's arms caught its booster about six and a half minutes later. The upper stage released 24 satellites, spent over 21 hours in orbit, survived the heat of reentry, and was caught by the same tower on Tuesday. Partly reusable rockets, such as Falcon 9, throw away their upper stage every time.",
-     "why": "Full reuse could cut launch costs, though that depends on how much repair each flight needs. NASA's Moon lander plans also need refueling in orbit, which has not yet been shown to work with these supercold fuels.",
-     "question": "What evidence would convince you that reusing a rocket is really cheaper than building a new one?"
+     "title": "🛗 A message sent by gravity, using an elevator",
+     "date": "Dec 2",
+     "source": "NewsForKids.net",
+     "url": "https://newsforkids.net/articles/2026/12/02/sending-an-unblockable-message-with-gravity/",
+     "text": "Researchers at the University of Queensland in Australia sent a word through a brick wall 70 cm thick without wires or radio waves. They moved an old elevator so that its 1,800 kg counterweight was either near a sensor or away from it. The sensor, a gravimeter, picked up the tiny change in gravity: one position for 1, the other for 0. Seven letters took seven bits each. The word was GRAVITY, and it took over an hour.",
+     "why": "Walls and metal can block radio, but gravity passes through nearly everything. For now the method is extremely slow and works only at short range.",
+     "question": "When would a slow message that is almost impossible to block be better than a fast one?"
     },
     {
-     "title": "🦠 A computer that runs on living bacteria",
-     "date": "Dec 21",
-     "source": "ScienceDaily / McGill University",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-     "text": "A team led by McGill University in Canada built a computer from microscopic channels and living bacteria. The channels form a maze that represents a math problem, and each route is a possible answer. As the bacteria swim and multiply, they explore many routes at once, while software watches to see which routes meet the rules. Each bacterium is far slower than a chip; the power comes from having so many.",
-     "why": "Some problems have so many possible answers that checking them one at a time takes too long. This is an early design meant to work beside ordinary computers, not replace them.",
-     "question": "What other problems could be solved by many slow workers better than by one fast one?"
+     "title": "🪵 Scientists turn wood into a see-through film",
+     "date": "Dec 23",
+     "source": "ScienceDaily / Linköping University",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+     "text": "A team at Linköping University in Sweden has made balsa wood transparent and flexible using chemistry alone. Chemical baths strip out lignin and hemicellulose, the materials that stiffen wood and glue its fibers together. The remaining cellulose then bonds to itself and becomes dense without being pressed. For its weight, the film's tensile strength is comparable to aluminum's and several times that of nylon.",
+     "why": "Cellulose is renewable and extremely common, so it is a tempting replacement for some plastics. But this is basic research: the process still uses strong chemicals and must become simpler and greener to work at factory scale.",
+     "question": "What should count when we decide whether a new material is truly better for the environment?"
     },
     {
-     "title": "🛡️ What is the ozone hole?",
-     "date": "Hole closed Dec 5",
-     "source": "World Meteorological Organization",
-     "url": "https://wmo.int/media/news/unusually-large-2026-antarctic-ozone-hole-closes",
-     "text": "Ozone is a form of oxygen high in the atmosphere that absorbs much of the Sun's ultraviolet light. The “hole” is a region over Antarctica where that layer thins each southern spring, because chlorine from old human-made chemicals destroys ozone in extreme cold. This year's hole peaked at about 27 million square km, larger than North America. A strong, cold polar vortex let it grow, and it closed on December 5.",
-     "why": "Under a 1987 treaty, the Montreal Protocol, about 99% of those chemicals have been phased out. Scientists say one big year is natural variation, and they expect full recovery over Antarctica in the 2060s.",
-     "question": "Why might countries have managed to agree on this problem when others are harder to solve together?"
+     "title": "🔴 What is a Little Red Dot?",
+     "date": "Dec 23",
+     "source": "ScienceDaily / Kavli IPMU",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+     "text": "Little Red Dots are small, faint, reddish objects that the James Webb Space Telescope keeps finding in the very early universe. Many astronomers suspect they hold growing black holes wrapped in gas, but that is still debated. A team led from the University of Tokyo has reported the most distant one yet. Its light left when the universe was only about 500 million years old, out of 13.8 billion.",
+     "why": "Astronomers struggle to explain how giant black holes grew so quickly after the Big Bang. The dots might be an early growth stage. The team calls its find a promising candidate, not proof.",
+     "question": "How can looking far away also mean looking back in time?"
     }
    ],
    "quiz": [
     {
-     "q": "Where does the bacteria computer get its power?",
+     "q": "In the elevator experiment, what stood for the 1s and 0s?",
      "options": [
-      "Each cell is faster than a chip",
-      "It uses quantum physics",
-      "Many cells explore routes at once"
+      "Flashes of light",
+      "Taps on the wall",
+      "Where the counterweight was"
      ],
      "answer": 2
     },
     {
-     "q": "Why did the 2026 ozone hole grow so large?",
+     "q": "Why does the birthday problem need so few people?",
      "options": [
-      "A strong, cold polar vortex",
-      "A volcano in Antarctica",
-      "The treaty was cancelled"
+      "There are many possible pairs",
+      "Most people are born in summer",
+      "Birthdays repeat every week"
      ],
      "answer": 0
     },
     {
-     "q": "In a House vote for president, each state gets...",
+     "q": "Little Red Dots are thought by many astronomers to contain...",
      "options": [
-      "one vote per member",
-      "one vote",
-      "two votes"
+      "new planets",
+      "growing black holes",
+      "alien signals"
      ],
      "answer": 1
     }

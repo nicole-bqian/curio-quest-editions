@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-24",
+ "edition": "2026-12-25",
  "trivia": {
-  "q": "Which letter does not appear in the name of any U.S. state?",
+  "q": "In the song “The Twelve Days of Christmas,” how many gifts are given in all, counting every repeat?",
   "options": [
-   "J",
-   "Q",
-   "Z"
+   "78",
+   "144",
+   "364"
   ],
-  "answer": 1,
-  "why": "Q is the only letter missing from all 50 names. J appears just once, in New Jersey, and so does Z, in Arizona."
+  "answer": 2,
+  "why": "Day 1 brings 1 gift, day 2 brings 3 (2 + 1), day 3 brings 6, and so on up to 78 on day 12. Add up all twelve days and you get 364, one gift for every day of the year but one!"
  },
  "joke": {
-  "setup": "What do you get when you cross a snowman with a vampire?",
-  "punchline": "Frostbite! ⛄"
+  "setup": "What do you call an elf who sings?",
+  "punchline": "A wrapper! 🎁"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "hesitate",
-    "say": "HEZ-ih-tayt",
+    "word": "fortunate",
+    "say": "FOR-chuh-nit",
+    "part": "adjective",
+    "meaning": "Lucky; having something good happen.",
+    "example": "We were fortunate to get the last two seats.",
+    "origin": "Latin fortuna (luck).",
+    "synonym": "lucky, blessed",
+    "antonym": "unlucky, unfortunate"
+   },
+   {
+    "word": "assist",
+    "say": "uh-SIST",
     "part": "verb",
-    "meaning": "To pause before doing something because you are unsure.",
-    "example": "Do not hesitate to ask a question.",
-    "origin": "Latin haesitare (to stick fast).",
-    "synonym": "pause, waver",
-    "antonym": "rush, charge ahead"
+    "meaning": "To help someone do something.",
+    "example": "A guide assisted the hikers on the steep trail.",
+    "origin": "Latin assistere (to stand by).",
+    "synonym": "help, aid",
+    "antonym": "hinder, block"
    },
    {
-    "word": "generous",
-    "say": "JEN-er-uhs",
+    "word": "complex",
+    "say": "KOM-pleks",
     "part": "adjective",
-    "meaning": "Happy to give and share with others.",
-    "example": "A generous neighbor shared her garden tomatoes.",
-    "origin": "Latin generosus (noble).",
-    "synonym": "giving, unselfish",
-    "antonym": "selfish, stingy"
-   },
-   {
-    "word": "ordinary",
-    "say": "OR-duh-nair-ee",
-    "part": "adjective",
-    "meaning": "Normal; not special or unusual.",
-    "example": "It began as an ordinary day at school.",
-    "origin": "Latin ordo (order).",
-    "synonym": "usual, normal",
-    "antonym": "extraordinary, unusual"
+    "meaning": "Made of many connected parts; not simple.",
+    "example": "A beehive is a complex community.",
+    "origin": "Latin complexus (woven together).",
+    "synonym": "complicated, intricate",
+    "antonym": "simple, plain"
    }
   ],
   "2": [
    {
-    "word": "anticipate",
-    "say": "an-TIS-uh-payt",
+    "word": "meander",
+    "say": "mee-AN-der",
     "part": "verb",
-    "meaning": "To expect something and get ready for it.",
-    "example": "We anticipated a crowd, so we arrived early.",
-    "origin": "Latin ante (before) + capere (to take).",
-    "synonym": "expect, foresee",
-    "antonym": "be surprised by, overlook"
+    "meaning": "To wander along a winding path without hurrying.",
+    "example": "The stream meanders through the valley.",
+    "origin": "Greek Maiandros, a famously winding river.",
+    "synonym": "wander, wind",
+    "antonym": "go straight, rush"
    },
    {
-    "word": "versatile",
-    "say": "VUR-suh-tuhl",
+    "word": "eloquent",
+    "say": "EL-uh-kwuhnt",
     "part": "adjective",
-    "meaning": "Able to do many different things or be used in many ways.",
-    "example": "A versatile musician can play jazz, folk and classical.",
-    "origin": "Latin versare (to turn often).",
-    "synonym": "adaptable, flexible",
-    "antonym": "limited, inflexible"
+    "meaning": "Able to express ideas clearly and powerfully.",
+    "example": "Her eloquent speech made the whole room go quiet.",
+    "origin": "Latin eloqui (to speak out).",
+    "synonym": "expressive, articulate",
+    "antonym": "inarticulate, tongue-tied"
    },
    {
-    "word": "diminish",
-    "say": "dih-MIN-ish",
-    "part": "verb",
-    "meaning": "To become or make smaller, weaker or less.",
-    "example": "The noise diminished as the parade moved away.",
-    "origin": "Latin minuere (to lessen).",
-    "synonym": "decrease, shrink",
-    "antonym": "increase, grow"
+    "word": "inevitable",
+    "say": "in-EV-ih-tuh-buhl",
+    "part": "adjective",
+    "meaning": "Certain to happen; impossible to avoid.",
+    "example": "With so many clouds, rain seemed inevitable.",
+    "origin": "Latin in (not) + evitare (to avoid).",
+    "synonym": "unavoidable, certain",
+    "antonym": "avoidable, preventable"
    }
   ],
   "3": [
    {
-    "word": "paradox",
-    "say": "PAIR-uh-doks",
-    "part": "noun",
-    "meaning": "A statement or situation that seems to contradict itself but may still be true.",
-    "example": "It is a paradox that resting more can help you get more done.",
-    "origin": "Greek para (contrary to) + doxa (opinion).",
-    "synonym": "contradiction, puzzle",
-    "antonym": "certainty, truism"
-   },
-   {
-    "word": "pervasive",
-    "say": "per-VAY-siv",
+    "word": "lucid",
+    "say": "LOO-sid",
     "part": "adjective",
-    "meaning": "Spreading through every part of something.",
-    "example": "The pervasive smell of cinnamon filled the whole house.",
-    "origin": "Latin per (through) + vadere (to go).",
-    "synonym": "widespread, prevalent",
-    "antonym": "rare, contained"
+    "meaning": "Clear and easy to understand; thinking clearly.",
+    "example": "His lucid explanation finally made algebra click.",
+    "origin": "Latin lucidus (bright), from lux (light).",
+    "synonym": "clear, understandable",
+    "antonym": "confusing, muddled"
    },
    {
-    "word": "concede",
-    "say": "kuhn-SEED",
+    "word": "benevolent",
+    "say": "buh-NEV-uh-luhnt",
+    "part": "adjective",
+    "meaning": "Kind and wanting to do good for others.",
+    "example": "A benevolent donor paid for the new library.",
+    "origin": "Latin bene (well) + velle (to wish).",
+    "synonym": "kindhearted, charitable",
+    "antonym": "malevolent, cruel"
+   },
+   {
+    "word": "juxtapose",
+    "say": "JUHK-stuh-pohz",
     "part": "verb",
-    "meaning": "To admit that something is true, or to accept defeat, often unwillingly.",
-    "example": "He conceded that her chess strategy was better.",
-    "origin": "Latin concedere (to yield).",
-    "synonym": "admit, yield",
-    "antonym": "deny, dispute"
+    "meaning": "To place things side by side to show how they differ.",
+    "example": "The exhibit juxtaposes old maps with satellite photos.",
+    "origin": "Latin juxta (next to) + French poser (to place).",
+    "synonym": "compare, set side by side",
+    "antonym": "separate, keep apart"
    }
   ],
   "4": [
    {
-    "word": "ineffable",
-    "say": "in-EF-uh-buhl",
+    "word": "serendipitous",
+    "say": "ser-uhn-DIP-ih-tuhs",
     "part": "adjective",
-    "meaning": "Too great or beautiful to be put into words.",
-    "example": "The view from the summit filled them with ineffable joy.",
-    "origin": "Latin in (not) + effari (to speak out).",
-    "synonym": "indescribable, inexpressible",
-    "antonym": "describable, expressible"
+    "meaning": "Happening by lucky accident.",
+    "example": "A serendipitous wrong turn led us to the best bakery in town.",
+    "origin": "Serendip, an old name for Sri Lanka, from a tale about lucky discoveries.",
+    "synonym": "chance, fortuitous",
+    "antonym": "planned, deliberate"
    },
    {
-    "word": "recalcitrant",
-    "say": "rih-KAL-sih-truhnt",
+    "word": "pernicious",
+    "say": "per-NISH-uhs",
     "part": "adjective",
-    "meaning": "Stubbornly refusing to obey or cooperate.",
-    "example": "The recalcitrant mule would not take another step.",
-    "origin": "Latin recalcitrare (to kick back).",
-    "synonym": "defiant, unruly",
-    "antonym": "obedient, cooperative"
+    "meaning": "Causing serious harm, often slowly and without being noticed.",
+    "example": "The rumor had a pernicious effect on their friendship.",
+    "origin": "Latin pernicies (ruin).",
+    "synonym": "harmful, destructive",
+    "antonym": "beneficial, harmless"
    },
    {
-    "word": "sycophant",
-    "say": "SIK-uh-fuhnt",
-    "part": "noun",
-    "meaning": "A person who flatters powerful people to gain favor.",
-    "example": "The king trusted honest advisers more than any sycophant.",
-    "origin": "Greek sykophantes (accuser).",
-    "synonym": "flatterer, toady",
-    "antonym": "critic, straight talker"
+    "word": "laconic",
+    "say": "luh-KON-ik",
+    "part": "adjective",
+    "meaning": "Using very few words.",
+    "example": "His laconic reply to the long letter was “Fine.”",
+    "origin": "Greek Lakonikos (of Sparta, whose people were known for brief speech).",
+    "synonym": "terse, brief",
+    "antonym": "talkative, verbose"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "Why do snowflakes have six sides or six arms?",
+     "q": "What happens to the eyes of Arctic reindeer in winter?",
      "options": [
-      "Wind carves them into that shape",
-      "Water molecules link up in six-sided patterns as they freeze",
-      "They start as six drops stuck together"
+      "They stay closed for months",
+      "A shiny layer inside turns from gold to blue",
+      "They grow twice as large"
      ],
      "answer": 1,
-     "why": "When water freezes, its molecules lock into a pattern of hexagons. A growing ice crystal keeps that six-way shape. Each flake falls through its own mix of temperature and moisture, so the details of its arms come out different."
+     "why": "Behind the retina is a mirror-like layer that bounces light back through the eye. In summer it reflects gold. In the dark Arctic winter it turns blue, which scatters more light inside the eye and helps reindeer spot predators and food in the gloom."
     },
     {
-     "q": "How does a honeybee tell its hive where to find flowers?",
+     "q": "Why can you see your breath on a cold day?",
      "options": [
-      "It leaves a trail of pollen",
-      "It hums a special note",
-      "It does a waggle dance"
-     ],
-     "answer": 2,
-     "why": "The bee waggles in a straight line, then circles back and repeats. The angle of the line shows the direction compared with the Sun, and a longer waggle means the flowers are farther away. It is a map made of movement!"
-    },
-    {
-     "q": "🏛️ History: On December 24, 1968, what did the three Apollo 8 astronauts become the first people to do?",
-     "options": [
-      "Orbit the Moon",
-      "Walk on the Moon",
-      "Live on a space station"
+      "Tiny water droplets form when it cools",
+      "Your lungs make smoke",
+      "Cold air glows"
      ],
      "answer": 0,
-     "why": "Frank Borman, Jim Lovell and Bill Anders circled the Moon ten times. That day Anders took “Earthrise,” a famous photo of our blue planet rising over the gray Moon. The first Moon landing came seven months later."
+     "why": "Your breath is warm and full of water vapor, an invisible gas. When it hits cold air, the vapor quickly condenses into tiny droplets, making a little cloud. Real clouds and fog form in a similar way."
+    },
+    {
+     "q": "🏛️ History: On the night of December 25, 1776, what did George Washington's army do?",
+     "options": [
+      "Signed the Constitution",
+      "Sailed to France",
+      "Crossed the icy Delaware River"
+     ],
+     "answer": 2,
+     "why": "About 2,400 soldiers crossed by boat in a storm of sleet and snow. The next morning they surprised enemy troops at Trenton, New Jersey, and won. The victory gave Americans hope when the Revolution was going badly."
     }
    ],
    "news": [
     {
-     "title": "🪵 Scientists turn wood into a see-through film",
-     "date": "Dec 23",
-     "source": "ScienceDaily / Linköping University",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-     "text": "Researchers in Sweden have turned balsa wood into a clear, bendy film. They used chemical baths to remove the parts that make wood stiff and brown. What was left was cellulose, the tough fiber in plants, which packed itself tightly together. For its weight, the film is about as strong as aluminum!",
-     "why": "Trees can be regrown, so materials like this might one day replace some plastics. It is still a lab experiment, and the team needs a simpler, greener way to make a lot of it.",
-     "question": "What would you make out of bendy, see-through wood?"
+     "title": "🧑‍🚀 A Christmas Eve spacewalk to fix the space station",
+     "date": "Dec 24",
+     "source": "Interesting Engineering",
+     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+     "text": "On Christmas Eve, two astronauts spent 6 hours and 20 minutes outside the International Space Station. Anil Menon of NASA and Joshua Kutryk of Canada began replacing a broken pump that helps keep the station cool. A stuck part stopped them from finishing, so more spacewalks are planned. The crew is not in danger, because a second cooling system is still working.",
+     "why": "Machines on the station make a lot of heat, and it has to be sent out into space. Having a backup system gives the team time to solve the problem carefully.",
+     "question": "When a job goes wrong, how do you decide whether to keep pushing or stop and make a new plan?"
     },
     {
-     "title": "🦎 1,000 iguanas return to the wild",
-     "date": "Dec 2",
-     "source": "Mongabay",
-     "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
-     "text": "People once thought the Jamaican rock iguana was extinct. Then, in 1990, a small group was found in a dry forest. Since that time, a rescue team has raised baby iguanas at a zoo until they are big enough to protect themselves, then set them free. The total has now passed 1,000! For the latest release, helpers took a boat and hiked for two hours.",
-     "why": "These iguanas spread seeds, which helps the forest grow. The species is still in danger from habitat loss and hunters such as mongooses, cats and dogs.",
-     "question": "Is it better to spend money saving one rare animal, or protecting a whole forest? Could one do both?"
+     "title": "🐒 Two baboons who chose the harder puzzle",
+     "date": "Dec 24",
+     "source": "ScienceDaily / PLOS",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "text": "Scientists in France gave 22 baboons touchscreen puzzles and let them pick how hard to go. Most chose the easiest one, which always earned a treat. But two baboons, named Mako and Lome, kept choosing harder puzzles, even though they could get treats more easily! The researchers think the two may have enjoyed learning itself.",
+     "why": "Learning just for fun had been clearly shown only in people. Two baboons are not many, though, so scientists need more tests to be sure.",
+     "question": "When do you choose something hard even though an easy choice is right there?"
     },
     {
-     "title": "📡 What is NORAD?",
-     "date": "Dec 17",
-     "source": "Earth.com",
-     "url": "https://www.earth.com/lifestyle/norad-tracks-santa-1955-harry-shoup-wrong-number/",
-     "text": "NORAD is the North American Aerospace Defense Command. The United States and Canada run it together. It uses radar, satellites and jets to watch the sky for aircraft, missiles and space launches. Every December 24, it also tracks Santa! That began in 1955, when a child who wanted to call Santa reached a military command center by mistake. The colonel who answered played along.",
-     "why": "Two countries share one job here, so each can warn the other quickly. And one kind answer to a wrong number became a tradition of more than 70 years.",
-     "question": "What small, kind act could turn into a tradition at your school?"
+     "title": "🐦 What is the Christmas Bird Count?",
+     "date": "Dec 4",
+     "source": "EarthSky",
+     "url": "https://earthsky.org/earth/audubon-christmas-bird-count-starts-december14/",
+     "text": "Every year from December 14 to January 5, volunteers go outside and count birds. Each group covers a circle 15 miles wide and writes down every bird it sees or hears in one day. It began on Christmas Day in 1900, when 27 people chose to count birds instead of hunting them. Last season, more than 85,000 people took part!",
+     "why": "More than a century of counts shows which birds are doing well and which need help. It is also citizen science, which means anyone can help collect real data.",
+     "question": "What would you count in your neighborhood every year, and what might you learn?"
     }
    ],
    "quiz": [
     {
-     "q": "What pattern do water molecules form when they freeze?",
+     "q": "What did the Christmas Eve spacewalkers start to replace?",
      "options": [
-      "Squares",
-      "Triangles",
-      "Hexagons"
+      "A window",
+      "A solar panel",
+      "A cooling pump"
      ],
      "answer": 2
     },
     {
-     "q": "Why does the iguana team raise babies at a zoo first?",
+     "q": "The cloud you see when you breathe out in the cold is made of...",
      "options": [
-      "So they grow big enough to protect themselves",
-      "So they learn tricks",
-      "So visitors can take them home"
+      "water droplets",
+      "smoke",
+      "dust"
      ],
      "answer": 0
     },
     {
-     "q": "Which two countries run NORAD together?",
+     "q": "Data gathered by ordinary volunteers is called...",
      "options": [
-      "Mexico and the United States",
-      "The United States and Canada",
-      "Canada and France"
+      "guesswork",
+      "citizen science",
+      "a census of people"
      ],
      "answer": 1
     }
@@ -242,90 +242,90 @@
   "c": {
    "facts": [
     {
-     "q": "Why does spreading salt help clear ice from roads?",
+     "q": "Why did plants such as coffee most likely evolve to make caffeine?",
      "options": [
-      "Salt is warm",
-      "Salt lowers water's freezing point",
-      "Salt absorbs sunlight"
+      "To stay awake at night",
+      "To defend against insects",
+      "To attract rain"
      ],
      "answer": 1,
-     "why": "Dissolved salt gets in the way of water molecules locking into ice, so the mixture stays liquid below 32°F (0°C). There is a limit: ordinary road salt works poorly below about 15°F, so crews may switch to other salts, such as calcium chloride."
+     "why": "Caffeine is bitter and toxic to many insects that chew on leaves and seeds, so it acts as a natural pesticide. Yet tiny amounts in coffee and citrus nectar seem to help honeybees remember a flower's scent, which brings them back. The dose changes the effect."
     },
     {
-     "q": "How many people must be in a room for a better than 50% chance that two share a birthday?",
+     "q": "Imagine folding a sheet of paper 0.1 mm thick in half 42 times. How thick would it be?",
      "options": [
-      "23",
-      "100",
-      "183"
-     ],
-     "answer": 0,
-     "why": "It feels too small, but what matters is the number of pairs, not people. With 23 people there are 253 possible pairs, and each is a chance for a match. The probability works out to about 50.7%. This is known as the birthday problem."
-    },
-    {
-     "q": "🏛️ History: What was strange about the Battle of New Orleans in January 1815?",
-     "options": [
-      "Neither side had weapons",
-      "It was fought entirely at sea",
-      "Negotiators had already signed a peace treaty"
+      "As tall as a house",
+      "As tall as Mount Everest",
+      "Farther than the distance to the Moon"
      ],
      "answer": 2,
-     "why": "American and British negotiators signed the Treaty of Ghent on December 24, 1814, to end the War of 1812. But news crossed the Atlantic by ship, so the armies fought two weeks later without knowing. The treaty took full effect in February, after the U.S. Senate approved it."
+     "why": "Every fold doubles the thickness. After 10 folds it is about 10 cm; after 42 it is about 440,000 km, and the Moon averages 384,000 km away. That is exponential growth. In real life, paper gets too thick to fold after about 7 to 12 folds."
+    },
+    {
+     "q": "🏛️ History: Isaac Newton's birthday is listed as both December 25, 1642 and January 4, 1643. Why?",
+     "options": [
+      "England was using an older calendar",
+      "His parents forgot the date",
+      "There were two Isaac Newtons"
+     ],
+     "answer": 0,
+     "why": "England still used the Julian calendar, which had drifted 10 days behind the Gregorian calendar used in much of Europe. Britain and its colonies, including those in America, did not switch until 1752, when September 2 was followed by September 14."
     }
    ],
    "news": [
     {
-     "title": "🛗 A message sent by gravity, using an elevator",
-     "date": "Dec 2",
-     "source": "NewsForKids.net",
-     "url": "https://newsforkids.net/articles/2026/12/02/sending-an-unblockable-message-with-gravity/",
-     "text": "Researchers at the University of Queensland in Australia sent a word through a brick wall 70 cm thick without wires or radio waves. They moved an old elevator so that its 1,800 kg counterweight was either near a sensor or away from it. The sensor, a gravimeter, picked up the tiny change in gravity: one position for 1, the other for 0. Seven letters took seven bits each. The word was GRAVITY, and it took over an hour.",
-     "why": "Walls and metal can block radio, but gravity passes through nearly everything. For now the method is extremely slow and works only at short range.",
-     "question": "When would a slow message that is almost impossible to block be better than a fast one?"
+     "title": "🧑‍🚀 A Christmas Eve spacewalk to fix the space station",
+     "date": "Dec 24",
+     "source": "Interesting Engineering",
+     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+     "text": "Two astronauts worked outside the International Space Station for 6 hours and 20 minutes on Christmas Eve. One of its two external cooling loops shut down on December 21 when a pump module failed. Anil Menon and Joshua Kutryk disconnected two of the pump's four ammonia lines and three of its five electrical connectors, but a stuck device blocked a third line, and controllers moved them to other tasks. The crew is not in danger, and more spacewalks are planned.",
+     "why": "In a vacuum there is no air to carry heat away, so the station pumps ammonia to large radiators that shed heat as infrared light. With one loop down, nonessential equipment has been switched off.",
+     "question": "How would you decide which equipment on a space station counts as nonessential?"
     },
     {
-     "title": "🪵 Scientists turn wood into a see-through film",
-     "date": "Dec 23",
-     "source": "ScienceDaily / Linköping University",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
-     "text": "A team at Linköping University in Sweden has made balsa wood transparent and flexible using chemistry alone. Chemical baths strip out lignin and hemicellulose, the materials that stiffen wood and glue its fibers together. The remaining cellulose then bonds to itself and becomes dense without being pressed. For its weight, the film's tensile strength is comparable to aluminum's and several times that of nylon.",
-     "why": "Cellulose is renewable and extremely common, so it is a tempting replacement for some plastics. But this is basic research: the process still uses strong chemicals and must become simpler and greener to work at factory scale.",
-     "question": "What should count when we decide whether a new material is truly better for the environment?"
+     "title": "🐒 Two baboons who chose the harder puzzle",
+     "date": "Dec 24",
+     "source": "ScienceDaily / PLOS",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+     "text": "Researchers in France let 22 trained guinea baboons choose among touchscreen tasks of different difficulty. Most picked the easiest, which paid a reward every time. Two of them, Mako and Lome, consistently chose harder tasks even though easy rewards were available. The authors suggest the pair may have been motivated by learning itself, something previously documented only in humans.",
+     "why": "The team is careful. Two animals out of 22 is a small sample, they were captive and well trained, and picking a hard task is only an indirect sign of enjoying learning.",
+     "question": "What experiment could show that an animal wants to learn, rather than just preferring variety?"
     },
     {
-     "title": "🔴 What is a Little Red Dot?",
+     "title": "🎨 What is an electrochromic display?",
      "date": "Dec 23",
-     "source": "ScienceDaily / Kavli IPMU",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
-     "text": "Little Red Dots are small, faint, reddish objects that the James Webb Space Telescope keeps finding in the very early universe. Many astronomers suspect they hold growing black holes wrapped in gas, but that is still debated. A team led from the University of Tokyo has reported the most distant one yet. Its light left when the universe was only about 500 million years old, out of 13.8 billion.",
-     "why": "Astronomers struggle to explain how giant black holes grew so quickly after the Big Bang. The dots might be an early growth stage. The team calls its find a promising candidate, not proof.",
-     "question": "How can looking far away also mean looking back in time?"
+     "source": "Nanowerk / University of Tokyo",
+     "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70861.php",
+     "text": "An electrochromic material changes color when a small voltage is applied. Unlike a phone screen, it gives off no light; it changes which light it absorbs, a bit like ink that can be switched. Engineers at the University of Tokyo have now built one thinner than 6 thousandths of a millimeter that sticks to skin. It runs on about 2 volts, lets sweat escape, and still works when stretched by 50%.",
+     "why": "Displays like this could one day show health readings right on your arm. For now the colors are not vivid, and longer tests on skin are still needed.",
+     "question": "What information would be worth showing on your skin, and who should be able to see it?"
     }
    ],
    "quiz": [
     {
-     "q": "In the elevator experiment, what stood for the 1s and 0s?",
+     "q": "Folding paper over and over shows which kind of growth?",
      "options": [
-      "Flashes of light",
-      "Taps on the wall",
-      "Where the counterweight was"
+      "Linear",
+      "Random",
+      "Exponential"
      ],
      "answer": 2
     },
     {
-     "q": "Why does the birthday problem need so few people?",
+     "q": "An electrochromic display works by...",
      "options": [
-      "There are many possible pairs",
-      "Most people are born in summer",
-      "Birthdays repeat every week"
+      "changing which light it absorbs",
+      "shining like a flashlight",
+      "heating up"
      ],
      "answer": 0
     },
     {
-     "q": "Little Red Dots are thought by many astronomers to contain...",
+     "q": "Why are scientists cautious about the baboon study?",
      "options": [
-      "new planets",
-      "growing black holes",
-      "alien signals"
+      "The puzzles were broken",
+      "Only two animals showed the behavior",
+      "No rewards were given"
      ],
      "answer": 1
     }

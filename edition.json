@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-25",
+ "edition": "2026-12-26",
  "trivia": {
-  "q": "In the song “The Twelve Days of Christmas,” how many gifts are given in all, counting every repeat?",
+  "q": "Which animal has fingerprints so much like ours that even experts can confuse them?",
   "options": [
-   "78",
-   "144",
-   "364"
+   "Koala",
+   "Raccoon",
+   "Penguin"
   ],
-  "answer": 2,
-  "why": "Day 1 brings 1 gift, day 2 brings 3 (2 + 1), day 3 brings 6, and so on up to 78 on day 12. Add up all twelve days and you get 364, one gift for every day of the year but one!"
+  "answer": 0,
+  "why": "Koalas have loops and whorls much like human ones, even though our last shared ancestor lived over 100 million years ago. The ridges probably evolved separately because both animals grasp and climb."
  },
  "joke": {
-  "setup": "What do you call an elf who sings?",
-  "punchline": "A wrapper! 🎁"
+  "setup": "Why did the scarecrow win an award?",
+  "punchline": "He was outstanding in his field! 🌾"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "fortunate",
-    "say": "FOR-chuh-nit",
+    "word": "precise",
+    "say": "prih-SYS",
     "part": "adjective",
-    "meaning": "Lucky; having something good happen.",
-    "example": "We were fortunate to get the last two seats.",
-    "origin": "Latin fortuna (luck).",
-    "synonym": "lucky, blessed",
-    "antonym": "unlucky, unfortunate"
+    "meaning": "Exact and accurate.",
+    "example": "Use precise measurements when you bake a cake.",
+    "origin": "Latin praecisus (cut off short).",
+    "synonym": "exact, accurate",
+    "antonym": "vague, inexact"
    },
    {
-    "word": "assist",
-    "say": "uh-SIST",
+    "word": "reveal",
+    "say": "rih-VEEL",
     "part": "verb",
-    "meaning": "To help someone do something.",
-    "example": "A guide assisted the hikers on the steep trail.",
-    "origin": "Latin assistere (to stand by).",
-    "synonym": "help, aid",
-    "antonym": "hinder, block"
+    "meaning": "To show something that was hidden.",
+    "example": "The curtain rose to reveal a painted forest.",
+    "origin": "Latin revelare (to unveil).",
+    "synonym": "show, uncover",
+    "antonym": "hide, conceal"
    },
    {
-    "word": "complex",
-    "say": "KOM-pleks",
+    "word": "peculiar",
+    "say": "pih-KYOOL-yer",
     "part": "adjective",
-    "meaning": "Made of many connected parts; not simple.",
-    "example": "A beehive is a complex community.",
-    "origin": "Latin complexus (woven together).",
-    "synonym": "complicated, intricate",
-    "antonym": "simple, plain"
+    "meaning": "Strange or unusual.",
+    "example": "A peculiar noise came from the attic.",
+    "origin": "Latin peculiaris (one's own).",
+    "synonym": "odd, strange",
+    "antonym": "normal, common"
    }
   ],
   "2": [
    {
-    "word": "meander",
-    "say": "mee-AN-der",
+    "word": "arduous",
+    "say": "AR-joo-uhs",
+    "part": "adjective",
+    "meaning": "Very difficult and tiring.",
+    "example": "The arduous climb took all day, but the view was worth it.",
+    "origin": "Latin arduus (steep, difficult).",
+    "synonym": "difficult, strenuous",
+    "antonym": "easy, effortless"
+   },
+   {
+    "word": "impartial",
+    "say": "im-PAR-shuhl",
+    "part": "adjective",
+    "meaning": "Fair; not favoring one side.",
+    "example": "A good referee stays impartial.",
+    "origin": "Latin in (not) + pars (part, side).",
+    "synonym": "fair, unbiased",
+    "antonym": "biased, prejudiced"
+   },
+   {
+    "word": "replenish",
+    "say": "rih-PLEN-ish",
     "part": "verb",
-    "meaning": "To wander along a winding path without hurrying.",
-    "example": "The stream meanders through the valley.",
-    "origin": "Greek Maiandros, a famously winding river.",
-    "synonym": "wander, wind",
-    "antonym": "go straight, rush"
-   },
-   {
-    "word": "eloquent",
-    "say": "EL-uh-kwuhnt",
-    "part": "adjective",
-    "meaning": "Able to express ideas clearly and powerfully.",
-    "example": "Her eloquent speech made the whole room go quiet.",
-    "origin": "Latin eloqui (to speak out).",
-    "synonym": "expressive, articulate",
-    "antonym": "inarticulate, tongue-tied"
-   },
-   {
-    "word": "inevitable",
-    "say": "in-EV-ih-tuh-buhl",
-    "part": "adjective",
-    "meaning": "Certain to happen; impossible to avoid.",
-    "example": "With so many clouds, rain seemed inevitable.",
-    "origin": "Latin in (not) + evitare (to avoid).",
-    "synonym": "unavoidable, certain",
-    "antonym": "avoidable, preventable"
+    "meaning": "To fill something up again.",
+    "example": "We stopped to replenish our water bottles.",
+    "origin": "Latin re (again) + plenus (full).",
+    "synonym": "refill, restock",
+    "antonym": "empty, use up"
    }
   ],
   "3": [
    {
-    "word": "lucid",
-    "say": "LOO-sid",
+    "word": "ambivalent",
+    "say": "am-BIV-uh-luhnt",
     "part": "adjective",
-    "meaning": "Clear and easy to understand; thinking clearly.",
-    "example": "His lucid explanation finally made algebra click.",
-    "origin": "Latin lucidus (bright), from lux (light).",
-    "synonym": "clear, understandable",
-    "antonym": "confusing, muddled"
+    "meaning": "Having mixed or opposite feelings about something.",
+    "example": "She was ambivalent about moving: excited, but sad to leave.",
+    "origin": "Latin ambi (both) + valere (to be strong).",
+    "synonym": "conflicted, torn",
+    "antonym": "certain, decided"
    },
    {
-    "word": "benevolent",
-    "say": "buh-NEV-uh-luhnt",
-    "part": "adjective",
-    "meaning": "Kind and wanting to do good for others.",
-    "example": "A benevolent donor paid for the new library.",
-    "origin": "Latin bene (well) + velle (to wish).",
-    "synonym": "kindhearted, charitable",
-    "antonym": "malevolent, cruel"
-   },
-   {
-    "word": "juxtapose",
-    "say": "JUHK-stuh-pohz",
+    "word": "exacerbate",
+    "say": "ig-ZAS-er-bayt",
     "part": "verb",
-    "meaning": "To place things side by side to show how they differ.",
-    "example": "The exhibit juxtaposes old maps with satellite photos.",
-    "origin": "Latin juxta (next to) + French poser (to place).",
-    "synonym": "compare, set side by side",
-    "antonym": "separate, keep apart"
+    "meaning": "To make a bad situation worse.",
+    "example": "Shouting only exacerbated the argument.",
+    "origin": "Latin acerbus (harsh, bitter).",
+    "synonym": "worsen, aggravate",
+    "antonym": "improve, soothe"
+   },
+   {
+    "word": "prolific",
+    "say": "pruh-LIF-ik",
+    "part": "adjective",
+    "meaning": "Producing a great deal of something.",
+    "example": "Mozart was a prolific composer who wrote over 600 works.",
+    "origin": "Latin proles (offspring).",
+    "synonym": "productive, fruitful",
+    "antonym": "unproductive, barren"
    }
   ],
   "4": [
    {
-    "word": "serendipitous",
-    "say": "ser-uhn-DIP-ih-tuhs",
-    "part": "adjective",
-    "meaning": "Happening by lucky accident.",
-    "example": "A serendipitous wrong turn led us to the best bakery in town.",
-    "origin": "Serendip, an old name for Sri Lanka, from a tale about lucky discoveries.",
-    "synonym": "chance, fortuitous",
-    "antonym": "planned, deliberate"
+    "word": "vicissitude",
+    "say": "vih-SIS-ih-tood",
+    "part": "noun",
+    "meaning": "A change of fortune, often an unwelcome one.",
+    "example": "The family stayed close through every vicissitude.",
+    "origin": "Latin vicis (change, turn).",
+    "synonym": "fluctuation, twist",
+    "antonym": "stability, constancy"
    },
    {
-    "word": "pernicious",
-    "say": "per-NISH-uhs",
+    "word": "inscrutable",
+    "say": "in-SKROO-tuh-buhl",
     "part": "adjective",
-    "meaning": "Causing serious harm, often slowly and without being noticed.",
-    "example": "The rumor had a pernicious effect on their friendship.",
-    "origin": "Latin pernicies (ruin).",
-    "synonym": "harmful, destructive",
-    "antonym": "beneficial, harmless"
+    "meaning": "Impossible to read or understand.",
+    "example": "Her inscrutable smile gave away nothing.",
+    "origin": "Latin in (not) + scrutari (to search).",
+    "synonym": "mysterious, unreadable",
+    "antonym": "transparent, obvious"
    },
    {
-    "word": "laconic",
-    "say": "luh-KON-ik",
+    "word": "garrulous",
+    "say": "GAIR-uh-luhs",
     "part": "adjective",
-    "meaning": "Using very few words.",
-    "example": "His laconic reply to the long letter was “Fine.”",
-    "origin": "Greek Lakonikos (of Sparta, whose people were known for brief speech).",
-    "synonym": "terse, brief",
-    "antonym": "talkative, verbose"
+    "meaning": "Talking a great deal, especially about unimportant things.",
+    "example": "Our garrulous guide had a story for every street corner.",
+    "origin": "Latin garrire (to chatter).",
+    "synonym": "talkative, chatty",
+    "antonym": "quiet, reserved"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "What happens to the eyes of Arctic reindeer in winter?",
+     "q": "Why do your fingertips wrinkle after a long bath?",
      "options": [
-      "They stay closed for months",
-      "A shiny layer inside turns from gold to blue",
-      "They grow twice as large"
+      "They soak up water like a sponge",
+      "Nerves make tiny blood vessels shrink",
+      "The soap shrinks your skin"
      ],
      "answer": 1,
-     "why": "Behind the retina is a mirror-like layer that bounces light back through the eye. In summer it reflects gold. In the dark Arctic winter it turns blue, which scatters more light inside the eye and helps reindeer spot predators and food in the gloom."
+     "why": "Your nervous system narrows blood vessels under the skin, which pulls the surface into folds. Doctors noticed that fingers with damaged nerves do not wrinkle! The grooves may work like tire treads, helping you grip wet things."
     },
     {
-     "q": "Why can you see your breath on a cold day?",
+     "q": "About how much of the oxygen made on Earth each year comes from the ocean?",
      "options": [
-      "Tiny water droplets form when it cools",
-      "Your lungs make smoke",
-      "Cold air glows"
-     ],
-     "answer": 0,
-     "why": "Your breath is warm and full of water vapor, an invisible gas. When it hits cold air, the vapor quickly condenses into tiny droplets, making a little cloud. Real clouds and fog form in a similar way."
-    },
-    {
-     "q": "🏛️ History: On the night of December 25, 1776, what did George Washington's army do?",
-     "options": [
-      "Signed the Constitution",
-      "Sailed to France",
-      "Crossed the icy Delaware River"
+      "Almost none",
+      "About one tenth",
+      "About half"
      ],
      "answer": 2,
-     "why": "About 2,400 soldiers crossed by boat in a storm of sleet and snow. The next morning they surprised enemy troops at Trenton, New Jersey, and won. The victory gave Americans hope when the Revolution was going badly."
+     "why": "Tiny drifting organisms called phytoplankton use sunlight to make food, just as land plants do, and give off oxygen. One kind, Prochlorococcus, is so small that thousands would fit across your thumbnail. Ocean life also uses up most of the oxygen it makes."
+    },
+    {
+     "q": "🏛️ History: Kwanzaa begins today, December 26. When was it first celebrated?",
+     "options": [
+      "1966",
+      "1776",
+      "1866"
+     ],
+     "answer": 0,
+     "why": "Maulana Karenga, a professor in California, created this seven-day celebration of African American culture. Its name comes from a Swahili phrase meaning “first fruits.” Each night, families light a candle for one of seven principles, such as unity and creativity. This year marks 60 years."
     }
    ],
    "news": [
     {
-     "title": "🧑‍🚀 A Christmas Eve spacewalk to fix the space station",
-     "date": "Dec 24",
-     "source": "Interesting Engineering",
-     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
-     "text": "On Christmas Eve, two astronauts spent 6 hours and 20 minutes outside the International Space Station. Anil Menon of NASA and Joshua Kutryk of Canada began replacing a broken pump that helps keep the station cool. A stuck part stopped them from finishing, so more spacewalks are planned. The crew is not in danger, because a second cooling system is still working.",
-     "why": "Machines on the station make a lot of heat, and it has to be sent out into space. Having a backup system gives the team time to solve the problem carefully.",
-     "question": "When a job goes wrong, how do you decide whether to keep pushing or stop and make a new plan?"
+     "title": "🐍 More than 70 new species in one year",
+     "date": "Dec 21",
+     "source": "Discover Wildlife",
+     "url": "https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries",
+     "text": "Scientists at the American Museum of Natural History in New York helped name more than 70 new species this year. One is a night-hunting snake from New Guinea named after the rock guitarist Slash. Another is a giant sea reptile that grew about 43 feet long, roughly the length of a school bus. Some species came from fossils that had been sitting in museum collections for years!",
+     "why": "A species needs a name and a description before people can study it or protect it. Old collections still hold surprises for anyone who looks closely.",
+     "question": "If you discovered a new animal, what would you name it, and why?"
     },
     {
-     "title": "🐒 Two baboons who chose the harder puzzle",
-     "date": "Dec 24",
-     "source": "ScienceDaily / PLOS",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-     "text": "Scientists in France gave 22 baboons touchscreen puzzles and let them pick how hard to go. Most chose the easiest one, which always earned a treat. But two baboons, named Mako and Lome, kept choosing harder puzzles, even though they could get treats more easily! The researchers think the two may have enjoyed learning itself.",
-     "why": "Learning just for fun had been clearly shown only in people. Two baboons are not many, though, so scientists need more tests to be sure.",
-     "question": "When do you choose something hard even though an easy choice is right there?"
+     "title": "🌉 The world's largest wildlife bridge opens",
+     "date": "Dec 3",
+     "source": "NewsForKids.net",
+     "url": "https://newsforkids.net/articles/2026/12/03/worlds-largest-wildlife-crossing-bridge-opens/",
+     "text": "A bridge built for animals has opened over a busy 10-lane highway near Los Angeles, California. It is covered with soil and native plants, so it feels like part of the hills. The Wallis Annenberg Wildlife Crossing cost about $114 million, and thousands of people donated. Coyotes, birds and lizards have already been spotted on it.",
+     "why": "The highway had cut mountain lions off from one another. A safe path lets them find food and mates, and it keeps drivers safer too.",
+     "question": "How would you persuade a shy animal to use a brand-new bridge?"
     },
     {
-     "title": "🐦 What is the Christmas Bird Count?",
-     "date": "Dec 4",
+     "title": "☄️ What is a meteor shower?",
+     "date": "Dec 18",
      "source": "EarthSky",
-     "url": "https://earthsky.org/earth/audubon-christmas-bird-count-starts-december14/",
-     "text": "Every year from December 14 to January 5, volunteers go outside and count birds. Each group covers a circle 15 miles wide and writes down every bird it sees or hears in one day. It began on Christmas Day in 1900, when 27 people chose to count birds instead of hunting them. Last season, more than 85,000 people took part!",
-     "why": "More than a century of counts shows which birds are doing well and which need help. It is also citizen science, which means anyone can help collect real data.",
-     "question": "What would you count in your neighborhood every year, and what might you learn?"
+     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+     "text": "A meteor shower happens when Earth passes through a trail of dust left by a comet or an asteroid. The bits hit our air so fast that they glow as streaks of light. The next one, the Quadrantids, peaks on the night of January 3 to 4. It comes from an object called 2003 EH1, which may be a comet that has run out of ice. The Moon will be a thin crescent, so the sky should be nice and dark.",
+     "why": "Meteor showers come back at the same time each year because Earth crosses the same dusty trail every time around the Sun.",
+     "question": "Why might it help to let your eyes get used to the dark before looking for meteors?"
     }
    ],
    "quiz": [
     {
-     "q": "What did the Christmas Eve spacewalkers start to replace?",
+     "q": "Why was the wildlife bridge built near Los Angeles?",
      "options": [
-      "A window",
-      "A solar panel",
-      "A cooling pump"
+      "To give drivers a view",
+      "To hold a zoo",
+      "To let animals cross a highway safely"
      ],
      "answer": 2
     },
     {
-     "q": "The cloud you see when you breathe out in the cold is made of...",
+     "q": "Meteor showers happen when Earth passes through...",
      "options": [
-      "water droplets",
-      "smoke",
-      "dust"
+      "a trail of dust",
+      "the Sun's shadow",
+      "a cloud of rain"
      ],
      "answer": 0
     },
     {
-     "q": "Data gathered by ordinary volunteers is called...",
+     "q": "Which living things make about half of Earth's oxygen?",
      "options": [
-      "guesswork",
-      "citizen science",
-      "a census of people"
+      "Whales",
+      "Ocean phytoplankton",
+      "Mushrooms"
      ],
      "answer": 1
     }
@@ -242,90 +242,90 @@
   "c": {
    "facts": [
     {
-     "q": "Why did plants such as coffee most likely evolve to make caffeine?",
+     "q": "How can a gecko walk up smooth glass?",
      "options": [
-      "To stay awake at night",
-      "To defend against insects",
-      "To attract rain"
-     ],
-     "answer": 1,
-     "why": "Caffeine is bitter and toxic to many insects that chew on leaves and seeds, so it acts as a natural pesticide. Yet tiny amounts in coffee and citrus nectar seem to help honeybees remember a flower's scent, which brings them back. The dose changes the effect."
-    },
-    {
-     "q": "Imagine folding a sheet of paper 0.1 mm thick in half 42 times. How thick would it be?",
-     "options": [
-      "As tall as a house",
-      "As tall as Mount Everest",
-      "Farther than the distance to the Moon"
+      "Sticky glue on its toes",
+      "Suction cups",
+      "Weak forces between molecules"
      ],
      "answer": 2,
-     "why": "Every fold doubles the thickness. After 10 folds it is about 10 cm; after 42 it is about 440,000 km, and the Moon averages 384,000 km away. That is exponential growth. In real life, paper gets too thick to fold after about 7 to 12 folds."
+     "why": "Its toes are covered in tiny hairs that split into hundreds of thousands of even tinier tips. Each tip gets so close to the surface that molecules weakly attract each other, an effect called van der Waals forces. Added together, they easily hold the gecko, and it lets go by changing the angle of its toes."
     },
     {
-     "q": "🏛️ History: Isaac Newton's birthday is listed as both December 25, 1642 and January 4, 1643. Why?",
+     "q": "Add the first 10 odd numbers: 1 + 3 + 5 + ... + 19. What do you get?",
      "options": [
-      "England was using an older calendar",
-      "His parents forgot the date",
-      "There were two Isaac Newtons"
+      "100",
+      "99",
+      "110"
      ],
      "answer": 0,
-     "why": "England still used the Julian calendar, which had drifted 10 days behind the Gregorian calendar used in much of Europe. Britain and its colonies, including those in America, did not switch until 1752, when September 2 was followed by September 14."
+     "why": "The sum of the first n odd numbers is always n squared, so 10 gives 100. Picture a square of dots: to grow it from 3 by 3 to 4 by 4, you add an L-shaped border of 7 dots, which is the next odd number."
+    },
+    {
+     "q": "🏛️ History: On December 26, 1898, Marie and Pierre Curie announced that they had found evidence of which new element?",
+     "options": [
+      "Oxygen",
+      "Radium",
+      "Helium"
+     ],
+     "answer": 1,
+     "why": "They and Gustave Bémont noticed that a uranium ore gave off far more radiation than its uranium could explain. Purifying a tenth of a gram of radium chloride took Marie Curie years and tons of ore. She remains the only person to win Nobel Prizes in two different sciences, physics and chemistry."
     }
    ],
    "news": [
     {
-     "title": "🧑‍🚀 A Christmas Eve spacewalk to fix the space station",
-     "date": "Dec 24",
-     "source": "Interesting Engineering",
-     "url": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
-     "text": "Two astronauts worked outside the International Space Station for 6 hours and 20 minutes on Christmas Eve. One of its two external cooling loops shut down on December 21 when a pump module failed. Anil Menon and Joshua Kutryk disconnected two of the pump's four ammonia lines and three of its five electrical connectors, but a stuck device blocked a third line, and controllers moved them to other tasks. The crew is not in danger, and more spacewalks are planned.",
-     "why": "In a vacuum there is no air to carry heat away, so the station pumps ammonia to large radiators that shed heat as infrared light. With one loop down, nonessential equipment has been switched off.",
-     "question": "How would you decide which equipment on a space station counts as nonessential?"
+     "title": "🦖 One famous dinosaur may really be four",
+     "date": "Dec 9",
+     "source": "StudyFinds",
+     "url": "https://studyfinds.com/velociraptor-different-dinosaur/",
+     "text": "Fossils long labeled Velociraptor mongoliensis may belong to four species, according to a study in the journal PNAS. Researchers first measured alligator skulls to learn how much members of one living species normally differ. They then applied that statistical model to ten fossil specimens. Some differed too much to be the same animal. One was even moved to a new genus, Pterolestes.",
+     "why": "It raises a basic question: how different must two skeletons be to count as separate species? The model scored about 94% on living crocodilians, but it has not been proven on dinosaurs, so other experts want more tests.",
+     "question": "What are the risks of using alligators to judge how much dinosaurs varied?"
     },
     {
-     "title": "🐒 Two baboons who chose the harder puzzle",
-     "date": "Dec 24",
-     "source": "ScienceDaily / PLOS",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
-     "text": "Researchers in France let 22 trained guinea baboons choose among touchscreen tasks of different difficulty. Most picked the easiest, which paid a reward every time. Two of them, Mako and Lome, consistently chose harder tasks even though easy rewards were available. The authors suggest the pair may have been motivated by learning itself, something previously documented only in humans.",
-     "why": "The team is careful. Two animals out of 22 is a small sample, they were captive and well trained, and picking a hard task is only an indirect sign of enjoying learning.",
-     "question": "What experiment could show that an animal wants to learn, rather than just preferring variety?"
-    },
-    {
-     "title": "🎨 What is an electrochromic display?",
+     "title": "🦇 “Bat-friendly” lights may not be so friendly",
      "date": "Dec 23",
-     "source": "Nanowerk / University of Tokyo",
-     "url": "https://www.nanowerk.com/nanotechnology-news3/newsid=70861.php",
-     "text": "An electrochromic material changes color when a small voltage is applied. Unlike a phone screen, it gives off no light; it changes which light it absorbs, a bit like ink that can be switched. Engineers at the University of Tokyo have now built one thinner than 6 thousandths of a millimeter that sticks to skin. It runs on about 2 volts, lets sweat escape, and still works when stretched by 50%.",
-     "why": "Displays like this could one day show health readings right on your arm. For now the colors are not vivid, and longer tests on skin are still needed.",
-     "question": "What information would be worth showing on your skin, and who should be able to see it?"
+     "source": "BrightSurf / University of Bath",
+     "url": "https://www.brightsurf.com/news/1ZZPMDY1/new-study-finds-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-after-all.html",
+     "text": "Amber LED lights are often sold as safe for bats. Researchers in England tested that claim at eight roosts of lesser horseshoe bats, comparing dark nights with nights under white or amber light. Compared with darkness, bats came out about 16 minutes later under white light and about 15 minutes later under amber. White light also kept some bats from coming out at all.",
+     "why": "Insects are most plentiful around dusk, so a late start may cost a bat food. The study covered one species in one region, and long-term effects are unknown. The team says less light works better than a different color.",
+     "question": "What evidence should a company need before it labels a product “wildlife-friendly”?"
+    },
+    {
+     "title": "☀️ What is a perovskite solar cell?",
+     "date": "Dec 24",
+     "source": "BrightSurf / Chinese Academy of Sciences",
+     "url": "https://www.brightsurf.com/news/LN24D5K1/new-annealing-method-enables-low-loss-scaling-of-perovskite-solar-modules.html",
+     "text": "Perovskites are a family of crystals that share one arrangement of atoms. Some absorb light so well that a film thinner than a hair can make electricity, and they may be cheaper to produce than silicon. The trouble is that large panels lose efficiency compared with tiny lab cells. A team in China reports heating the film with quick bursts of light for about 15 seconds instead of 10 to 30 minutes, which cut that loss to 6.3%.",
+     "why": "Perovskites could be used alone or layered with silicon to capture more sunlight. This module was only about 10 square cm, and lasting for years outdoors is still a challenge.",
+     "question": "Which matters more for a solar panel: low cost, high efficiency or long life?"
     }
    ],
    "quiz": [
     {
-     "q": "Folding paper over and over shows which kind of growth?",
+     "q": "What did researchers study first to judge the Velociraptor fossils?",
      "options": [
-      "Linear",
-      "Random",
-      "Exponential"
+      "Bird feathers",
+      "Lizard tails",
+      "Alligator skulls"
      ],
      "answer": 2
     },
     {
-     "q": "An electrochromic display works by...",
+     "q": "In the bat study, amber light compared with white light was...",
      "options": [
-      "changing which light it absorbs",
-      "shining like a flashlight",
-      "heating up"
+      "almost as disruptive",
+      "completely harmless",
+      "preferred by bats"
      ],
      "answer": 0
     },
     {
-     "q": "Why are scientists cautious about the baboon study?",
+     "q": "What is the sum of the first 6 odd numbers?",
      "options": [
-      "The puzzles were broken",
-      "Only two animals showed the behavior",
-      "No rewards were given"
+      "30",
+      "36",
+      "42"
      ],
      "answer": 1
     }

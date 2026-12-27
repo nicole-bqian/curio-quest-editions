@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-26",
+ "edition": "2026-12-27",
  "trivia": {
-  "q": "Which animal has fingerprints so much like ours that even experts can confuse them?",
+  "q": "Which animal can have thousands of teeth?",
   "options": [
-   "Koala",
-   "Raccoon",
-   "Penguin"
+   "A snail",
+   "A horse",
+   "A crocodile"
   ],
   "answer": 0,
-  "why": "Koalas have loops and whorls much like human ones, even though our last shared ancestor lived over 100 million years ago. The ridges probably evolved separately because both animals grasp and climb."
+  "why": "A snail's teeth are microscopic and sit in rows on a ribbon called a radula. It scrapes food like a file."
  },
  "joke": {
-  "setup": "Why did the scarecrow win an award?",
-  "punchline": "He was outstanding in his field! 🌾"
+  "setup": "Why are parallel lines so sad?",
+  "punchline": "They have so much in common, but they'll never meet! 📏"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "precise",
-    "say": "prih-SYS",
+    "word": "humble",
+    "say": "HUHM-buhl",
     "part": "adjective",
-    "meaning": "Exact and accurate.",
-    "example": "Use precise measurements when you bake a cake.",
-    "origin": "Latin praecisus (cut off short).",
-    "synonym": "exact, accurate",
-    "antonym": "vague, inexact"
+    "meaning": "Not too proud about yourself.",
+    "example": "The champion stayed humble after her win.",
+    "origin": "Latin humus (ground).",
+    "synonym": "modest, unassuming",
+    "antonym": "proud, boastful"
    },
    {
-    "word": "reveal",
-    "say": "rih-VEEL",
+    "word": "expand",
+    "say": "ik-SPAND",
     "part": "verb",
-    "meaning": "To show something that was hidden.",
-    "example": "The curtain rose to reveal a painted forest.",
-    "origin": "Latin revelare (to unveil).",
-    "synonym": "show, uncover",
-    "antonym": "hide, conceal"
+    "meaning": "To become larger.",
+    "example": "Most metals expand when they are heated.",
+    "origin": "Latin pandere (to spread).",
+    "synonym": "grow, spread",
+    "antonym": "shrink, contract"
    },
    {
-    "word": "peculiar",
-    "say": "pih-KYOOL-yer",
-    "part": "adjective",
-    "meaning": "Strange or unusual.",
-    "example": "A peculiar noise came from the attic.",
-    "origin": "Latin peculiaris (one's own).",
-    "synonym": "odd, strange",
-    "antonym": "normal, common"
+    "word": "imitate",
+    "say": "IM-i-tayt",
+    "part": "verb",
+    "meaning": "To copy what someone or something does.",
+    "example": "Parrots can imitate human speech.",
+    "origin": "Latin imitari (to copy).",
+    "synonym": "copy, mimic",
+    "antonym": "invent, originate"
    }
   ],
   "2": [
    {
-    "word": "arduous",
-    "say": "AR-joo-uhs",
+    "word": "subtle",
+    "say": "SUHT-l",
     "part": "adjective",
-    "meaning": "Very difficult and tiring.",
-    "example": "The arduous climb took all day, but the view was worth it.",
-    "origin": "Latin arduus (steep, difficult).",
-    "synonym": "difficult, strenuous",
-    "antonym": "easy, effortless"
+    "meaning": "Not obvious; hard to notice.",
+    "example": "There is a subtle difference between the two shades.",
+    "origin": "Latin subtilis (finely woven).",
+    "synonym": "slight, faint",
+    "antonym": "obvious, bold"
    },
    {
-    "word": "impartial",
-    "say": "im-PAR-shuhl",
+    "word": "persistent",
+    "say": "per-SIS-tuhnt",
     "part": "adjective",
-    "meaning": "Fair; not favoring one side.",
-    "example": "A good referee stays impartial.",
-    "origin": "Latin in (not) + pars (part, side).",
-    "synonym": "fair, unbiased",
-    "antonym": "biased, prejudiced"
+    "meaning": "Continuing without giving up.",
+    "example": "Persistent effort solved the puzzle.",
+    "origin": "Latin persistere (to stand firm).",
+    "synonym": "determined, steady",
+    "antonym": "quitting, brief"
    },
    {
-    "word": "replenish",
-    "say": "rih-PLEN-ish",
+    "word": "inhibit",
+    "say": "in-HIB-it",
     "part": "verb",
-    "meaning": "To fill something up again.",
-    "example": "We stopped to replenish our water bottles.",
-    "origin": "Latin re (again) + plenus (full).",
-    "synonym": "refill, restock",
-    "antonym": "empty, use up"
+    "meaning": "To hold back or prevent.",
+    "example": "Cold weather can inhibit plant growth.",
+    "origin": "Latin habere (to hold).",
+    "synonym": "restrain, block",
+    "antonym": "encourage, allow"
    }
   ],
   "3": [
    {
-    "word": "ambivalent",
-    "say": "am-BIV-uh-luhnt",
+    "word": "copious",
+    "say": "KOH-pee-uhs",
     "part": "adjective",
-    "meaning": "Having mixed or opposite feelings about something.",
-    "example": "She was ambivalent about moving: excited, but sad to leave.",
-    "origin": "Latin ambi (both) + valere (to be strong).",
-    "synonym": "conflicted, torn",
-    "antonym": "certain, decided"
+    "meaning": "Large in amount.",
+    "example": "She took copious notes during the lecture.",
+    "origin": "Latin copia (plenty).",
+    "synonym": "abundant, plentiful",
+    "antonym": "sparse, scant"
    },
    {
-    "word": "exacerbate",
-    "say": "ig-ZAS-er-bayt",
-    "part": "verb",
-    "meaning": "To make a bad situation worse.",
-    "example": "Shouting only exacerbated the argument.",
-    "origin": "Latin acerbus (harsh, bitter).",
-    "synonym": "worsen, aggravate",
-    "antonym": "improve, soothe"
+    "word": "implicit",
+    "say": "im-PLIS-it",
+    "part": "adjective",
+    "meaning": "Suggested but not directly stated.",
+    "example": "There was an implicit warning in her smile.",
+    "origin": "Latin plicare (to fold).",
+    "synonym": "implied, unspoken",
+    "antonym": "explicit, stated"
    },
    {
-    "word": "prolific",
-    "say": "pruh-LIF-ik",
-    "part": "adjective",
-    "meaning": "Producing a great deal of something.",
-    "example": "Mozart was a prolific composer who wrote over 600 works.",
-    "origin": "Latin proles (offspring).",
-    "synonym": "productive, fruitful",
-    "antonym": "unproductive, barren"
+    "word": "aberration",
+    "say": "ab-uh-RAY-shuhn",
+    "part": "noun",
+    "meaning": "Something that differs from what is normal.",
+    "example": "The warm day in January was an aberration.",
+    "origin": "Latin errare (to wander).",
+    "synonym": "oddity, deviation",
+    "antonym": "norm, regularity"
    }
   ],
   "4": [
    {
-    "word": "vicissitude",
-    "say": "vih-SIS-ih-tood",
+    "word": "facetious",
+    "say": "fuh-SEE-shuhs",
+    "part": "adjective",
+    "meaning": "Joking, often at the wrong time.",
+    "example": "Ignore his facetious answer to the survey.",
+    "origin": "Latin facetia (jest).",
+    "synonym": "flippant, joking",
+    "antonym": "serious, solemn"
+   },
+   {
+    "word": "penchant",
+    "say": "PEN-chuhnt",
     "part": "noun",
-    "meaning": "A change of fortune, often an unwelcome one.",
-    "example": "The family stayed close through every vicissitude.",
-    "origin": "Latin vicis (change, turn).",
-    "synonym": "fluctuation, twist",
-    "antonym": "stability, constancy"
+    "meaning": "A strong liking for something.",
+    "example": "He has a penchant for silly socks.",
+    "origin": "French pencher (to lean).",
+    "synonym": "fondness, inclination",
+    "antonym": "dislike, aversion"
    },
    {
-    "word": "inscrutable",
-    "say": "in-SKROO-tuh-buhl",
-    "part": "adjective",
-    "meaning": "Impossible to read or understand.",
-    "example": "Her inscrutable smile gave away nothing.",
-    "origin": "Latin in (not) + scrutari (to search).",
-    "synonym": "mysterious, unreadable",
-    "antonym": "transparent, obvious"
-   },
-   {
-    "word": "garrulous",
-    "say": "GAIR-uh-luhs",
-    "part": "adjective",
-    "meaning": "Talking a great deal, especially about unimportant things.",
-    "example": "Our garrulous guide had a story for every street corner.",
-    "origin": "Latin garrire (to chatter).",
-    "synonym": "talkative, chatty",
-    "antonym": "quiet, reserved"
+    "word": "conflagration",
+    "say": "kon-fluh-GRAY-shuhn",
+    "part": "noun",
+    "meaning": "A large, destructive fire.",
+    "example": "The conflagration destroyed much of the old city.",
+    "origin": "Latin flagrare (to blaze).",
+    "synonym": "inferno, blaze",
+    "antonym": "spark, flicker"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "Why do your fingertips wrinkle after a long bath?",
+     "q": "What makes popcorn pop?",
      "options": [
-      "They soak up water like a sponge",
-      "Nerves make tiny blood vessels shrink",
-      "The soap shrinks your skin"
+      "Air pushes on the shell",
+      "Water inside turns to steam",
+      "Oil soaks in"
      ],
      "answer": 1,
-     "why": "Your nervous system narrows blood vessels under the skin, which pulls the surface into folds. Doctors noticed that fingers with damaged nerves do not wrinkle! The grooves may work like tire treads, helping you grip wet things."
+     "why": "Each kernel holds a drop of water inside a hard hull. When heated, the water becomes steam and the pressure builds until the hull bursts. The soft starch puffs out and turns inside out."
     },
     {
-     "q": "About how much of the oxygen made on Earth each year comes from the ocean?",
+     "q": "Why can ants carry things much heavier than themselves?",
      "options": [
-      "Almost none",
-      "About one tenth",
-      "About half"
+      "They use magnets",
+      "Small bodies are strong for their weight",
+      "They have metal legs"
      ],
-     "answer": 2,
-     "why": "Tiny drifting organisms called phytoplankton use sunlight to make food, just as land plants do, and give off oxygen. One kind, Prochlorococcus, is so small that thousands would fit across your thumbnail. Ocean life also uses up most of the oxygen it makes."
+     "answer": 1,
+     "why": "As an animal gets bigger, its weight grows faster than its muscle strength. Tiny animals therefore have a lot of strength to spare. An ant as big as a person could not even stand up."
     },
     {
-     "q": "🏛️ History: Kwanzaa begins today, December 26. When was it first celebrated?",
+     "q": "🏛️ History: Which part of the U.S. government makes the laws?",
      "options": [
-      "1966",
-      "1776",
-      "1866"
+      "Congress",
+      "The Supreme Court",
+      "The President alone"
      ],
      "answer": 0,
-     "why": "Maulana Karenga, a professor in California, created this seven-day celebration of African American culture. Its name comes from a Swahili phrase meaning “first fruits.” Each night, families light a candle for one of seven principles, such as unity and creativity. This year marks 60 years."
+     "why": "The Constitution splits power three ways. Congress writes laws, the President carries them out, and the courts decide what they mean. Each branch can limit the others."
     }
    ],
    "news": [
     {
-     "title": "🐍 More than 70 new species in one year",
-     "date": "Dec 21",
-     "source": "Discover Wildlife",
-     "url": "https://www.discoverwildlife.com/prehistoric-life/american-museum-of-natural-history-2026-discoveries",
-     "text": "Scientists at the American Museum of Natural History in New York helped name more than 70 new species this year. One is a night-hunting snake from New Guinea named after the rock guitarist Slash. Another is a giant sea reptile that grew about 43 feet long, roughly the length of a school bus. Some species came from fossils that had been sitting in museum collections for years!",
-     "why": "A species needs a name and a description before people can study it or protect it. Old collections still hold surprises for anyone who looks closely.",
-     "question": "If you discovered a new animal, what would you name it, and why?"
+     "title": "🌸 A 100-million-year-old flower was hiding inside a rock",
+     "date": "Dec 25",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+     "text": "A scientist was scanning a borrowed museum rock to study one fossil flower when a second one showed up inside. The rock was collected in Kansas in the 1800s. The flower is about 100 million years old and smaller than a grain of rice. Its tissue has rotted away, leaving a flower-shaped hollow that scanning revealed. The study came out in 2026.",
+     "why": "It is a rare clue about early relatives of plants like grasses and palms. Scientists are not yet sure where it fits in the plant family tree.",
+     "question": "What else might be hiding inside rocks already sitting in museums?"
     },
     {
-     "title": "🌉 The world's largest wildlife bridge opens",
-     "date": "Dec 3",
-     "source": "NewsForKids.net",
-     "url": "https://newsforkids.net/articles/2026/12/03/worlds-largest-wildlife-crossing-bridge-opens/",
-     "text": "A bridge built for animals has opened over a busy 10-lane highway near Los Angeles, California. It is covered with soil and native plants, so it feels like part of the hills. The Wallis Annenberg Wildlife Crossing cost about $114 million, and thousands of people donated. Coyotes, birds and lizards have already been spotted on it.",
-     "why": "The highway had cut mountain lions off from one another. A safe path lets them find food and mates, and it keeps drivers safer too.",
-     "question": "How would you persuade a shy animal to use a brand-new bridge?"
+     "title": "🐋 About 16,000 big whales are feasting off East Greenland",
+     "date": "Dec 25",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+     "text": "Whales that were once rare along East Greenland now gather there by the thousands. In a study published in 2026, scientists estimated that in summer 2024 the area held at least 4,000 humpback, 6,000 fin and 6,000 minke whales. The sea surface there has warmed about 2°C since the 1990s, and sea ice has shrunk, opening new feeding waters.",
+     "why": "It shows how quickly ocean life can move when the climate changes. The counts are estimates, and only 15 whales were tracked by satellite.",
+     "question": "If whales move into a new area, which other animals might be affected?"
     },
     {
-     "title": "☄️ What is a meteor shower?",
-     "date": "Dec 18",
-     "source": "EarthSky",
-     "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
-     "text": "A meteor shower happens when Earth passes through a trail of dust left by a comet or an asteroid. The bits hit our air so fast that they glow as streaks of light. The next one, the Quadrantids, peaks on the night of January 3 to 4. It comes from an object called 2003 EH1, which may be a comet that has run out of ice. The Moon will be a thin crescent, so the sky should be nice and dark.",
-     "why": "Meteor showers come back at the same time each year because Earth crosses the same dusty trail every time around the Sun.",
-     "question": "Why might it help to let your eyes get used to the dark before looking for meteors?"
+     "title": "💉 What is a vaccine?",
+     "date": "Explainer",
+     "source": "Learn more: Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Vaccine",
+     "text": "A vaccine teaches your body to recognize a germ before you catch it. It may hold a weak or dead germ, a small piece of one, or instructions for making a piece. Your immune system practices on it and remembers. If the real germ shows up, your body is ready.",
+     "why": "Vaccines wiped out smallpox and made many other diseases rare.",
+     "question": "Why might it help the whole class when most students are vaccinated?"
     }
    ],
    "quiz": [
     {
-     "q": "Why was the wildlife bridge built near Los Angeles?",
+     "q": "How did scientists find the hidden flower?",
      "options": [
-      "To give drivers a view",
-      "To hold a zoo",
-      "To let animals cross a highway safely"
+      "By growing a seed found in the rock",
+      "By cracking the rock open with a hammer",
+      "By scanning the rock with X-rays (micro-CT)"
      ],
      "answer": 2
     },
     {
-     "q": "Meteor showers happen when Earth passes through...",
+     "q": "About how many whales did scientists estimate were there in summer 2024?",
      "options": [
-      "a trail of dust",
-      "the Sun's shadow",
-      "a cloud of rain"
+      "About 1,600",
+      "About 16,000",
+      "About 160"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "Which living things make about half of Earth's oxygen?",
+     "q": "What does a vaccine train?",
      "options": [
-      "Whales",
-      "Ocean phytoplankton",
-      "Mushrooms"
+      "Your eyesight",
+      "Your immune system",
+      "Your muscles"
      ],
      "answer": 1
     }
@@ -242,90 +242,90 @@
   "c": {
    "facts": [
     {
-     "q": "How can a gecko walk up smooth glass?",
+     "q": "What do enzymes do in your body?",
      "options": [
-      "Sticky glue on its toes",
-      "Suction cups",
-      "Weak forces between molecules"
-     ],
-     "answer": 2,
-     "why": "Its toes are covered in tiny hairs that split into hundreds of thousands of even tinier tips. Each tip gets so close to the surface that molecules weakly attract each other, an effect called van der Waals forces. Added together, they easily hold the gecko, and it lets go by changing the angle of its toes."
-    },
-    {
-     "q": "Add the first 10 odd numbers: 1 + 3 + 5 + ... + 19. What do you get?",
-     "options": [
-      "100",
-      "99",
-      "110"
-     ],
-     "answer": 0,
-     "why": "The sum of the first n odd numbers is always n squared, so 10 gives 100. Picture a square of dots: to grow it from 3 by 3 to 4 by 4, you add an L-shaped border of 7 dots, which is the next odd number."
-    },
-    {
-     "q": "🏛️ History: On December 26, 1898, Marie and Pierre Curie announced that they had found evidence of which new element?",
-     "options": [
-      "Oxygen",
-      "Radium",
-      "Helium"
+      "Carry oxygen",
+      "Speed up chemical reactions",
+      "Store memories"
      ],
      "answer": 1,
-     "why": "They and Gustave Bémont noticed that a uranium ore gave off far more radiation than its uranium could explain. Purifying a tenth of a gram of radium chloride took Marie Curie years and tons of ore. She remains the only person to win Nobel Prizes in two different sciences, physics and chemistry."
+     "why": "An enzyme holds molecules in just the right position to react and is not used up itself. Without them, digestion would be far too slow to keep you alive. Each one fits only certain molecules."
+    },
+    {
+     "q": "Why do coastal cities have milder weather than inland cities?",
+     "options": [
+      "Salt air blocks sunlight",
+      "Water heats and cools slowly",
+      "Sand gives off cold"
+     ],
+     "answer": 1,
+     "why": "Water needs a lot of energy to change temperature. The ocean soaks up heat in summer and releases it in winter, which evens out the climate nearby."
+    },
+    {
+     "q": "🏛️ History: Where does the word algebra come from?",
+     "options": [
+      "A French king",
+      "An Arabic book title",
+      "A Greek island"
+     ],
+     "answer": 1,
+     "why": "Al-Khwarizmi worked in Baghdad around the year 820. \"Al-jabr\" in his title means restoring, as in moving terms to balance an equation. His own name gave us the word algorithm."
     }
    ],
    "news": [
     {
-     "title": "🦖 One famous dinosaur may really be four",
-     "date": "Dec 9",
-     "source": "StudyFinds",
-     "url": "https://studyfinds.com/velociraptor-different-dinosaur/",
-     "text": "Fossils long labeled Velociraptor mongoliensis may belong to four species, according to a study in the journal PNAS. Researchers first measured alligator skulls to learn how much members of one living species normally differ. They then applied that statistical model to ten fossil specimens. Some differed too much to be the same animal. One was even moved to a new genus, Pterolestes.",
-     "why": "It raises a basic question: how different must two skeletons be to count as separate species? The model scored about 94% on living crocodilians, but it has not been proven on dinosaurs, so other experts want more tests.",
-     "question": "What are the risks of using alligators to judge how much dinosaurs varied?"
+     "title": "🐟 A cancer is spreading from catfish to catfish",
+     "date": "Dec 22",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+     "text": "Cancer normally starts from an animal's own cells and stays with that animal. In a study published in Nature in 2026, scientists reported a melanoma that passes between brown bullhead catfish in Lake Memphremagog, on the Vermont and Quebec border. It is the first contagious cancer found in a freshwater animal. About 30% of the lake's bullheads are estimated to be affected.",
+     "why": "Contagious cancers are extremely rare, so each one teaches how cells can evade an immune system. It poses no known danger to people, and how it spreads is still unknown.",
+     "question": "Why might another fish's immune system fail to reject these foreign cells?"
     },
     {
-     "title": "🦇 “Bat-friendly” lights may not be so friendly",
-     "date": "Dec 23",
-     "source": "BrightSurf / University of Bath",
-     "url": "https://www.brightsurf.com/news/1ZZPMDY1/new-study-finds-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-after-all.html",
-     "text": "Amber LED lights are often sold as safe for bats. Researchers in England tested that claim at eight roosts of lesser horseshoe bats, comparing dark nights with nights under white or amber light. Compared with darkness, bats came out about 16 minutes later under white light and about 15 minutes later under amber. White light also kept some bats from coming out at all.",
-     "why": "Insects are most plentiful around dusk, so a late start may cost a bat food. The study covered one species in one region, and long-term effects are unknown. The team says less light works better than a different color.",
-     "question": "What evidence should a company need before it labels a product “wildlife-friendly”?"
+     "title": "🕳️ A huge black hole from when the universe was young",
+     "date": "Dec 26",
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+     "text": "Astronomers reported in November the most distant quasar yet seen: a bright galaxy core powered by a feeding black hole. Its light left about 630 million years after the Big Bang. The black hole already weighed about 360 million Suns. It was spotted in the Euclid space telescope's survey and confirmed with other telescopes, including James Webb.",
+     "why": "It is hard to explain how a black hole grew so big so fast. It is feeding slowly now, so it may have grown faster earlier or started out very massive.",
+     "question": "How could you test whether early black holes started out large?"
     },
     {
-     "title": "☀️ What is a perovskite solar cell?",
-     "date": "Dec 24",
-     "source": "BrightSurf / Chinese Academy of Sciences",
-     "url": "https://www.brightsurf.com/news/LN24D5K1/new-annealing-method-enables-low-loss-scaling-of-perovskite-solar-modules.html",
-     "text": "Perovskites are a family of crystals that share one arrangement of atoms. Some absorb light so well that a film thinner than a hair can make electricity, and they may be cheaper to produce than silicon. The trouble is that large panels lose efficiency compared with tiny lab cells. A team in China reports heating the film with quick bursts of light for about 15 seconds instead of 10 to 30 minutes, which cut that loss to 6.3%.",
-     "why": "Perovskites could be used alone or layered with silicon to capture more sunlight. This module was only about 10 square cm, and lasting for years outdoors is still a challenge.",
-     "question": "Which matters more for a solar panel: low cost, high efficiency or long life?"
+     "title": "🌌 What is dark matter?",
+     "date": "Explainer",
+     "source": "Learn more: Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Dark_matter",
+     "text": "Galaxies spin so fast that their visible stars alone could not hold them together. Something unseen must supply extra gravity. Astronomers call it dark matter, and it seems to outweigh ordinary matter by about five to one. It gives off no light, and no one has yet detected a particle of it directly.",
+     "why": "It shaped how galaxies formed. Some scientists test another idea: that our theory of gravity needs changing.",
+     "question": "When is it reasonable to believe in something you cannot see?"
     }
    ],
    "quiz": [
     {
-     "q": "What did researchers study first to judge the Velociraptor fossils?",
+     "q": "What is unusual about this cancer?",
      "options": [
-      "Bird feathers",
-      "Lizard tails",
-      "Alligator skulls"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "In the bat study, amber light compared with white light was...",
-     "options": [
-      "almost as disruptive",
-      "completely harmless",
-      "preferred by bats"
+      "Living cancer cells pass from one fish to another",
+      "It is caused by a virus that infects people",
+      "It only appears in fish kept in aquariums"
      ],
      "answer": 0
     },
     {
-     "q": "What is the sum of the first 6 odd numbers?",
+     "q": "When did the light from this quasar set out?",
      "options": [
-      "30",
-      "36",
-      "42"
+      "About 630 years ago",
+      "About 6 billion years after the Big Bang",
+      "About 630 million years after the Big Bang"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "What first suggested that dark matter exists?",
+     "options": [
+      "Dark spots on the Moon",
+      "How fast galaxies spin",
+      "A telescope photo of it"
      ],
      "answer": 1
     }

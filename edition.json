@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-27",
+ "edition": "2026-12-28",
  "trivia": {
-  "q": "Which animal can have thousands of teeth?",
+  "q": "What color were many early farmed carrots?",
   "options": [
-   "A snail",
-   "A horse",
-   "A crocodile"
+   "Pink",
+   "Purple",
+   "Blue"
   ],
-  "answer": 0,
-  "why": "A snail's teeth are microscopic and sit in rows on a ribbon called a radula. It scrapes food like a file."
+  "answer": 1,
+  "why": "Carrots were first farmed in Central Asia, mostly in purple and yellow. Orange ones became common in Europe around the 1600s."
  },
  "joke": {
-  "setup": "Why are parallel lines so sad?",
-  "punchline": "They have so much in common, but they'll never meet! 📏"
+  "setup": "Why did the bicycle fall over?",
+  "punchline": "It was two-tired! 🚲"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "humble",
-    "say": "HUHM-buhl",
-    "part": "adjective",
-    "meaning": "Not too proud about yourself.",
-    "example": "The champion stayed humble after her win.",
-    "origin": "Latin humus (ground).",
-    "synonym": "modest, unassuming",
-    "antonym": "proud, boastful"
+    "word": "decrease",
+    "say": "dih-KREES",
+    "part": "verb",
+    "meaning": "To become smaller or fewer.",
+    "example": "Turn off lights to decrease the electric bill.",
+    "origin": "Latin crescere (to grow) with de (down).",
+    "synonym": "lessen, shrink",
+    "antonym": "increase, grow"
    },
    {
-    "word": "expand",
-    "say": "ik-SPAND",
+    "word": "approach",
+    "say": "uh-PROHCH",
     "part": "verb",
-    "meaning": "To become larger.",
-    "example": "Most metals expand when they are heated.",
-    "origin": "Latin pandere (to spread).",
-    "synonym": "grow, spread",
-    "antonym": "shrink, contract"
+    "meaning": "To come closer to something.",
+    "example": "Approach the nest quietly so the birds stay calm.",
+    "origin": "Latin prope (near).",
+    "synonym": "near, draw close",
+    "antonym": "leave, retreat"
    },
    {
-    "word": "imitate",
-    "say": "IM-i-tayt",
+    "word": "mend",
+    "say": "mend",
     "part": "verb",
-    "meaning": "To copy what someone or something does.",
-    "example": "Parrots can imitate human speech.",
-    "origin": "Latin imitari (to copy).",
-    "synonym": "copy, mimic",
-    "antonym": "invent, originate"
+    "meaning": "To repair something broken or torn.",
+    "example": "Grandpa taught me to mend a sock.",
+    "origin": "Short for amend, Latin menda (fault).",
+    "synonym": "fix, repair",
+    "antonym": "break, tear"
    }
   ],
   "2": [
    {
-    "word": "subtle",
-    "say": "SUHT-l",
-    "part": "adjective",
-    "meaning": "Not obvious; hard to notice.",
-    "example": "There is a subtle difference between the two shades.",
-    "origin": "Latin subtilis (finely woven).",
-    "synonym": "slight, faint",
-    "antonym": "obvious, bold"
+    "word": "menace",
+    "say": "MEN-is",
+    "part": "noun",
+    "meaning": "A danger or threat.",
+    "example": "The rusty ladder was a menace.",
+    "origin": "Latin minari (to threaten).",
+    "synonym": "threat, danger",
+    "antonym": "protection, help"
    },
    {
-    "word": "persistent",
-    "say": "per-SIS-tuhnt",
+    "word": "boisterous",
+    "say": "BOI-ster-uhs",
     "part": "adjective",
-    "meaning": "Continuing without giving up.",
-    "example": "Persistent effort solved the puzzle.",
-    "origin": "Latin persistere (to stand firm).",
-    "synonym": "determined, steady",
-    "antonym": "quitting, brief"
+    "meaning": "Noisy, lively and full of energy.",
+    "example": "The boisterous crowd cheered all night.",
+    "origin": "Middle English boistous (rough).",
+    "synonym": "rowdy, lively",
+    "antonym": "quiet, calm"
    },
    {
-    "word": "inhibit",
-    "say": "in-HIB-it",
+    "word": "commend",
+    "say": "kuh-MEND",
     "part": "verb",
-    "meaning": "To hold back or prevent.",
-    "example": "Cold weather can inhibit plant growth.",
-    "origin": "Latin habere (to hold).",
-    "synonym": "restrain, block",
-    "antonym": "encourage, allow"
+    "meaning": "To praise in a formal way.",
+    "example": "The principal will commend the volunteers.",
+    "origin": "Latin mandare (to entrust).",
+    "synonym": "praise, honor",
+    "antonym": "criticize, blame"
    }
   ],
   "3": [
    {
-    "word": "copious",
-    "say": "KOH-pee-uhs",
+    "word": "circumspect",
+    "say": "SUR-kuhm-spekt",
     "part": "adjective",
-    "meaning": "Large in amount.",
-    "example": "She took copious notes during the lecture.",
-    "origin": "Latin copia (plenty).",
-    "synonym": "abundant, plentiful",
-    "antonym": "sparse, scant"
+    "meaning": "Careful to think about risks before acting.",
+    "example": "Be circumspect about what you post online.",
+    "origin": "Latin circum (around) + specere (to look).",
+    "synonym": "cautious, prudent",
+    "antonym": "reckless, careless"
    },
    {
-    "word": "implicit",
-    "say": "im-PLIS-it",
+    "word": "erratic",
+    "say": "ih-RAT-ik",
     "part": "adjective",
-    "meaning": "Suggested but not directly stated.",
-    "example": "There was an implicit warning in her smile.",
-    "origin": "Latin plicare (to fold).",
-    "synonym": "implied, unspoken",
-    "antonym": "explicit, stated"
-   },
-   {
-    "word": "aberration",
-    "say": "ab-uh-RAY-shuhn",
-    "part": "noun",
-    "meaning": "Something that differs from what is normal.",
-    "example": "The warm day in January was an aberration.",
+    "meaning": "Not regular or predictable.",
+    "example": "The kite's erratic path made us laugh.",
     "origin": "Latin errare (to wander).",
-    "synonym": "oddity, deviation",
-    "antonym": "norm, regularity"
+    "synonym": "unpredictable, irregular",
+    "antonym": "steady, consistent"
+   },
+   {
+    "word": "affable",
+    "say": "AF-uh-buhl",
+    "part": "adjective",
+    "meaning": "Friendly and easy to talk to.",
+    "example": "The affable host greeted every guest.",
+    "origin": "Latin fari (to speak).",
+    "synonym": "friendly, genial",
+    "antonym": "unfriendly, cold"
    }
   ],
   "4": [
    {
-    "word": "facetious",
-    "say": "fuh-SEE-shuhs",
+    "word": "diatribe",
+    "say": "DY-uh-tryb",
+    "part": "noun",
+    "meaning": "A long, angry speech.",
+    "example": "The caller launched into a diatribe about parking.",
+    "origin": "Greek diatribe (a passing of time, discourse).",
+    "synonym": "tirade, rant",
+    "antonym": "tribute, compliment"
+   },
+   {
+    "word": "hegemony",
+    "say": "hih-JEM-uh-nee",
+    "part": "noun",
+    "meaning": "Leadership or control by one group over others.",
+    "example": "Athens and Sparta competed for hegemony in Greece.",
+    "origin": "Greek hegemon (leader).",
+    "synonym": "dominance, supremacy",
+    "antonym": "subordination"
+   },
+   {
+    "word": "bucolic",
+    "say": "byoo-KOL-ik",
     "part": "adjective",
-    "meaning": "Joking, often at the wrong time.",
-    "example": "Ignore his facetious answer to the survey.",
-    "origin": "Latin facetia (jest).",
-    "synonym": "flippant, joking",
-    "antonym": "serious, solemn"
-   },
-   {
-    "word": "penchant",
-    "say": "PEN-chuhnt",
-    "part": "noun",
-    "meaning": "A strong liking for something.",
-    "example": "He has a penchant for silly socks.",
-    "origin": "French pencher (to lean).",
-    "synonym": "fondness, inclination",
-    "antonym": "dislike, aversion"
-   },
-   {
-    "word": "conflagration",
-    "say": "kon-fluh-GRAY-shuhn",
-    "part": "noun",
-    "meaning": "A large, destructive fire.",
-    "example": "The conflagration destroyed much of the old city.",
-    "origin": "Latin flagrare (to blaze).",
-    "synonym": "inferno, blaze",
-    "antonym": "spark, flicker"
+    "meaning": "Relating to pleasant country life.",
+    "example": "The painting shows a bucolic scene with sheep.",
+    "origin": "Greek boukolos (cowherd).",
+    "synonym": "rural, pastoral",
+    "antonym": "urban, industrial"
    }
   ]
  },
@@ -150,184 +150,184 @@
   "e": {
    "facts": [
     {
-     "q": "What makes popcorn pop?",
+     "q": "What is unusual about the light of a firefly?",
      "options": [
-      "Air pushes on the shell",
-      "Water inside turns to steam",
-      "Oil soaks in"
+      "It is made of sparks",
+      "It gives off almost no heat",
+      "It works only in rain"
      ],
      "answer": 1,
-     "why": "Each kernel holds a drop of water inside a hard hull. When heated, the water becomes steam and the pressure builds until the hull bursts. The soft starch puffs out and turns inside out."
+     "why": "Fireflies mix chemicals inside their bodies to make light with very little wasted heat. An old-style light bulb turns most of its energy into heat. Each kind of firefly has its own flashing pattern."
     },
     {
-     "q": "Why can ants carry things much heavier than themselves?",
+     "q": "Who has more bones?",
      "options": [
-      "They use magnets",
-      "Small bodies are strong for their weight",
-      "They have metal legs"
-     ],
-     "answer": 1,
-     "why": "As an animal gets bigger, its weight grows faster than its muscle strength. Tiny animals therefore have a lot of strength to spare. An ant as big as a person could not even stand up."
-    },
-    {
-     "q": "🏛️ History: Which part of the U.S. government makes the laws?",
-     "options": [
-      "Congress",
-      "The Supreme Court",
-      "The President alone"
+      "A newborn baby",
+      "An adult",
+      "They have the same number"
      ],
      "answer": 0,
-     "why": "The Constitution splits power three ways. Congress writes laws, the President carries them out, and the courts decide what they mean. Each branch can limit the others."
+     "why": "A baby has around 270 or more bones, while an adult has 206. Many small bones, such as those in the skull and lower spine, slowly join together as a child grows."
+    },
+    {
+     "q": "🏛️ History: What was a big problem on the Titanic in 1912?",
+     "options": [
+      "No captain",
+      "Too few lifeboats",
+      "No radio"
+     ],
+     "answer": 1,
+     "why": "The ship had lifeboat seats for only about half the people on board. After more than 1,500 people died, countries agreed on new safety rules for ships."
     }
    ],
    "news": [
     {
-     "title": "🌸 A 100-million-year-old flower was hiding inside a rock",
-     "date": "Dec 25",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
-     "text": "A scientist was scanning a borrowed museum rock to study one fossil flower when a second one showed up inside. The rock was collected in Kansas in the 1800s. The flower is about 100 million years old and smaller than a grain of rice. Its tissue has rotted away, leaving a flower-shaped hollow that scanning revealed. The study came out in 2026.",
-     "why": "It is a rare clue about early relatives of plants like grasses and palms. Scientists are not yet sure where it fits in the plant family tree.",
-     "question": "What else might be hiding inside rocks already sitting in museums?"
+     "title": "🌍 World leaders clash over the war in Ukraine",
+     "date": "Dec 14",
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
+     "text": "The G20, a gathering of the world's top economies, met in Florida in December. Russia's President Vladimir Putin spoke by video and said Russia is open to a peaceful settlement. European leaders strongly criticized him, saying Russia is responsible for the war, now almost five years old, and that he could end it. Before the summit, President Trump announced three short holiday ceasefires, or pauses in fighting, and a prisoner exchange.",
+     "why": "Meetings like this let leaders press each other face to face or by video. A short ceasefire is a pause, not a peace agreement.",
+     "question": "What would both sides need before a pause in fighting could become lasting peace?"
     },
     {
-     "title": "🐋 About 16,000 big whales are feasting off East Greenland",
-     "date": "Dec 25",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
-     "text": "Whales that were once rare along East Greenland now gather there by the thousands. In a study published in 2026, scientists estimated that in summer 2024 the area held at least 4,000 humpback, 6,000 fin and 6,000 minke whales. The sea surface there has warmed about 2°C since the 1990s, and sea ice has shrunk, opening new feeding waters.",
-     "why": "It shows how quickly ocean life can move when the climate changes. The counts are estimates, and only 15 whales were tracked by satellite.",
-     "question": "If whales move into a new area, which other animals might be affected?"
+     "title": "🚜 A new five-year farm bill becomes law",
+     "date": "Dec 23",
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
+     "text": "A farm bill is a large law covering farming and food help. President Trump signed a new five-year one on December 23, after the Senate passed it 88 to 9. It delays for two years a plan to make some states share the cost of SNAP, which helps people buy food. It also allows year-round sales of gasoline with up to 15% ethanol, a fuel often made from corn. Corn farmers wanted this. Some lawmakers opposed each change.",
+     "why": "The law affects farmers, families who need help buying food and drivers. The SNAP change is only delayed, so the question may return.",
+     "question": "Why might lawmakers put farming and food help together in one law?"
     },
     {
-     "title": "💉 What is a vaccine?",
+     "title": "🦎 What is camouflage?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Vaccine",
-     "text": "A vaccine teaches your body to recognize a germ before you catch it. It may hold a weak or dead germ, a small piece of one, or instructions for making a piece. Your immune system practices on it and remembers. If the real germ shows up, your body is ready.",
-     "why": "Vaccines wiped out smallpox and made many other diseases rare.",
-     "question": "Why might it help the whole class when most students are vaccinated?"
+     "url": "https://en.wikipedia.org/wiki/Camouflage",
+     "text": "Camouflage is coloring or shape that helps something blend in. A stick insect looks like a twig, and an arctic fox turns white in winter. Hunters use it to sneak up, and hunted animals use it to hide. Over many generations, the animals that hid best lived to have babies.",
+     "why": "It shows how living things fit their surroundings, and engineers copy these ideas.",
+     "question": "What pattern would hide you best in your own bedroom?"
     }
    ],
    "quiz": [
     {
-     "q": "How did scientists find the hidden flower?",
+     "q": "How did European leaders respond to Putin's speech?",
      "options": [
-      "By growing a seed found in the rock",
-      "By cracking the rock open with a hammer",
-      "By scanning the rock with X-rays (micro-CT)"
+      "They refused to mention the war",
+      "They praised his speech",
+      "They strongly criticized him"
      ],
      "answer": 2
     },
     {
-     "q": "About how many whales did scientists estimate were there in summer 2024?",
+     "q": "How did the Senate vote on the farm bill?",
      "options": [
-      "About 1,600",
-      "About 16,000",
-      "About 160"
+      "88 to 9 in favor",
+      "51 to 50 in favor",
+      "60 to 40 against"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "q": "What does a vaccine train?",
+     "q": "Why does an arctic fox turn white in winter?",
      "options": [
-      "Your eyesight",
-      "Your immune system",
-      "Your muscles"
+      "To blend in with snow",
+      "To scare birds",
+      "To stay cool"
      ],
-     "answer": 1
+     "answer": 0
     }
    ]
   },
   "c": {
    "facts": [
     {
-     "q": "What do enzymes do in your body?",
+     "q": "If the Sun were replaced by a black hole of the same mass, Earth would...",
      "options": [
-      "Carry oxygen",
-      "Speed up chemical reactions",
-      "Store memories"
+      "be sucked in",
+      "fly off into space",
+      "keep the same orbit"
      ],
-     "answer": 1,
-     "why": "An enzyme holds molecules in just the right position to react and is not used up itself. Without them, digestion would be far too slow to keep you alive. Each one fits only certain molecules."
+     "answer": 2,
+     "why": "Gravity at our distance depends on mass, and that would not change. We would lose sunlight, though. A black hole is only inescapable if you get very close."
     },
     {
-     "q": "Why do coastal cities have milder weather than inland cities?",
+     "q": "A substance has a half-life of 10 years. How much is left after 30 years?",
      "options": [
-      "Salt air blocks sunlight",
-      "Water heats and cools slowly",
-      "Sand gives off cold"
+      "One third",
+      "One eighth",
+      "None"
      ],
      "answer": 1,
-     "why": "Water needs a lot of energy to change temperature. The ocean soaks up heat in summer and releases it in winter, which evens out the climate nearby."
+     "why": "Each half-life cuts what remains in half: 1/2, then 1/4, then 1/8. Carbon-14, with a half-life of about 5,700 years, lets scientists date things that were once alive."
     },
     {
-     "q": "🏛️ History: Where does the word algebra come from?",
+     "q": "🏛️ History: What is Ada Lovelace known for?",
      "options": [
-      "A French king",
-      "An Arabic book title",
-      "A Greek island"
+      "Flying across the Atlantic",
+      "Writing an early program for a computing machine",
+      "Discovering radio waves"
      ],
      "answer": 1,
-     "why": "Al-Khwarizmi worked in Baghdad around the year 820. \"Al-jabr\" in his title means restoring, as in moving terms to balance an equation. His own name gave us the word algorithm."
+     "why": "In 1843 she published notes on Charles Babbage's planned Analytical Engine, with steps for calculating Bernoulli numbers. She also imagined that such machines might one day compose music."
     }
    ],
    "news": [
     {
-     "title": "🐟 A cancer is spreading from catfish to catfish",
+     "title": "🏎️ A 20-year-old becomes Formula One's youngest champion",
+     "date": "Dec 11",
+     "source": "DOGOnews",
+     "url": "https://www.dogonews.com/2026/12/11/kimi-antonelli-makes-formula-one-history",
+     "text": "Italian driver Andrea Kimi Antonelli, who races for Mercedes, became the youngest Formula One World Champion at 20. Sebastian Vettel had set the old record at 23 in 2010. Antonelli secured the title at the Mexico City Grand Prix on November 1 with four races left. He joined Mercedes' junior program at 12, debuted in Formula One in 2025 and is the first Italian champion since 1953.",
+     "why": "His rise shows how teams spot and train drivers from a young age, though his path, which skipped a level, was unusual.",
+     "question": "What are the benefits and risks of starting elite training at 12?"
+    },
+    {
+     "title": "🏛️ Huge mosaic found where Aristotle may have taught Alexander",
      "date": "Dec 22",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-     "text": "Cancer normally starts from an animal's own cells and stays with that animal. In a study published in Nature in 2026, scientists reported a melanoma that passes between brown bullhead catfish in Lake Memphremagog, on the Vermont and Quebec border. It is the first contagious cancer found in a freshwater animal. About 30% of the lake's bullheads are estimated to be affected.",
-     "why": "Contagious cancers are extremely rare, so each one teaches how cells can evade an immune system. It poses no known danger to people, and how it spreads is still unknown.",
-     "question": "Why might another fish's immune system fail to reject these foreign cells?"
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
+     "text": "Archaeologists in northern Greece found a mosaic from the middle of the 4th century B.C. It is made of thousands of tiny pebbles and covers 150 square meters, with flowers and four nymphs who are half woman and half flower. It lies in a royal school where the philosopher Aristotle is believed to have taught the young prince who became Alexander the Great. About half has been cleared so far.",
+     "why": "It offers a look at art around a famous ancient school. The link to Aristotle's lessons is a belief, and half the mosaic is still covered.",
+     "question": "What evidence would convince you that a famous person really used a particular building?"
     },
     {
-     "title": "🕳️ A huge black hole from when the universe was young",
-     "date": "Dec 26",
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
-     "text": "Astronomers reported in November the most distant quasar yet seen: a bright galaxy core powered by a feeding black hole. Its light left about 630 million years after the Big Bang. The black hole already weighed about 360 million Suns. It was spotted in the Euclid space telescope's survey and confirmed with other telescopes, including James Webb.",
-     "why": "It is hard to explain how a black hole grew so big so fast. It is feeding slowly now, so it may have grown faster earlier or started out very massive.",
-     "question": "How could you test whether early black holes started out large?"
-    },
-    {
-     "title": "🌌 What is dark matter?",
+     "title": "🦟 What is a gene drive?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Dark_matter",
-     "text": "Galaxies spin so fast that their visible stars alone could not hold them together. Something unseen must supply extra gravity. Astronomers call it dark matter, and it seems to outweigh ordinary matter by about five to one. It gives off no light, and no one has yet detected a particle of it directly.",
-     "why": "It shaped how galaxies formed. Some scientists test another idea: that our theory of gravity needs changing.",
-     "question": "When is it reasonable to believe in something you cannot see?"
+     "url": "https://en.wikipedia.org/wiki/Gene_drive",
+     "text": "Normally a gene has a 50 percent chance of passing to each child. A gene drive copies itself so that nearly all offspring inherit it. Scientists have used the idea in laboratory mosquitoes to spread genes that could cut down malaria. Releasing them in the wild is still under debate.",
+     "why": "Malaria kills hundreds of thousands of people a year, but a released gene could be hard to call back.",
+     "question": "Who should decide whether to change a wild species?"
     }
    ],
    "quiz": [
     {
-     "q": "What is unusual about this cancer?",
+     "q": "Whose record as youngest champion did Antonelli break?",
      "options": [
-      "Living cancer cells pass from one fish to another",
-      "It is caused by a virus that infects people",
-      "It only appears in fish kept in aquariums"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "When did the light from this quasar set out?",
-     "options": [
-      "About 630 years ago",
-      "About 6 billion years after the Big Bang",
-      "About 630 million years after the Big Bang"
-     ],
-     "answer": 2
-    },
-    {
-     "q": "What first suggested that dark matter exists?",
-     "options": [
-      "Dark spots on the Moon",
-      "How fast galaxies spin",
-      "A telescope photo of it"
+      "Alberto Ascari",
+      "Sebastian Vettel",
+      "Lewis Hamilton"
      ],
      "answer": 1
+    },
+    {
+     "q": "What is the mosaic made of?",
+     "options": [
+      "Carved wood blocks",
+      "Thousands of tiny pebbles",
+      "Painted glass tiles"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "What is unusual about a gene drive?",
+     "options": [
+      "It works only in plants",
+      "It lasts one day",
+      "Nearly all offspring inherit it"
+     ],
+     "answer": 2
     }
    ]
   }

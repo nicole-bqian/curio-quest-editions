@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-28",
+ "edition": "2026-12-29",
  "trivia": {
-  "q": "What color were many early farmed carrots?",
+  "q": "What is the national animal of Scotland?",
   "options": [
-   "Pink",
-   "Purple",
-   "Blue"
+   "The unicorn",
+   "The sheep",
+   "The red fox"
   ],
-  "answer": 1,
-  "why": "Carrots were first farmed in Central Asia, mostly in purple and yellow. Orange ones became common in Europe around the 1600s."
+  "answer": 0,
+  "why": "The unicorn has appeared on Scottish royal symbols for hundreds of years. It stood for strength and independence."
  },
  "joke": {
-  "setup": "Why did the bicycle fall over?",
-  "punchline": "It was two-tired! 🚲"
+  "setup": "What do you call a pig that knows karate?",
+  "punchline": "A pork chop! 🐷"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "decrease",
-    "say": "dih-KREES",
-    "part": "verb",
-    "meaning": "To become smaller or fewer.",
-    "example": "Turn off lights to decrease the electric bill.",
-    "origin": "Latin crescere (to grow) with de (down).",
-    "synonym": "lessen, shrink",
-    "antonym": "increase, grow"
+    "word": "triumph",
+    "say": "TRY-uhmf",
+    "part": "noun",
+    "meaning": "A great success or victory.",
+    "example": "Finishing the race was a triumph.",
+    "origin": "Latin triumphus (a victory parade).",
+    "synonym": "victory, win",
+    "antonym": "defeat, failure"
    },
    {
-    "word": "approach",
-    "say": "uh-PROHCH",
-    "part": "verb",
-    "meaning": "To come closer to something.",
-    "example": "Approach the nest quietly so the birds stay calm.",
-    "origin": "Latin prope (near).",
-    "synonym": "near, draw close",
-    "antonym": "leave, retreat"
+    "word": "essential",
+    "say": "ih-SEN-shuhl",
+    "part": "adjective",
+    "meaning": "Absolutely necessary.",
+    "example": "A helmet is essential when you ride.",
+    "origin": "Latin esse (to be).",
+    "synonym": "necessary, vital",
+    "antonym": "optional, extra"
    },
    {
-    "word": "mend",
-    "say": "mend",
-    "part": "verb",
-    "meaning": "To repair something broken or torn.",
-    "example": "Grandpa taught me to mend a sock.",
-    "origin": "Short for amend, Latin menda (fault).",
-    "synonym": "fix, repair",
-    "antonym": "break, tear"
+    "word": "familiar",
+    "say": "fuh-MIL-yer",
+    "part": "adjective",
+    "meaning": "Well known to you.",
+    "example": "I heard a familiar voice in the crowd.",
+    "origin": "Latin familia (household).",
+    "synonym": "known, recognizable",
+    "antonym": "strange, unknown"
    }
   ],
   "2": [
    {
-    "word": "menace",
-    "say": "MEN-is",
+    "word": "remorse",
+    "say": "rih-MORS",
     "part": "noun",
-    "meaning": "A danger or threat.",
-    "example": "The rusty ladder was a menace.",
-    "origin": "Latin minari (to threaten).",
-    "synonym": "threat, danger",
-    "antonym": "protection, help"
+    "meaning": "Deep regret for doing wrong.",
+    "example": "He felt remorse after the argument.",
+    "origin": "Latin mordere (to bite).",
+    "synonym": "guilt, regret",
+    "antonym": "satisfaction, pride"
    },
    {
-    "word": "boisterous",
-    "say": "BOI-ster-uhs",
+    "word": "meager",
+    "say": "MEE-ger",
     "part": "adjective",
-    "meaning": "Noisy, lively and full of energy.",
-    "example": "The boisterous crowd cheered all night.",
-    "origin": "Middle English boistous (rough).",
-    "synonym": "rowdy, lively",
-    "antonym": "quiet, calm"
+    "meaning": "Too small in amount.",
+    "example": "They shared a meager meal of bread.",
+    "origin": "Latin macer (thin).",
+    "synonym": "scanty, skimpy",
+    "antonym": "plentiful, ample"
    },
    {
-    "word": "commend",
-    "say": "kuh-MEND",
+    "word": "hinder",
+    "say": "HIN-der",
     "part": "verb",
-    "meaning": "To praise in a formal way.",
-    "example": "The principal will commend the volunteers.",
-    "origin": "Latin mandare (to entrust).",
-    "synonym": "praise, honor",
-    "antonym": "criticize, blame"
+    "meaning": "To slow down or get in the way.",
+    "example": "Heavy snow will hinder the rescue.",
+    "origin": "Old English hindrian (to hold back).",
+    "synonym": "obstruct, delay",
+    "antonym": "help, assist"
    }
   ],
   "3": [
    {
-    "word": "circumspect",
-    "say": "SUR-kuhm-spekt",
+    "word": "provincial",
+    "say": "pruh-VIN-shuhl",
     "part": "adjective",
-    "meaning": "Careful to think about risks before acting.",
-    "example": "Be circumspect about what you post online.",
-    "origin": "Latin circum (around) + specere (to look).",
-    "synonym": "cautious, prudent",
-    "antonym": "reckless, careless"
+    "meaning": "Having a narrow view of the world.",
+    "example": "Travel changed his provincial ideas.",
+    "origin": "Latin provincia (province).",
+    "synonym": "narrow-minded, unsophisticated",
+    "antonym": "worldly, cosmopolitan"
    },
    {
-    "word": "erratic",
-    "say": "ih-RAT-ik",
+    "word": "audacious",
+    "say": "aw-DAY-shuhs",
     "part": "adjective",
-    "meaning": "Not regular or predictable.",
-    "example": "The kite's erratic path made us laugh.",
-    "origin": "Latin errare (to wander).",
-    "synonym": "unpredictable, irregular",
-    "antonym": "steady, consistent"
+    "meaning": "Boldly daring.",
+    "example": "The crew planned an audacious rescue.",
+    "origin": "Latin audere (to dare).",
+    "synonym": "daring, bold",
+    "antonym": "timid, cautious"
    },
    {
-    "word": "affable",
-    "say": "AF-uh-buhl",
-    "part": "adjective",
-    "meaning": "Friendly and easy to talk to.",
-    "example": "The affable host greeted every guest.",
-    "origin": "Latin fari (to speak).",
-    "synonym": "friendly, genial",
-    "antonym": "unfriendly, cold"
+    "word": "disparity",
+    "say": "dih-SPAIR-i-tee",
+    "part": "noun",
+    "meaning": "A great or unfair difference.",
+    "example": "The report shows a disparity in school funding.",
+    "origin": "Latin par (equal).",
+    "synonym": "inequality, gap",
+    "antonym": "equality, similarity"
    }
   ],
   "4": [
    {
-    "word": "diatribe",
-    "say": "DY-uh-tryb",
-    "part": "noun",
-    "meaning": "A long, angry speech.",
-    "example": "The caller launched into a diatribe about parking.",
-    "origin": "Greek diatribe (a passing of time, discourse).",
-    "synonym": "tirade, rant",
-    "antonym": "tribute, compliment"
+    "word": "exculpate",
+    "say": "EK-skuhl-payt",
+    "part": "verb",
+    "meaning": "To free from blame.",
+    "example": "The video served to exculpate the driver.",
+    "origin": "Latin culpa (blame).",
+    "synonym": "absolve, vindicate",
+    "antonym": "incriminate, accuse"
    },
    {
-    "word": "hegemony",
-    "say": "hih-JEM-uh-nee",
-    "part": "noun",
-    "meaning": "Leadership or control by one group over others.",
-    "example": "Athens and Sparta competed for hegemony in Greece.",
-    "origin": "Greek hegemon (leader).",
-    "synonym": "dominance, supremacy",
-    "antonym": "subordination"
-   },
-   {
-    "word": "bucolic",
-    "say": "byoo-KOL-ik",
+    "word": "ascetic",
+    "say": "uh-SET-ik",
     "part": "adjective",
-    "meaning": "Relating to pleasant country life.",
-    "example": "The painting shows a bucolic scene with sheep.",
-    "origin": "Greek boukolos (cowherd).",
-    "synonym": "rural, pastoral",
-    "antonym": "urban, industrial"
+    "meaning": "Giving up comforts for a simple life.",
+    "example": "The hermit led an ascetic life in the hills.",
+    "origin": "Greek asketes (one who trains).",
+    "synonym": "self-denying, spartan",
+    "antonym": "indulgent, luxurious"
+   },
+   {
+    "word": "enervate",
+    "say": "EN-er-vayt",
+    "part": "verb",
+    "meaning": "To drain of energy.",
+    "example": "Days of heat can enervate the toughest hiker.",
+    "origin": "Latin nervus (sinew, strength) with e (out).",
+    "synonym": "weaken, tire",
+    "antonym": "energize, strengthen"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "What is unusual about the light of a firefly?",
+     "q": "What pushes an airplane up as it flies?",
      "options": [
-      "It is made of sparks",
-      "It gives off almost no heat",
-      "It works only in rain"
-     ],
-     "answer": 1,
-     "why": "Fireflies mix chemicals inside their bodies to make light with very little wasted heat. An old-style light bulb turns most of its energy into heat. Each kind of firefly has its own flashing pattern."
-    },
-    {
-     "q": "Who has more bones?",
-     "options": [
-      "A newborn baby",
-      "An adult",
-      "They have the same number"
+      "Air turned downward by the wings",
+      "Engines that point down",
+      "Helium in the wings"
      ],
      "answer": 0,
-     "why": "A baby has around 270 or more bones, while an adult has 206. Many small bones, such as those in the skull and lower spine, slowly join together as a child grows."
+     "why": "A tilted, curved wing sends air downward, and the air pushes the wing up in return. Air pressure is also lower above the wing than below it. Together this force is called lift."
     },
     {
-     "q": "🏛️ History: What was a big problem on the Titanic in 1912?",
+     "q": "What makes some people sneeze when they walk into sunlight?",
      "options": [
-      "No captain",
-      "Too few lifeboats",
-      "No radio"
+      "Dust from the Sun",
+      "An inherited reflex",
+      "Warm air in the nose"
      ],
      "answer": 1,
-     "why": "The ship had lifeboat seats for only about half the people on board. After more than 1,500 people died, countries agreed on new safety rules for ships."
+     "why": "Perhaps one person in five has it, and it runs in families. Scientists think signals from bright light may cross over to the nerve that controls sneezing."
+    },
+    {
+     "q": "🏛️ History: What disease swept through Europe in the 1340s?",
+     "options": [
+      "The plague",
+      "The flu",
+      "Smallpox"
+     ],
+     "answer": 0,
+     "why": "Called the Black Death, it killed perhaps a third or more of Europe's people. It was caused by bacteria, often spread by fleas. No one at the time knew about germs."
     }
    ],
    "news": [
     {
-     "title": "🌍 World leaders clash over the war in Ukraine",
-     "date": "Dec 14",
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/putin-tells-the-g20-that-russia-is-open-to-peace-with-ukraine-but-european-leaders-hit-back-hard",
-     "text": "The G20, a gathering of the world's top economies, met in Florida in December. Russia's President Vladimir Putin spoke by video and said Russia is open to a peaceful settlement. European leaders strongly criticized him, saying Russia is responsible for the war, now almost five years old, and that he could end it. Before the summit, President Trump announced three short holiday ceasefires, or pauses in fighting, and a prisoner exchange.",
-     "why": "Meetings like this let leaders press each other face to face or by video. A short ceasefire is a pause, not a peace agreement.",
-     "question": "What would both sides need before a pause in fighting could become lasting peace?"
+     "title": "🏟️ Congress passes new rules for college sports",
+     "date": "Dec 20",
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+     "text": "On December 20, Congress gave final approval to a bill setting national rules for college sports and sent it to the President. The Senate vote was 71 to 27. The bill covers how athletes are paid and when they can switch schools. It gives them five years of eligibility and one transfer without penalty. Starting in 2029, international athletes can fill no more than 20% of top-level Division I rosters.",
+     "why": "Supporters say it will bring stability to college sports. Critics say it effectively limits what athletes can earn while coaches' salaries are not capped.",
+     "question": "Should college athletes be allowed to earn as much as anyone will pay them? Why or why not?"
     },
     {
-     "title": "🚜 A new five-year farm bill becomes law",
-     "date": "Dec 23",
+     "title": "🛣️ Route 66 turns 100, and Native voices add their story",
+     "date": "Dec 22",
      "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/politics/watch-live-trump-expected-to-sign-farm-bill-at-mar-a-lago",
-     "text": "A farm bill is a large law covering farming and food help. President Trump signed a new five-year one on December 23, after the Senate passed it 88 to 9. It delays for two years a plan to make some states share the cost of SNAP, which helps people buy food. It also allows year-round sales of gasoline with up to 15% ethanol, a fuel often made from corn. Corn farmers wanted this. Some lawmakers opposed each change.",
-     "why": "The law affects farmers, families who need help buying food and drivers. The SNAP change is only delayed, so the question may return.",
-     "question": "Why might lawmakers put farming and food help together in one law?"
+     "url": "https://www.pbs.org/newshour/show/indigenous-voices-work-to-tell-route-66s-overlooked-stories",
+     "text": "Route 66, a famous highway about 2,400 miles long from Chicago to Santa Monica, California, turned 100 in 2026. More than 25 tribal nations have lands along or connected to it. Their history has often been left out, and the road has seen stereotyped images and fake Native goods. Museum exhibits, including one in Santa Fe called Route 66 is Indian Country, are now telling Native stories.",
+     "why": "Who gets to tell a place's story shapes what visitors learn about the people who live there.",
+     "question": "What story about your own town might a visitor miss?"
     },
     {
-     "title": "🦎 What is camouflage?",
+     "title": "☁️ What is the water cycle?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Camouflage",
-     "text": "Camouflage is coloring or shape that helps something blend in. A stick insect looks like a twig, and an arctic fox turns white in winter. Hunters use it to sneak up, and hunted animals use it to hide. Over many generations, the animals that hid best lived to have babies.",
-     "why": "It shows how living things fit their surroundings, and engineers copy these ideas.",
-     "question": "What pattern would hide you best in your own bedroom?"
+     "url": "https://en.wikipedia.org/wiki/Water_cycle",
+     "text": "Earth uses the same water over and over. The Sun turns water into vapor, which rises, cools and forms clouds. It falls as rain or snow, runs into rivers or soaks into the ground, and starts again. A drop can spend about nine days in the air but thousands of years in deep ice.",
+     "why": "All the fresh water we drink comes to us through this cycle.",
+     "question": "Could a dinosaur have drunk the water in your glass?"
     }
    ],
    "quiz": [
     {
-     "q": "How did European leaders respond to Putin's speech?",
+     "q": "How many transfers without penalty does the bill give an athlete?",
      "options": [
-      "They refused to mention the war",
-      "They praised his speech",
-      "They strongly criticized him"
+      "As many as they like",
+      "One",
+      "Three"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "How did the Senate vote on the farm bill?",
+     "q": "Where does Route 66 begin and end?",
      "options": [
-      "88 to 9 in favor",
-      "51 to 50 in favor",
-      "60 to 40 against"
+      "Chicago and Santa Monica",
+      "New York and Seattle",
+      "Boston and Miami"
      ],
      "answer": 0
     },
     {
-     "q": "Why does an arctic fox turn white in winter?",
+     "q": "What powers the water cycle?",
      "options": [
-      "To blend in with snow",
-      "To scare birds",
-      "To stay cool"
+      "The Sun",
+      "The Moon",
+      "Volcanoes"
      ],
      "answer": 0
     }
@@ -242,92 +242,92 @@
   "c": {
    "facts": [
     {
-     "q": "If the Sun were replaced by a black hole of the same mass, Earth would...",
+     "q": "How do vaccines protect you?",
      "options": [
-      "be sucked in",
-      "fly off into space",
-      "keep the same orbit"
+      "They train your immune system in advance",
+      "They thicken your skin",
+      "They kill germs in the air"
      ],
-     "answer": 2,
-     "why": "Gravity at our distance depends on mass, and that would not change. We would lose sunlight, though. A black hole is only inescapable if you get very close."
+     "answer": 0,
+     "why": "A vaccine shows your body a harmless piece or version of a germ. Memory cells remain afterward, so if the real germ arrives, your body responds faster and more strongly."
     },
     {
-     "q": "A substance has a half-life of 10 years. How much is left after 30 years?",
+     "q": "Periodical cicadas come out every 13 or 17 years. What is special about these numbers?",
      "options": [
-      "One third",
-      "One eighth",
-      "None"
+      "They are prime",
+      "They are even",
+      "They are perfect squares"
      ],
-     "answer": 1,
-     "why": "Each half-life cuts what remains in half: 1/2, then 1/4, then 1/8. Carbon-14, with a half-life of about 5,700 years, lets scientists date things that were once alive."
+     "answer": 0,
+     "why": "One idea is that prime cycles rarely line up with the shorter cycles of predators. The trick may also keep different broods from mixing. Scientists are still debating how it began."
     },
     {
-     "q": "🏛️ History: What is Ada Lovelace known for?",
+     "q": "🏛️ History: How many electoral votes are needed to win the U.S. presidency?",
      "options": [
-      "Flying across the Atlantic",
-      "Writing an early program for a computing machine",
-      "Discovering radio waves"
+      "50",
+      "270",
+      "435"
      ],
      "answer": 1,
-     "why": "In 1843 she published notes on Charles Babbage's planned Analytical Engine, with steps for calculating Bernoulli numbers. She also imagined that such machines might one day compose music."
+     "why": "There are 538 electors: one for each representative and senator, plus three for Washington, D.C. A majority is 270. Candidates have sometimes won there while losing the popular vote, as in 2000 and 2016."
     }
    ],
    "news": [
     {
-     "title": "🏎️ A 20-year-old becomes Formula One's youngest champion",
-     "date": "Dec 11",
-     "source": "DOGOnews",
-     "url": "https://www.dogonews.com/2026/12/11/kimi-antonelli-makes-formula-one-history",
-     "text": "Italian driver Andrea Kimi Antonelli, who races for Mercedes, became the youngest Formula One World Champion at 20. Sebastian Vettel had set the old record at 23 in 2010. Antonelli secured the title at the Mexico City Grand Prix on November 1 with four races left. He joined Mercedes' junior program at 12, debuted in Formula One in 2025 and is the first Italian champion since 1953.",
-     "why": "His rise shows how teams spot and train drivers from a young age, though his path, which skipped a level, was unusual.",
-     "question": "What are the benefits and risks of starting elite training at 12?"
-    },
-    {
-     "title": "🏛️ Huge mosaic found where Aristotle may have taught Alexander",
+     "title": "🌍 Germany and Namibia near a deal over a genocide",
      "date": "Dec 22",
-     "source": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
-     "text": "Archaeologists in northern Greece found a mosaic from the middle of the 4th century B.C. It is made of thousands of tiny pebbles and covers 150 square meters, with flowers and four nymphs who are half woman and half flower. It lies in a royal school where the philosopher Aristotle is believed to have taught the young prince who became Alexander the Great. About half has been cleared so far.",
-     "why": "It offers a look at art around a famous ancient school. The link to Aristotle's lessons is a belief, and half the mosaic is still covered.",
-     "question": "What evidence would convince you that a famous person really used a particular building?"
+     "source": "PBS News Classroom",
+     "url": "https://www.pbs.org/newshour/classroom/daily-news-lessons/2026/12/namibias-century-long-fight-for-justice-after-germanys-genocide",
+     "text": "More than a century ago, German forces carried out a genocide, an attempt to destroy a people, against the Herero and Nama in Namibia, in southern Africa. Germany and Namibia are now nearing a deal on an apology and $1.2 billion in development aid. Namibians disagree about it. Some argue that an apology and aid are not enough unless the question of who owns the land is also addressed.",
+     "why": "It raises a hard question about what a nation owes the descendants of people it persecuted.",
+     "question": "What can a country do to repair a wrong committed generations ago?"
     },
     {
-     "title": "🦟 What is a gene drive?",
+     "title": "💻 AI chip export bill to become law without a signature",
+     "date": "Dec 27",
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+     "text": "Congress unanimously passed tighter rules on exporting advanced computer chips, which power artificial intelligence. President Trump said he will neither sign nor veto the bill, so it becomes law on January 1. Supporters such as Senator Elizabeth Warren say it helps keep AI technology from being used against the United States. Trump calls it unnecessary and says it harms relations with China, which has warned of retaliation.",
+     "why": "It shows that a bill can become law without a president's signature, and that technology rules can affect trade between countries.",
+     "question": "Who should decide which technologies can be sold abroad: Congress or the President?"
+    },
+    {
+     "title": "🦠 What is antibiotic resistance?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Gene_drive",
-     "text": "Normally a gene has a 50 percent chance of passing to each child. A gene drive copies itself so that nearly all offspring inherit it. Scientists have used the idea in laboratory mosquitoes to spread genes that could cut down malaria. Releasing them in the wild is still under debate.",
-     "why": "Malaria kills hundreds of thousands of people a year, but a released gene could be hard to call back.",
-     "question": "Who should decide whether to change a wild species?"
+     "url": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+     "text": "When an antibiotic kills most bacteria, a few with lucky mutations may survive. They multiply, and some can even pass resistance genes to other bacteria. Over time the drug stops working. This is evolution happening fast enough to watch in a laboratory.",
+     "why": "Resistant infections kill more than a million people a year, and new antibiotics are slow to develop.",
+     "question": "How would you persuade people not to demand antibiotics for a cold?"
     }
    ],
    "quiz": [
     {
-     "q": "Whose record as youngest champion did Antonelli break?",
+     "q": "What is Germany's proposed deal with Namibia built around?",
      "options": [
-      "Alberto Ascari",
-      "Sebastian Vettel",
-      "Lewis Hamilton"
+      "An apology and development aid",
+      "A military alliance",
+      "A new shared border"
      ],
-     "answer": 1
+     "answer": 0
     },
     {
-     "q": "What is the mosaic made of?",
+     "q": "What happens to the chip bill if the President neither signs nor vetoes it?",
      "options": [
-      "Carved wood blocks",
-      "Thousands of tiny pebbles",
-      "Painted glass tiles"
-     ],
-     "answer": 1
-    },
-    {
-     "q": "What is unusual about a gene drive?",
-     "options": [
-      "It works only in plants",
-      "It lasts one day",
-      "Nearly all offspring inherit it"
+      "It goes to the Supreme Court",
+      "It is thrown out",
+      "It becomes law"
      ],
      "answer": 2
+    },
+    {
+     "q": "How do bacteria become resistant?",
+     "options": [
+      "They learn by watching",
+      "Survivors with helpful mutations multiply",
+      "They grow thicker fur"
+     ],
+     "answer": 1
     }
    ]
   }

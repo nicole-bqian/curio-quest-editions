@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-29",
+ "edition": "2026-12-30",
  "trivia": {
-  "q": "What is the national animal of Scotland?",
+  "q": "What does a male Gentoo penguin give to a female?",
   "options": [
-   "The unicorn",
-   "The sheep",
-   "The red fox"
+   "A pebble",
+   "A fish head",
+   "A feather"
   ],
   "answer": 0,
-  "why": "The unicorn has appeared on Scottish royal symbols for hundreds of years. It stood for strength and independence."
+  "why": "Gentoo penguins build nests from stones, so a good pebble is a useful gift. Some penguins steal them from their neighbors."
  },
  "joke": {
-  "setup": "What do you call a pig that knows karate?",
-  "punchline": "A pork chop! 🐷"
+  "setup": "What do you call a sleeping dinosaur?",
+  "punchline": "A dino-snore! 🦕"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "triumph",
-    "say": "TRY-uhmf",
-    "part": "noun",
-    "meaning": "A great success or victory.",
-    "example": "Finishing the race was a triumph.",
-    "origin": "Latin triumphus (a victory parade).",
-    "synonym": "victory, win",
-    "antonym": "defeat, failure"
+    "word": "harsh",
+    "say": "harsh",
+    "part": "adjective",
+    "meaning": "Rough, severe or unkind.",
+    "example": "Few plants survive the harsh desert climate.",
+    "origin": "Middle English harsk (rough).",
+    "synonym": "severe, rough",
+    "antonym": "mild, gentle"
    },
    {
-    "word": "essential",
-    "say": "ih-SEN-shuhl",
+    "word": "ample",
+    "say": "AM-puhl",
     "part": "adjective",
-    "meaning": "Absolutely necessary.",
-    "example": "A helmet is essential when you ride.",
-    "origin": "Latin esse (to be).",
-    "synonym": "necessary, vital",
-    "antonym": "optional, extra"
+    "meaning": "More than enough.",
+    "example": "There is ample space for everyone on the bus.",
+    "origin": "Latin amplus (large).",
+    "synonym": "plenty, abundant",
+    "antonym": "scarce, meager"
    },
    {
-    "word": "familiar",
-    "say": "fuh-MIL-yer",
+    "word": "feeble",
+    "say": "FEE-buhl",
     "part": "adjective",
-    "meaning": "Well known to you.",
-    "example": "I heard a familiar voice in the crowd.",
-    "origin": "Latin familia (household).",
-    "synonym": "known, recognizable",
-    "antonym": "strange, unknown"
+    "meaning": "Weak.",
+    "example": "The flashlight gave off a feeble glow.",
+    "origin": "Latin flebilis (to be wept over).",
+    "synonym": "weak, faint",
+    "antonym": "strong, powerful"
    }
   ],
   "2": [
    {
-    "word": "remorse",
-    "say": "rih-MORS",
-    "part": "noun",
-    "meaning": "Deep regret for doing wrong.",
-    "example": "He felt remorse after the argument.",
-    "origin": "Latin mordere (to bite).",
-    "synonym": "guilt, regret",
-    "antonym": "satisfaction, pride"
-   },
-   {
-    "word": "meager",
-    "say": "MEE-ger",
+    "word": "indifferent",
+    "say": "in-DIF-er-uhnt",
     "part": "adjective",
-    "meaning": "Too small in amount.",
-    "example": "They shared a meager meal of bread.",
-    "origin": "Latin macer (thin).",
-    "synonym": "scanty, skimpy",
-    "antonym": "plentiful, ample"
+    "meaning": "Not caring one way or the other.",
+    "example": "The cat was indifferent to the new toy.",
+    "origin": "Latin in (not) + differre (to differ).",
+    "synonym": "uninterested, unconcerned",
+    "antonym": "caring, enthusiastic"
    },
    {
-    "word": "hinder",
-    "say": "HIN-der",
-    "part": "verb",
-    "meaning": "To slow down or get in the way.",
-    "example": "Heavy snow will hinder the rescue.",
-    "origin": "Old English hindrian (to hold back).",
-    "synonym": "obstruct, delay",
-    "antonym": "help, assist"
+    "word": "deficient",
+    "say": "dih-FISH-uhnt",
+    "part": "adjective",
+    "meaning": "Lacking something needed.",
+    "example": "A diet deficient in iron can make you tired.",
+    "origin": "Latin deficere (to fail).",
+    "synonym": "lacking, insufficient",
+    "antonym": "sufficient, complete"
+   },
+   {
+    "word": "chronic",
+    "say": "KRON-ik",
+    "part": "adjective",
+    "meaning": "Lasting a long time or happening again and again.",
+    "example": "Chronic lateness cost him his spot.",
+    "origin": "Greek khronos (time).",
+    "synonym": "constant, long-lasting",
+    "antonym": "brief, one-time"
    }
   ],
   "3": [
    {
-    "word": "provincial",
-    "say": "pruh-VIN-shuhl",
+    "word": "derivative",
+    "say": "dih-RIV-uh-tiv",
     "part": "adjective",
-    "meaning": "Having a narrow view of the world.",
-    "example": "Travel changed his provincial ideas.",
-    "origin": "Latin provincia (province).",
-    "synonym": "narrow-minded, unsophisticated",
-    "antonym": "worldly, cosmopolitan"
+    "meaning": "Copied from others and not original.",
+    "example": "Critics called the film derivative.",
+    "origin": "Latin rivus (stream).",
+    "synonym": "unoriginal, imitative",
+    "antonym": "original, inventive"
    },
    {
-    "word": "audacious",
-    "say": "aw-DAY-shuhs",
+    "word": "mundane",
+    "say": "muhn-DAYN",
     "part": "adjective",
-    "meaning": "Boldly daring.",
-    "example": "The crew planned an audacious rescue.",
-    "origin": "Latin audere (to dare).",
-    "synonym": "daring, bold",
-    "antonym": "timid, cautious"
+    "meaning": "Ordinary and a little dull.",
+    "example": "Even mundane chores go faster with music.",
+    "origin": "Latin mundus (world).",
+    "synonym": "routine, everyday",
+    "antonym": "exciting, extraordinary"
    },
    {
-    "word": "disparity",
-    "say": "dih-SPAIR-i-tee",
-    "part": "noun",
-    "meaning": "A great or unfair difference.",
-    "example": "The report shows a disparity in school funding.",
-    "origin": "Latin par (equal).",
-    "synonym": "inequality, gap",
-    "antonym": "equality, similarity"
+    "word": "alleviate",
+    "say": "uh-LEE-vee-ayt",
+    "part": "verb",
+    "meaning": "To make pain or a problem less severe.",
+    "example": "Ice can alleviate the swelling.",
+    "origin": "Latin levis (light in weight).",
+    "synonym": "ease, relieve",
+    "antonym": "aggravate, intensify"
    }
   ],
   "4": [
    {
-    "word": "exculpate",
-    "say": "EK-skuhl-payt",
-    "part": "verb",
-    "meaning": "To free from blame.",
-    "example": "The video served to exculpate the driver.",
-    "origin": "Latin culpa (blame).",
-    "synonym": "absolve, vindicate",
-    "antonym": "incriminate, accuse"
+    "word": "dissonance",
+    "say": "DIS-uh-nuhns",
+    "part": "noun",
+    "meaning": "A lack of harmony or agreement.",
+    "example": "There was dissonance between his words and his actions.",
+    "origin": "Latin sonare (to sound).",
+    "synonym": "discord, clash",
+    "antonym": "harmony, accord"
    },
    {
-    "word": "ascetic",
-    "say": "uh-SET-ik",
+    "word": "burgeon",
+    "say": "BUR-juhn",
+    "part": "verb",
+    "meaning": "To grow or develop quickly.",
+    "example": "Online clubs began to burgeon that year.",
+    "origin": "Old French burjon (bud).",
+    "synonym": "flourish, mushroom",
+    "antonym": "wither, dwindle"
+   },
+   {
+    "word": "incipient",
+    "say": "in-SIP-ee-uhnt",
     "part": "adjective",
-    "meaning": "Giving up comforts for a simple life.",
-    "example": "The hermit led an ascetic life in the hills.",
-    "origin": "Greek asketes (one who trains).",
-    "synonym": "self-denying, spartan",
-    "antonym": "indulgent, luxurious"
-   },
-   {
-    "word": "enervate",
-    "say": "EN-er-vayt",
-    "part": "verb",
-    "meaning": "To drain of energy.",
-    "example": "Days of heat can enervate the toughest hiker.",
-    "origin": "Latin nervus (sinew, strength) with e (out).",
-    "synonym": "weaken, tire",
-    "antonym": "energize, strengthen"
+    "meaning": "Just beginning.",
+    "example": "The dentist found an incipient cavity.",
+    "origin": "Latin incipere (to begin).",
+    "synonym": "emerging, budding",
+    "antonym": "final, full-blown"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "What pushes an airplane up as it flies?",
+     "q": "What is the difference between magma and lava?",
      "options": [
-      "Air turned downward by the wings",
-      "Engines that point down",
-      "Helium in the wings"
+      "Magma is always cold",
+      "Lava is made of ash",
+      "Magma is under the ground"
      ],
-     "answer": 0,
-     "why": "A tilted, curved wing sends air downward, and the air pushes the wing up in return. Air pressure is also lower above the wing than below it. Together this force is called lift."
+     "answer": 2,
+     "why": "Both are melted rock. It is called magma below the surface and lava once it comes out. Lava can be hotter than 2,000 degrees Fahrenheit."
     },
     {
-     "q": "What makes some people sneeze when they walk into sunlight?",
+     "q": "Where does sound travel faster?",
      "options": [
-      "Dust from the Sun",
-      "An inherited reflex",
-      "Warm air in the nose"
+      "In empty space",
+      "In water",
+      "In air"
      ],
      "answer": 1,
-     "why": "Perhaps one person in five has it, and it runs in families. Scientists think signals from bright light may cross over to the nerve that controls sneezing."
+     "why": "Sound moves about four times faster in water than in air, because water molecules sit closer together and pass the vibration along quickly. In empty space there is nothing to vibrate, so there is no sound at all."
     },
     {
-     "q": "🏛️ History: What disease swept through Europe in the 1340s?",
+     "q": "🏛️ History: What was finished at Promontory Summit, Utah, in 1869?",
      "options": [
-      "The plague",
-      "The flu",
-      "Smallpox"
+      "The Hoover Dam",
+      "The first airport",
+      "A railroad joining East and West"
      ],
-     "answer": 0,
-     "why": "Called the Black Death, it killed perhaps a third or more of Europe's people. It was caused by bacteria, often spread by fleas. No one at the time knew about germs."
+     "answer": 2,
+     "why": "Thousands of workers, many of them Chinese and Irish immigrants, laid the track. A trip across the country that had taken months could now be made in about a week."
     }
    ],
    "news": [
     {
-     "title": "🏟️ Congress passes new rules for college sports",
-     "date": "Dec 20",
-     "source": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
-     "text": "On December 20, Congress gave final approval to a bill setting national rules for college sports and sent it to the President. The Senate vote was 71 to 27. The bill covers how athletes are paid and when they can switch schools. It gives them five years of eligibility and one transfer without penalty. Starting in 2029, international athletes can fill no more than 20% of top-level Division I rosters.",
-     "why": "Supporters say it will bring stability to college sports. Critics say it effectively limits what athletes can earn while coaches' salaries are not capped.",
-     "question": "Should college athletes be allowed to earn as much as anyone will pay them? Why or why not?"
+     "title": "📜 A 1593 lawsuit about Shakespeare turns up",
+     "date": "Dec 28",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+     "text": "Historian Benjamin Breen found a 1593 court record suing William Shakespeare over an unpaid debt of £40. He searched a database of old English legal records, using an AI tool to help read the Latin handwriting. That year, a bubonic plague outbreak closed London's theaters. Other experts helped confirm the finding.",
+     "why": "Little is known about Shakespeare's early career. The record does not explain what the money was for, and the AI tool can misread words.",
+     "question": "If someone found one paper about your life in 400 years, what might they get wrong?"
     },
     {
-     "title": "🛣️ Route 66 turns 100, and Native voices add their story",
-     "date": "Dec 22",
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/show/indigenous-voices-work-to-tell-route-66s-overlooked-stories",
-     "text": "Route 66, a famous highway about 2,400 miles long from Chicago to Santa Monica, California, turned 100 in 2026. More than 25 tribal nations have lands along or connected to it. Their history has often been left out, and the road has seen stereotyped images and fake Native goods. Museum exhibits, including one in Santa Fe called Route 66 is Indian Country, are now telling Native stories.",
-     "why": "Who gets to tell a place's story shapes what visitors learn about the people who live there.",
-     "question": "What story about your own town might a visitor miss?"
+     "title": "🐢 Baby sea turtles hatch from California nests",
+     "date": "Dec 15",
+     "source": "DOGOnews",
+     "url": "https://www.dogonews.com/2026/12/15/sea-turtles-make-history-on-california-beaches",
+     "text": "In November, 103 baby olive ridley sea turtles were released into the Pacific from Southern California beaches. This species usually nests in warm places such as Mexico and Costa Rica. Biologists moved the eggs to an aquarium when storm waves threatened the nests, then kept them warm in sand until they hatched.",
+     "why": "It is the first recorded natural sea turtle nesting on the US West Coast. The report does not say why the turtles nested so far north.",
+     "question": "When should people step in to protect wild eggs, and when should they leave them?"
     },
     {
-     "title": "☁️ What is the water cycle?",
+     "title": "🦾 What makes something a robot?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Water_cycle",
-     "text": "Earth uses the same water over and over. The Sun turns water into vapor, which rises, cools and forms clouds. It falls as rain or snow, runs into rivers or soaks into the ground, and starts again. A drop can spend about nine days in the air but thousands of years in deep ice.",
-     "why": "All the fresh water we drink comes to us through this cycle.",
-     "question": "Could a dinosaur have drunk the water in your glass?"
+     "url": "https://en.wikipedia.org/wiki/Robot",
+     "text": "A robot is a machine that can sense, decide and act. A robot vacuum feels a wall, chooses a new direction and moves. A blender just does what the switch tells it. The word comes from a 1920 Czech play, from robota, meaning forced labor.",
+     "why": "Robots do jobs that are dangerous, boring or far away, such as exploring Mars.",
+     "question": "Is a dishwasher a robot? Defend your answer."
     }
    ],
    "quiz": [
     {
-     "q": "How many transfers without penalty does the bill give an athlete?",
+     "q": "What was the 1593 record Breen found about?",
      "options": [
-      "As many as they like",
-      "One",
-      "Three"
+      "A new play",
+      "An unpaid debt",
+      "A theater fire"
      ],
      "answer": 1
     },
     {
-     "q": "Where does Route 66 begin and end?",
+     "q": "Why did biologists move the eggs?",
      "options": [
-      "Chicago and Santa Monica",
-      "New York and Seattle",
-      "Boston and Miami"
+      "The sand was being sold",
+      "Storm waves threatened the nests",
+      "The turtles asked for a zoo"
      ],
-     "answer": 0
+     "answer": 1
     },
     {
-     "q": "What powers the water cycle?",
+     "q": "What can a robot do that a simple machine cannot?",
      "options": [
-      "The Sun",
-      "The Moon",
-      "Volcanoes"
+      "Sense and decide",
+      "Move",
+      "Use electricity"
      ],
      "answer": 0
     }
@@ -242,90 +242,90 @@
   "c": {
    "facts": [
     {
-     "q": "How do vaccines protect you?",
+     "q": "Why does a siren sound lower after it passes you?",
      "options": [
-      "They train your immune system in advance",
-      "They thicken your skin",
-      "They kill germs in the air"
-     ],
-     "answer": 0,
-     "why": "A vaccine shows your body a harmless piece or version of a germ. Memory cells remain afterward, so if the real germ arrives, your body responds faster and more strongly."
-    },
-    {
-     "q": "Periodical cicadas come out every 13 or 17 years. What is special about these numbers?",
-     "options": [
-      "They are prime",
-      "They are even",
-      "They are perfect squares"
-     ],
-     "answer": 0,
-     "why": "One idea is that prime cycles rarely line up with the shorter cycles of predators. The trick may also keep different broods from mixing. Scientists are still debating how it began."
-    },
-    {
-     "q": "🏛️ History: How many electoral votes are needed to win the U.S. presidency?",
-     "options": [
-      "50",
-      "270",
-      "435"
+      "It gets quieter",
+      "Its sound waves are stretched out",
+      "The driver changes the tone"
      ],
      "answer": 1,
-     "why": "There are 538 electors: one for each representative and senator, plus three for Washington, D.C. A majority is 270. Candidates have sometimes won there while losing the popular vote, as in 2000 and 2016."
+     "why": "Waves bunch up in front of a moving source and spread out behind it, which changes the pitch. This is the Doppler effect. Astronomers use the same idea with light to tell whether galaxies are moving away."
+    },
+    {
+     "q": "Why do medical tests give some people a fake pill?",
+     "options": [
+      "To compare with the real effect",
+      "To save money",
+      "To trick doctors for fun"
+     ],
+     "answer": 0,
+     "why": "People often feel better simply because they expect to, which is called the placebo effect. If the real drug does no better than the fake one, it probably does not work."
+    },
+    {
+     "q": "🏛️ History: What did Spain and Portugal divide between them in 1494?",
+     "options": [
+      "The Mediterranean Sea",
+      "The Roman Empire",
+      "Lands outside Europe"
+     ],
+     "answer": 2,
+     "why": "The Treaty of Tordesillas drew a line through the Atlantic. That is one reason Brazil speaks Portuguese. The people already living in those lands were not consulted."
     }
    ],
    "news": [
     {
-     "title": "🌍 Germany and Namibia near a deal over a genocide",
+     "title": "📻 Teens use radio to fight Ebola in Congo",
+     "date": "Dec 9",
+     "source": "News For Kids",
+     "url": "https://newsforkids.net/articles/2026/12/09/young-people-use-radio-shows-to-help-fight-ebola/",
+     "text": "In Bunia, a city in the Democratic Republic of Congo, 35 children aged 8 to 17 host radio shows about Ebola, a rare but deadly disease. Some people there doubt it is real or distrust doctors. This strain has no approved vaccine yet, so accurate information matters. The group Save the Children supports the programs.",
+     "why": "Trusted local voices can help people stay safe and seek care. The report does not measure how much the shows have changed the outbreak.",
+     "question": "Why might people believe a young neighbor on the radio more than an outside expert?"
+    },
+    {
+     "title": "🎬 China cancels Dune premiere over costume remark",
      "date": "Dec 22",
-     "source": "PBS News Classroom",
-     "url": "https://www.pbs.org/newshour/classroom/daily-news-lessons/2026/12/namibias-century-long-fight-for-justice-after-germanys-genocide",
-     "text": "More than a century ago, German forces carried out a genocide, an attempt to destroy a people, against the Herero and Nama in Namibia, in southern Africa. Germany and Namibia are now nearing a deal on an apology and $1.2 billion in development aid. Namibians disagree about it. Some argue that an apology and aid are not enough unless the question of who owns the land is also addressed.",
-     "why": "It raises a hard question about what a nation owes the descendants of people it persecuted.",
-     "question": "What can a country do to repair a wrong committed generations ago?"
+     "source": "PBS News (AP)",
+     "url": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
+     "text": "China called off screenings of Dune: Part Three after its costume designer said a Dalai Lama garment inspired one outfit. The Dalai Lama is Tibet's Buddhist leader, living in exile in India since 1959. China says Tibet is part of China and calls him a separatist. He says he seeks self-rule within China.",
+     "why": "It shows how politics can shape which films people get to see. China's Foreign Ministry did not directly address the cancellations.",
+     "question": "Should a government be able to stop a film because of what inspired a costume?"
     },
     {
-     "title": "💻 AI chip export bill to become law without a signature",
-     "date": "Dec 27",
-     "source": "PBS NewsHour (AP)",
-     "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
-     "text": "Congress unanimously passed tighter rules on exporting advanced computer chips, which power artificial intelligence. President Trump said he will neither sign nor veto the bill, so it becomes law on January 1. Supporters such as Senator Elizabeth Warren say it helps keep AI technology from being used against the United States. Trump calls it unnecessary and says it harms relations with China, which has warned of retaliation.",
-     "why": "It shows that a bill can become law without a president's signature, and that technology rules can affect trade between countries.",
-     "question": "Who should decide which technologies can be sold abroad: Congress or the President?"
-    },
-    {
-     "title": "🦠 What is antibiotic resistance?",
+     "title": "⛓️ What is a blockchain?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
-     "text": "When an antibiotic kills most bacteria, a few with lucky mutations may survive. They multiply, and some can even pass resistance genes to other bacteria. Over time the drug stops working. This is evolution happening fast enough to watch in a laboratory.",
-     "why": "Resistant infections kill more than a million people a year, and new antibiotics are slow to develop.",
-     "question": "How would you persuade people not to demand antibiotics for a cold?"
+     "url": "https://en.wikipedia.org/wiki/Blockchain",
+     "text": "A blockchain is a shared record kept by many computers at once. Entries are grouped into blocks, and each block includes a code made from the one before it. Changing an old entry would break every later link, so cheating is easy to spot. Bitcoin, started in 2009, was the first major use.",
+     "why": "It allows records without one central keeper, though some systems use a lot of energy and scams are common.",
+     "question": "When is it better to trust one organization than a crowd of computers?"
     }
    ],
    "quiz": [
     {
-     "q": "What is Germany's proposed deal with Namibia built around?",
+     "q": "What do the young hosts in Bunia share on the radio?",
      "options": [
-      "An apology and development aid",
-      "A military alliance",
-      "A new shared border"
+      "Facts about Ebola",
+      "Sports scores",
+      "Music requests"
      ],
      "answer": 0
     },
     {
-     "q": "What happens to the chip bill if the President neither signs nor vetoes it?",
+     "q": "What led China to cancel the Dune events?",
      "options": [
-      "It goes to the Supreme Court",
-      "It is thrown out",
-      "It becomes law"
+      "A ticket price dispute",
+      "A remark about what inspired a costume",
+      "A late film delivery"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "How do bacteria become resistant?",
+     "q": "Why is it hard to change an old block?",
      "options": [
-      "They learn by watching",
-      "Survivors with helpful mutations multiply",
-      "They grow thicker fur"
+      "It is deleted each day",
+      "Every later block would no longer match",
+      "It is stored on paper"
      ],
      "answer": 1
     }

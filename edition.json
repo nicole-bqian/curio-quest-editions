@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-30",
+ "edition": "2026-12-31",
  "trivia": {
-  "q": "What does a male Gentoo penguin give to a female?",
+  "q": "What are the tiny \"seeds\" on the outside of a strawberry?",
   "options": [
-   "A pebble",
-   "A fish head",
-   "A feather"
+   "Insect eggs",
+   "Small dry fruits",
+   "Drops of sugar"
   ],
-  "answer": 0,
-  "why": "Gentoo penguins build nests from stones, so a good pebble is a useful gift. Some penguins steal them from their neighbors."
+  "answer": 1,
+  "why": "Each one is a separate fruit called an achene, with a seed inside. The juicy red part is the swollen base of the flower."
  },
  "joke": {
-  "setup": "What do you call a sleeping dinosaur?",
-  "punchline": "A dino-snore! 🦕"
+  "setup": "How does the Moon know it has eaten enough?",
+  "punchline": "It is full! 🌕"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "harsh",
-    "say": "harsh",
-    "part": "adjective",
-    "meaning": "Rough, severe or unkind.",
-    "example": "Few plants survive the harsh desert climate.",
-    "origin": "Middle English harsk (rough).",
-    "synonym": "severe, rough",
-    "antonym": "mild, gentle"
+    "word": "conceal",
+    "say": "kuhn-SEEL",
+    "part": "verb",
+    "meaning": "To hide something.",
+    "example": "A hat could not conceal his new haircut.",
+    "origin": "Latin celare (to hide).",
+    "synonym": "hide, cover",
+    "antonym": "show, expose"
    },
    {
-    "word": "ample",
-    "say": "AM-puhl",
+    "word": "confident",
+    "say": "KON-fi-duhnt",
     "part": "adjective",
-    "meaning": "More than enough.",
-    "example": "There is ample space for everyone on the bus.",
-    "origin": "Latin amplus (large).",
-    "synonym": "plenty, abundant",
-    "antonym": "scarce, meager"
+    "meaning": "Sure of yourself or of what will happen.",
+    "example": "After practicing, she felt confident on stage.",
+    "origin": "Latin fidere (to trust).",
+    "synonym": "sure, certain",
+    "antonym": "unsure, doubtful"
    },
    {
-    "word": "feeble",
-    "say": "FEE-buhl",
+    "word": "mysterious",
+    "say": "mi-STEER-ee-uhs",
     "part": "adjective",
-    "meaning": "Weak.",
-    "example": "The flashlight gave off a feeble glow.",
-    "origin": "Latin flebilis (to be wept over).",
-    "synonym": "weak, faint",
-    "antonym": "strong, powerful"
+    "meaning": "Strange and hard to explain.",
+    "example": "A mysterious light flickered in the woods.",
+    "origin": "Greek mysterion (secret rite).",
+    "synonym": "puzzling, strange",
+    "antonym": "clear, obvious"
    }
   ],
   "2": [
    {
-    "word": "indifferent",
-    "say": "in-DIF-er-uhnt",
-    "part": "adjective",
-    "meaning": "Not caring one way or the other.",
-    "example": "The cat was indifferent to the new toy.",
-    "origin": "Latin in (not) + differre (to differ).",
-    "synonym": "uninterested, unconcerned",
-    "antonym": "caring, enthusiastic"
+    "word": "aggravate",
+    "say": "AG-ruh-vayt",
+    "part": "verb",
+    "meaning": "To make worse, or to annoy.",
+    "example": "Scratching will aggravate the rash.",
+    "origin": "Latin gravis (heavy).",
+    "synonym": "worsen, irritate",
+    "antonym": "soothe, relieve"
    },
    {
-    "word": "deficient",
-    "say": "dih-FISH-uhnt",
-    "part": "adjective",
-    "meaning": "Lacking something needed.",
-    "example": "A diet deficient in iron can make you tired.",
-    "origin": "Latin deficere (to fail).",
-    "synonym": "lacking, insufficient",
-    "antonym": "sufficient, complete"
+    "word": "blunder",
+    "say": "BLUHN-der",
+    "part": "noun",
+    "meaning": "A careless mistake.",
+    "example": "Forgetting the tent was a serious blunder.",
+    "origin": "Middle English blunderen (to move blindly).",
+    "synonym": "mistake, error",
+    "antonym": "success"
    },
    {
-    "word": "chronic",
-    "say": "KRON-ik",
+    "word": "oblivious",
+    "say": "uh-BLIV-ee-uhs",
     "part": "adjective",
-    "meaning": "Lasting a long time or happening again and again.",
-    "example": "Chronic lateness cost him his spot.",
-    "origin": "Greek khronos (time).",
-    "synonym": "constant, long-lasting",
-    "antonym": "brief, one-time"
+    "meaning": "Not aware of what is happening around you.",
+    "example": "Lost in a book, he was oblivious to the noise.",
+    "origin": "Latin oblivisci (to forget).",
+    "synonym": "unaware, inattentive",
+    "antonym": "aware, alert"
    }
   ],
   "3": [
    {
-    "word": "derivative",
-    "say": "dih-RIV-uh-tiv",
+    "word": "indignant",
+    "say": "in-DIG-nuhnt",
     "part": "adjective",
-    "meaning": "Copied from others and not original.",
-    "example": "Critics called the film derivative.",
-    "origin": "Latin rivus (stream).",
-    "synonym": "unoriginal, imitative",
-    "antonym": "original, inventive"
+    "meaning": "Angry about something unfair.",
+    "example": "She was indignant when he blamed her.",
+    "origin": "Latin dignus (worthy).",
+    "synonym": "outraged, resentful",
+    "antonym": "pleased, content"
    },
    {
-    "word": "mundane",
-    "say": "muhn-DAYN",
+    "word": "opaque",
+    "say": "oh-PAYK",
     "part": "adjective",
-    "meaning": "Ordinary and a little dull.",
-    "example": "Even mundane chores go faster with music.",
-    "origin": "Latin mundus (world).",
-    "synonym": "routine, everyday",
-    "antonym": "exciting, extraordinary"
+    "meaning": "Not letting light through; hard to understand.",
+    "example": "Opaque curtains kept the room dark.",
+    "origin": "Latin opacus (shaded).",
+    "synonym": "cloudy, unclear",
+    "antonym": "transparent, clear"
    },
    {
-    "word": "alleviate",
-    "say": "uh-LEE-vee-ayt",
-    "part": "verb",
-    "meaning": "To make pain or a problem less severe.",
-    "example": "Ice can alleviate the swelling.",
-    "origin": "Latin levis (light in weight).",
-    "synonym": "ease, relieve",
-    "antonym": "aggravate, intensify"
+    "word": "deleterious",
+    "say": "del-i-TEER-ee-uhs",
+    "part": "adjective",
+    "meaning": "Harmful.",
+    "example": "Too little sleep has a deleterious effect on memory.",
+    "origin": "Greek deleterios (noxious).",
+    "synonym": "harmful, damaging",
+    "antonym": "beneficial, helpful"
    }
   ],
   "4": [
    {
-    "word": "dissonance",
-    "say": "DIS-uh-nuhns",
+    "word": "chicanery",
+    "say": "shi-KAY-nuh-ree",
     "part": "noun",
-    "meaning": "A lack of harmony or agreement.",
-    "example": "There was dissonance between his words and his actions.",
-    "origin": "Latin sonare (to sound).",
-    "synonym": "discord, clash",
-    "antonym": "harmony, accord"
+    "meaning": "Clever trickery used to get what you want.",
+    "example": "Voters were tired of political chicanery.",
+    "origin": "French chicaner (to quibble).",
+    "synonym": "trickery, deception",
+    "antonym": "honesty, fairness"
    },
    {
-    "word": "burgeon",
-    "say": "BUR-juhn",
+    "word": "foment",
+    "say": "foh-MENT",
     "part": "verb",
-    "meaning": "To grow or develop quickly.",
-    "example": "Online clubs began to burgeon that year.",
-    "origin": "Old French burjon (bud).",
-    "synonym": "flourish, mushroom",
-    "antonym": "wither, dwindle"
+    "meaning": "To stir up trouble.",
+    "example": "Pamphlets helped foment rebellion.",
+    "origin": "Latin fovere (to warm).",
+    "synonym": "incite, instigate",
+    "antonym": "quell, calm"
    },
    {
-    "word": "incipient",
-    "say": "in-SIP-ee-uhnt",
-    "part": "adjective",
-    "meaning": "Just beginning.",
-    "example": "The dentist found an incipient cavity.",
-    "origin": "Latin incipere (to begin).",
-    "synonym": "emerging, budding",
-    "antonym": "final, full-blown"
+    "word": "antithesis",
+    "say": "an-TITH-uh-sis",
+    "part": "noun",
+    "meaning": "The exact opposite.",
+    "example": "Her tidy desk is the antithesis of mine.",
+    "origin": "Greek anti (against) + thesis (a placing).",
+    "synonym": "opposite, reverse",
+    "antonym": "equivalent, likeness"
    }
   ]
  },
@@ -150,90 +150,90 @@
   "e": {
    "facts": [
     {
-     "q": "What is the difference between magma and lava?",
+     "q": "What is the deepest known part of the ocean?",
      "options": [
-      "Magma is always cold",
-      "Lava is made of ash",
-      "Magma is under the ground"
-     ],
-     "answer": 2,
-     "why": "Both are melted rock. It is called magma below the surface and lava once it comes out. Lava can be hotter than 2,000 degrees Fahrenheit."
-    },
-    {
-     "q": "Where does sound travel faster?",
-     "options": [
-      "In empty space",
-      "In water",
-      "In air"
+      "The Coral Sea",
+      "The Challenger Deep",
+      "The Bermuda Triangle"
      ],
      "answer": 1,
-     "why": "Sound moves about four times faster in water than in air, because water molecules sit closer together and pass the vibration along quickly. In empty space there is nothing to vibrate, so there is no sound at all."
+     "why": "It lies in the Mariana Trench in the Pacific, almost 7 miles down. If Mount Everest stood on the bottom, its peak would still be more than a mile under water."
     },
     {
-     "q": "🏛️ History: What was finished at Promontory Summit, Utah, in 1869?",
+     "q": "Why does a snake flick its tongue?",
      "options": [
-      "The Hoover Dam",
-      "The first airport",
-      "A railroad joining East and West"
+      "To make a warning sound",
+      "To cool down",
+      "To pick up smells"
      ],
      "answer": 2,
-     "why": "Thousands of workers, many of them Chinese and Irish immigrants, laid the track. A trip across the country that had taken months could now be made in about a week."
+     "why": "The tongue collects tiny scent particles and carries them to a sensor in the roof of the mouth. Because the tongue is forked, a snake can tell which side a smell is stronger on."
+    },
+    {
+     "q": "🏛️ History: Which city hosted George Washington's first inauguration in 1789?",
+     "options": [
+      "Boston",
+      "New York City",
+      "Washington, D.C."
+     ],
+     "answer": 1,
+     "why": "New York was the capital when the new government began. The capital moved to Philadelphia in 1790 and then to Washington, D.C., in 1800. Washington himself never lived in the White House."
     }
    ],
    "news": [
     {
-     "title": "📜 A 1593 lawsuit about Shakespeare turns up",
+     "title": "🤝 Russia and Ukraine trade prisoners",
+     "date": "Dec 30",
+     "source": "PBS NewsHour",
+     "url": "https://pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+     "text": "Russia and Ukraine, two neighboring countries at war, each sent home 350 captured soldiers on December 30. Russia's Defense Ministry said the United States and the United Arab Emirates helped arrange it. A ceasefire, which is a pause in fighting, was set to begin for 48 hours around New Year. Both countries kept attacking before it started.",
+     "why": "Swaps and pauses can help people even while a war goes on. They have not yet settled the big disagreements, and each side accused the other of breaking an earlier pause.",
+     "question": "Why might enemies agree to trade prisoners while they are still fighting?"
+    },
+    {
+     "title": "🎖️ New law boosts pay for injured veterans",
      "date": "Dec 28",
-     "source": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
-     "text": "Historian Benjamin Breen found a 1593 court record suing William Shakespeare over an unpaid debt of £40. He searched a database of old English legal records, using an AI tool to help read the Latin handwriting. That year, a bubonic plague outbreak closed London's theaters. Other experts helped confirm the finding.",
-     "why": "Little is known about Shakespeare's early career. The record does not explain what the money was for, and the AI tool can misread words.",
-     "question": "If someone found one paper about your life in 400 years, what might they get wrong?"
+     "source": "PBS NewsHour",
+     "url": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries",
+     "text": "President Trump signed a law on December 28 for veterans, people who served in the military, who retired early because of combat injuries. About 58,000 of them had to give up some retirement pay to receive disability pay; now they can get both. Some groups objected to a first plan that paid for it by cutting other veterans' benefits, so the Senate removed that part.",
+     "why": "A bill often changes before it becomes law, as lawmakers answer criticism about who pays for a new benefit.",
+     "question": "How should lawmakers decide where money for a new benefit comes from?"
     },
     {
-     "title": "🐢 Baby sea turtles hatch from California nests",
-     "date": "Dec 15",
-     "source": "DOGOnews",
-     "url": "https://www.dogonews.com/2026/12/15/sea-turtles-make-history-on-california-beaches",
-     "text": "In November, 103 baby olive ridley sea turtles were released into the Pacific from Southern California beaches. This species usually nests in warm places such as Mexico and Costa Rica. Biologists moved the eggs to an aquarium when storm waves threatened the nests, then kept them warm in sand until they hatched.",
-     "why": "It is the first recorded natural sea turtle nesting on the US West Coast. The report does not say why the turtles nested so far north.",
-     "question": "When should people step in to protect wild eggs, and when should they leave them?"
-    },
-    {
-     "title": "🦾 What makes something a robot?",
+     "title": "☀️ What is a sundial?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Robot",
-     "text": "A robot is a machine that can sense, decide and act. A robot vacuum feels a wall, chooses a new direction and moves. A blender just does what the switch tells it. The word comes from a 1920 Czech play, from robota, meaning forced labor.",
-     "why": "Robots do jobs that are dangerous, boring or far away, such as exploring Mars.",
-     "question": "Is a dishwasher a robot? Defend your answer."
+     "url": "https://en.wikipedia.org/wiki/Sundial",
+     "text": "A sundial tells time with a shadow. As the Sun seems to cross the sky, the shadow of a pointer moves over marked hours. Ancient Egyptians used shadow clocks about 3,500 years ago. In the Northern Hemisphere, the shadow moves in the direction we now call clockwise.",
+     "why": "That may be why clock hands turn the way they do.",
+     "question": "How would you tell time on a cloudy day without a clock?"
     }
    ],
    "quiz": [
     {
-     "q": "What was the 1593 record Breen found about?",
+     "q": "How many captured soldiers did each side send home on December 30?",
      "options": [
-      "A new play",
-      "An unpaid debt",
-      "A theater fire"
+      "35",
+      "350",
+      "3,500"
      ],
      "answer": 1
     },
     {
-     "q": "Why did biologists move the eggs?",
+     "q": "What did the Senate remove from the bill before it passed?",
      "options": [
-      "The sand was being sold",
-      "Storm waves threatened the nests",
-      "The turtles asked for a zoo"
+      "The extra pay for injured veterans",
+      "A plan to pay for it by cutting other veterans' benefits",
+      "The help for caregivers"
      ],
      "answer": 1
     },
     {
-     "q": "What can a robot do that a simple machine cannot?",
+     "q": "What does a sundial use to show time?",
      "options": [
-      "Sense and decide",
-      "Move",
-      "Use electricity"
+      "A shadow",
+      "Dripping water",
+      "Sand"
      ],
      "answer": 0
     }
@@ -242,92 +242,92 @@
   "c": {
    "facts": [
     {
-     "q": "Why does a siren sound lower after it passes you?",
+     "q": "Why do helium and neon rarely react with other elements?",
      "options": [
-      "It gets quieter",
-      "Its sound waves are stretched out",
-      "The driver changes the tone"
-     ],
-     "answer": 1,
-     "why": "Waves bunch up in front of a moving source and spread out behind it, which changes the pitch. This is the Doppler effect. Astronomers use the same idea with light to tell whether galaxies are moving away."
-    },
-    {
-     "q": "Why do medical tests give some people a fake pill?",
-     "options": [
-      "To compare with the real effect",
-      "To save money",
-      "To trick doctors for fun"
+      "Their outer electron shells are full",
+      "They are too heavy",
+      "They are too cold"
      ],
      "answer": 0,
-     "why": "People often feel better simply because they expect to, which is called the placebo effect. If the real drug does no better than the fake one, it probably does not work."
+     "why": "Atoms often react by sharing or trading electrons to fill their outer shell. Noble gases are already full, so they have little reason to combine. That makes helium much safer in balloons than hydrogen."
     },
     {
-     "q": "🏛️ History: What did Spain and Portugal divide between them in 1494?",
+     "q": "About how much would a teaspoon of neutron star weigh on Earth?",
      "options": [
-      "The Mediterranean Sea",
-      "The Roman Empire",
-      "Lands outside Europe"
+      "About one ton",
+      "Less than a feather",
+      "Billions of tons"
      ],
      "answer": 2,
-     "why": "The Treaty of Tordesillas drew a line through the Atlantic. That is one reason Brazil speaks Portuguese. The people already living in those lands were not consulted."
+     "why": "A neutron star packs more mass than the Sun into a ball about 12 miles wide. It forms when a massive star's core collapses and its protons and electrons are squeezed together into neutrons."
+    },
+    {
+     "q": "🏛️ History: Why do federal judges serve \"during good behaviour,\" usually for life?",
+     "options": [
+      "So courts save money",
+      "Because they are elected by judges",
+      "So they can rule without fear of losing their job"
+     ],
+     "answer": 2,
+     "why": "The framers wanted courts to be independent of voters' moods and politicians' pressure. A judge can still be removed if the House impeaches and the Senate convicts."
     }
    ],
    "news": [
     {
-     "title": "📻 Teens use radio to fight Ebola in Congo",
-     "date": "Dec 9",
-     "source": "News For Kids",
-     "url": "https://newsforkids.net/articles/2026/12/09/young-people-use-radio-shows-to-help-fight-ebola/",
-     "text": "In Bunia, a city in the Democratic Republic of Congo, 35 children aged 8 to 17 host radio shows about Ebola, a rare but deadly disease. Some people there doubt it is real or distrust doctors. This strain has no approved vaccine yet, so accurate information matters. The group Save the Children supports the programs.",
-     "why": "Trusted local voices can help people stay safe and seek care. The report does not measure how much the shows have changed the outbreak.",
-     "question": "Why might people believe a young neighbor on the radio more than an outside expert?"
+     "title": "🧸 Squishy toys and a risky microwave trend",
+     "date": "Dec 23",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
+     "text": "U.S. poison centers logged 21,007 squishy-toy exposures in 2026, up nearly 600 percent from the year before. An online trend urges children to microwave the soft toys, which can make them burst and spray hot gel. The Consumer Product Safety Commission, a federal safety agency, warned against it in August. The maker sued over one brand says its toys are safe when used as intended.",
+     "why": "A viral video can spread a risk quickly. The figures come from other news reports, and an exposure does not always mean a serious injury.",
+     "question": "Who should be responsible for stopping a dangerous online trend?"
     },
     {
-     "title": "🎬 China cancels Dune premiere over costume remark",
-     "date": "Dec 22",
-     "source": "PBS News (AP)",
-     "url": "https://www.pbs.org/newshour/arts/why-chinas-dune-event-cancellations-highlight-the-dalai-lamas-significance",
-     "text": "China called off screenings of Dune: Part Three after its costume designer said a Dalai Lama garment inspired one outfit. The Dalai Lama is Tibet's Buddhist leader, living in exile in India since 1959. China says Tibet is part of China and calls him a separatist. He says he seeks self-rule within China.",
-     "why": "It shows how politics can shape which films people get to see. China's Foreign Ministry did not directly address the cancellations.",
-     "question": "Should a government be able to stop a film because of what inspired a costume?"
+     "title": "🐦 A 1953 shipwreck is oiling seabirds",
+     "date": "Dec 29",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
+     "text": "By December 28, rescuers in California had taken in 555 oiled birds. The oil matches samples from the S.S. Jacob Luckenbach, a steamship that sank near San Francisco in 1953. Storms and high tides from a strong El Niño, a Pacific warming pattern that shifts weather, likely moved the wreck. A 2002 salvage removed some oil and sealed the rest inside.",
+     "why": "Old wrecks can harm wildlife for decades. The link to storms is likely rather than proven, and the article does not say whether the leak has stopped.",
+     "question": "Is it worth paying to remove all the oil from old wrecks?"
     },
     {
-     "title": "⛓️ What is a blockchain?",
+     "title": "♟️ What is game theory?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Blockchain",
-     "text": "A blockchain is a shared record kept by many computers at once. Entries are grouped into blocks, and each block includes a code made from the one before it. Changing an old entry would break every later link, so cheating is easy to spot. Bitcoin, started in 2009, was the first major use.",
-     "why": "It allows records without one central keeper, though some systems use a lot of energy and scams are common.",
-     "question": "When is it better to trust one organization than a crowd of computers?"
+     "url": "https://en.wikipedia.org/wiki/Game_theory",
+     "text": "Game theory studies choices whose results depend on what others choose. In the Prisoner's Dilemma, two people each do better by betraying the other, yet both end up worse off than if they had cooperated. In repeated games, cooperation often wins, because people remember.",
+     "why": "It is used to study auctions, arms races, sports and even animal behavior.",
+     "question": "When have you cooperated with someone because you knew you would meet again?"
     }
    ],
    "quiz": [
     {
-     "q": "What do the young hosts in Bunia share on the radio?",
+     "q": "What can happen when a squishy toy is microwaved?",
      "options": [
-      "Facts about Ebola",
-      "Sports scores",
-      "Music requests"
-     ],
-     "answer": 0
-    },
-    {
-     "q": "What led China to cancel the Dune events?",
-     "options": [
-      "A ticket price dispute",
-      "A remark about what inspired a costume",
-      "A late film delivery"
+      "It becomes safer to squeeze",
+      "It can burst and spray hot gel",
+      "It turns into hard plastic"
      ],
      "answer": 1
     },
     {
-     "q": "Why is it hard to change an old block?",
+     "q": "Where did the oil on the birds come from?",
      "options": [
-      "It is deleted each day",
-      "Every later block would no longer match",
-      "It is stored on paper"
+      "A new offshore drilling rig",
+      "A truck spill on a highway",
+      "A ship that sank in 1953"
      ],
-     "answer": 1
+     "answer": 2
+    },
+    {
+     "q": "What often makes cooperation more likely?",
+     "options": [
+      "Playing once",
+      "Playing in silence",
+      "Playing repeatedly"
+     ],
+     "answer": 2
     }
    ]
   }

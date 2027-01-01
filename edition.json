@@ -1,148 +1,148 @@
 {
  "format": 1,
- "edition": "2026-12-31",
+ "edition": "2027-01-01",
  "trivia": {
-  "q": "What are the tiny \"seeds\" on the outside of a strawberry?",
+  "q": "What does the name Sahara come from?",
   "options": [
-   "Insect eggs",
-   "Small dry fruits",
-   "Drops of sugar"
+   "A kind of camel",
+   "A queen's name",
+   "An Arabic word for desert"
   ],
-  "answer": 1,
-  "why": "Each one is a separate fruit called an achene, with a seed inside. The juicy red part is the swollen base of the flower."
+  "answer": 2,
+  "why": "So saying \"Sahara Desert\" is a bit like saying \"Desert Desert.\""
  },
  "joke": {
-  "setup": "How does the Moon know it has eaten enough?",
-  "punchline": "It is full! 🌕"
+  "setup": "What do you call cheese that isn't yours?",
+  "punchline": "Nacho cheese! 🧀"
  },
  "challenge": "Use one of today's words at dinner. Bonus smile if nobody notices you planned it.",
  "words": {
   "1": [
    {
-    "word": "conceal",
-    "say": "kuhn-SEEL",
-    "part": "verb",
-    "meaning": "To hide something.",
-    "example": "A hat could not conceal his new haircut.",
-    "origin": "Latin celare (to hide).",
-    "synonym": "hide, cover",
-    "antonym": "show, expose"
+    "word": "drowsy",
+    "say": "DROU-zee",
+    "part": "adjective",
+    "meaning": "Sleepy.",
+    "example": "The warm car made us drowsy.",
+    "origin": "Old English drusian (to sink, be slow).",
+    "synonym": "sleepy, tired",
+    "antonym": "alert, awake"
    },
    {
-    "word": "confident",
-    "say": "KON-fi-duhnt",
+    "word": "determined",
+    "say": "dih-TUR-mind",
     "part": "adjective",
-    "meaning": "Sure of yourself or of what will happen.",
-    "example": "After practicing, she felt confident on stage.",
-    "origin": "Latin fidere (to trust).",
-    "synonym": "sure, certain",
-    "antonym": "unsure, doubtful"
+    "meaning": "Having made a firm decision to do something.",
+    "example": "The determined runner finished despite the rain.",
+    "origin": "Latin terminus (limit, end).",
+    "synonym": "firm, persistent",
+    "antonym": "wavering, halfhearted"
    },
    {
-    "word": "mysterious",
-    "say": "mi-STEER-ee-uhs",
+    "word": "exhausted",
+    "say": "ig-ZAWS-tid",
     "part": "adjective",
-    "meaning": "Strange and hard to explain.",
-    "example": "A mysterious light flickered in the woods.",
-    "origin": "Greek mysterion (secret rite).",
-    "synonym": "puzzling, strange",
-    "antonym": "clear, obvious"
+    "meaning": "Very tired.",
+    "example": "The exhausted climbers fell asleep at once.",
+    "origin": "Latin haurire (to draw off, drain).",
+    "synonym": "worn out, weary",
+    "antonym": "energetic, rested"
    }
   ],
   "2": [
    {
-    "word": "aggravate",
-    "say": "AG-ruh-vayt",
+    "word": "contaminate",
+    "say": "kuhn-TAM-uh-nayt",
     "part": "verb",
-    "meaning": "To make worse, or to annoy.",
-    "example": "Scratching will aggravate the rash.",
-    "origin": "Latin gravis (heavy).",
-    "synonym": "worsen, irritate",
-    "antonym": "soothe, relieve"
+    "meaning": "To make something dirty or unsafe.",
+    "example": "Oil can contaminate a river for years.",
+    "origin": "Latin contaminare (to make impure).",
+    "synonym": "pollute, taint",
+    "antonym": "purify, clean"
    },
    {
-    "word": "blunder",
-    "say": "BLUHN-der",
+    "word": "endeavor",
+    "say": "en-DEV-er",
     "part": "noun",
-    "meaning": "A careless mistake.",
-    "example": "Forgetting the tent was a serious blunder.",
-    "origin": "Middle English blunderen (to move blindly).",
-    "synonym": "mistake, error",
-    "antonym": "success"
+    "meaning": "A serious attempt.",
+    "example": "Climbing Everest is a risky endeavor.",
+    "origin": "Old French deveir (duty).",
+    "synonym": "effort, undertaking",
+    "antonym": "idleness"
    },
    {
-    "word": "oblivious",
-    "say": "uh-BLIV-ee-uhs",
+    "word": "frivolous",
+    "say": "FRIV-uh-luhs",
     "part": "adjective",
-    "meaning": "Not aware of what is happening around you.",
-    "example": "Lost in a book, he was oblivious to the noise.",
-    "origin": "Latin oblivisci (to forget).",
-    "synonym": "unaware, inattentive",
-    "antonym": "aware, alert"
+    "meaning": "Silly and not serious.",
+    "example": "Do not spend the budget on frivolous things.",
+    "origin": "Latin frivolus (worthless).",
+    "synonym": "silly, trivial",
+    "antonym": "serious, important"
    }
   ],
   "3": [
    {
-    "word": "indignant",
-    "say": "in-DIG-nuhnt",
-    "part": "adjective",
-    "meaning": "Angry about something unfair.",
-    "example": "She was indignant when he blamed her.",
-    "origin": "Latin dignus (worthy).",
-    "synonym": "outraged, resentful",
-    "antonym": "pleased, content"
+    "word": "enigma",
+    "say": "uh-NIG-muh",
+    "part": "noun",
+    "meaning": "A person or thing that is hard to understand.",
+    "example": "How the birds navigate was long an enigma.",
+    "origin": "Greek ainigma (riddle).",
+    "synonym": "mystery, puzzle",
+    "antonym": "known fact"
    },
    {
-    "word": "opaque",
-    "say": "oh-PAYK",
+    "word": "callous",
+    "say": "KAL-uhs",
     "part": "adjective",
-    "meaning": "Not letting light through; hard to understand.",
-    "example": "Opaque curtains kept the room dark.",
-    "origin": "Latin opacus (shaded).",
-    "synonym": "cloudy, unclear",
-    "antonym": "transparent, clear"
+    "meaning": "Not caring about the feelings of others.",
+    "example": "It was callous to laugh at his fall.",
+    "origin": "Latin callum (hard skin).",
+    "synonym": "heartless, unfeeling",
+    "antonym": "kind, sympathetic"
    },
    {
-    "word": "deleterious",
-    "say": "del-i-TEER-ee-uhs",
-    "part": "adjective",
-    "meaning": "Harmful.",
-    "example": "Too little sleep has a deleterious effect on memory.",
-    "origin": "Greek deleterios (noxious).",
-    "synonym": "harmful, damaging",
-    "antonym": "beneficial, helpful"
+    "word": "fallacy",
+    "say": "FAL-uh-see",
+    "part": "noun",
+    "meaning": "A mistaken belief or faulty argument.",
+    "example": "It is a fallacy that lightning never strikes twice.",
+    "origin": "Latin fallere (to deceive).",
+    "synonym": "misconception, error",
+    "antonym": "truth, fact"
    }
   ],
   "4": [
    {
-    "word": "chicanery",
-    "say": "shi-KAY-nuh-ree",
+    "word": "conundrum",
+    "say": "kuh-NUN-druhm",
     "part": "noun",
-    "meaning": "Clever trickery used to get what you want.",
-    "example": "Voters were tired of political chicanery.",
-    "origin": "French chicaner (to quibble).",
-    "synonym": "trickery, deception",
-    "antonym": "honesty, fairness"
+    "meaning": "A difficult problem or riddle.",
+    "example": "How to feed everyone on ten dollars was a conundrum.",
+    "origin": "Origin unknown; probably a joking, made-up Latin word.",
+    "synonym": "puzzle, dilemma",
+    "antonym": "solution, answer"
    },
    {
-    "word": "foment",
-    "say": "foh-MENT",
-    "part": "verb",
-    "meaning": "To stir up trouble.",
-    "example": "Pamphlets helped foment rebellion.",
-    "origin": "Latin fovere (to warm).",
-    "synonym": "incite, instigate",
-    "antonym": "quell, calm"
+    "word": "querulous",
+    "say": "KWER-uh-luhs",
+    "part": "adjective",
+    "meaning": "Complaining in a whiny way.",
+    "example": "A querulous voice rose from the back seat.",
+    "origin": "Latin queri (to complain).",
+    "synonym": "whiny, fretful",
+    "antonym": "cheerful, uncomplaining"
    },
    {
-    "word": "antithesis",
-    "say": "an-TITH-uh-sis",
-    "part": "noun",
-    "meaning": "The exact opposite.",
-    "example": "Her tidy desk is the antithesis of mine.",
-    "origin": "Greek anti (against) + thesis (a placing).",
-    "synonym": "opposite, reverse",
-    "antonym": "equivalent, likeness"
+    "word": "obsequious",
+    "say": "uhb-SEE-kwee-uhs",
+    "part": "adjective",
+    "meaning": "Too eager to please or obey.",
+    "example": "The obsequious waiter bowed after every order.",
+    "origin": "Latin sequi (to follow).",
+    "synonym": "fawning, servile",
+    "antonym": "assertive, domineering"
    }
   ]
  },
@@ -150,184 +150,184 @@
   "e": {
    "facts": [
     {
-     "q": "What is the deepest known part of the ocean?",
+     "q": "What causes goosebumps?",
      "options": [
-      "The Coral Sea",
-      "The Challenger Deep",
-      "The Bermuda Triangle"
+      "Tiny muscles pull up your hairs",
+      "Cold air bubbles in skin",
+      "Blood turns thicker"
      ],
-     "answer": 1,
-     "why": "It lies in the Mariana Trench in the Pacific, almost 7 miles down. If Mount Everest stood on the bottom, its peak would still be more than a mile under water."
+     "answer": 0,
+     "why": "In furry animals, raised hair traps warm air and makes them look bigger to enemies. Humans still have the reflex, even though our body hair is too thin for it to help much."
     },
     {
-     "q": "Why does a snake flick its tongue?",
+     "q": "How can elephants talk to others miles away?",
      "options": [
-      "To make a warning sound",
-      "To cool down",
-      "To pick up smells"
+      "By stamping in code",
+      "By waving their ears",
+      "With sounds too low for us to hear"
      ],
      "answer": 2,
-     "why": "The tongue collects tiny scent particles and carries them to a sensor in the roof of the mouth. Because the tongue is forked, a snake can tell which side a smell is stronger on."
+     "why": "Their deep rumbles, called infrasound, travel far through the air and also through the ground. Elephants may even sense the vibrations with their feet."
     },
     {
-     "q": "🏛️ History: Which city hosted George Washington's first inauguration in 1789?",
+     "q": "🏛️ History: What was Ellis Island?",
      "options": [
-      "Boston",
-      "New York City",
-      "Washington, D.C."
+      "A pirate hideout",
+      "A station for people moving to America",
+      "A battlefield"
      ],
      "answer": 1,
-     "why": "New York was the capital when the new government began. The capital moved to Philadelphia in 1790 and then to Washington, D.C., in 1800. Washington himself never lived in the White House."
+     "why": "From 1892 to 1954, more than 12 million immigrants passed through the station in New York Harbor. Most were there only a few hours before starting their new lives."
     }
    ],
    "news": [
     {
-     "title": "🤝 Russia and Ukraine trade prisoners",
-     "date": "Dec 30",
-     "source": "PBS NewsHour",
-     "url": "https://pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
-     "text": "Russia and Ukraine, two neighboring countries at war, each sent home 350 captured soldiers on December 30. Russia's Defense Ministry said the United States and the United Arab Emirates helped arrange it. A ceasefire, which is a pause in fighting, was set to begin for 48 hours around New Year. Both countries kept attacking before it started.",
-     "why": "Swaps and pauses can help people even while a war goes on. They have not yet settled the big disagreements, and each side accused the other of breaking an earlier pause.",
-     "question": "Why might enemies agree to trade prisoners while they are still fighting?"
+     "title": "🖼️ A hidden painting turns up behind a portrait",
+     "date": "Dec 31",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+     "text": "A conservator, someone who repairs and protects art, was checking works at the Gilcrease Museum in Tulsa, Oklahoma. She found a second painting, showing Jesus on the cross, attached to the back of a portrait of Hernán Cortés, the Spanish conqueror of Mexico. It was nearly undamaged. The museum thinks restorers may have added it to strengthen the portrait.",
+     "why": "Careful repair work can reveal things nobody knew about. The hidden painting's artist is unknown, and its age, late 1700s to mid-1800s, is an estimate.",
+     "question": "If you found a hidden painting, what clues would you use to learn who made it?"
     },
     {
-     "title": "🎖️ New law boosts pay for injured veterans",
-     "date": "Dec 28",
-     "source": "PBS NewsHour",
-     "url": "https://www.pbs.org/newshour/nation/watch-trump-signs-law-boosting-compensation-for-medically-retired-veterans-with-combat-related-injuries",
-     "text": "President Trump signed a law on December 28 for veterans, people who served in the military, who retired early because of combat injuries. About 58,000 of them had to give up some retirement pay to receive disability pay; now they can get both. Some groups objected to a first plan that paid for it by cutting other veterans' benefits, so the Senate removed that part.",
-     "why": "A bill often changes before it becomes law, as lawmakers answer criticism about who pays for a new benefit.",
-     "question": "How should lawmakers decide where money for a new benefit comes from?"
+     "title": "🐼 A rare all-white panda grows up in the wild",
+     "date": "Dec 29",
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+     "text": "In a study published in December, researchers described seven years of watching an all-white male panda in China's Sichuan province. Hidden cameras that switch on when something moves captured him climbing, playing and walking through the forest. He is now about 9. His pink nose and eyes suggest albinism, a condition in which the body makes little coloring.",
+     "why": "It shows an unusual panda can survive to adulthood. Albinism is suspected but not proven, and scientists plan genetic tests on droppings.",
+     "question": "How might having no black patches make life harder for a panda?"
     },
     {
-     "title": "☀️ What is a sundial?",
+     "title": "💵 What is inflation?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Sundial",
-     "text": "A sundial tells time with a shadow. As the Sun seems to cross the sky, the shadow of a pointer moves over marked hours. Ancient Egyptians used shadow clocks about 3,500 years ago. In the Northern Hemisphere, the shadow moves in the direction we now call clockwise.",
-     "why": "That may be why clock hands turn the way they do.",
-     "question": "How would you tell time on a cloudy day without a clock?"
+     "url": "https://en.wikipedia.org/wiki/Inflation",
+     "text": "Inflation means that prices in general go up over time, so each dollar buys a little less. A movie ticket that cost about 2 dollars in the 1970s can cost more than 10 now. A little inflation is normal. A lot of it makes it hard for families to plan.",
+     "why": "It is one reason people want their savings and pay to grow too.",
+     "question": "If prices and your allowance both doubled, would you be richer?"
     }
    ],
    "quiz": [
     {
-     "q": "How many captured soldiers did each side send home on December 30?",
+     "q": "Where was the hidden painting found?",
      "options": [
-      "35",
-      "350",
-      "3,500"
+      "Under a museum floor",
+      "Attached to the back of a portrait",
+      "Inside an old picture frame shop"
      ],
      "answer": 1
     },
     {
-     "q": "What did the Senate remove from the bill before it passed?",
+     "q": "How did researchers keep track of the white panda?",
      "options": [
-      "The extra pay for injured veterans",
-      "A plan to pay for it by cutting other veterans' benefits",
-      "The help for caregivers"
+      "With a GPS collar",
+      "By following him on foot every day",
+      "With motion-activated cameras"
      ],
-     "answer": 1
+     "answer": 2
     },
     {
-     "q": "What does a sundial use to show time?",
+     "q": "What does inflation do to a dollar?",
      "options": [
-      "A shadow",
-      "Dripping water",
-      "Sand"
+      "It buys more",
+      "It becomes heavier",
+      "It buys less"
      ],
-     "answer": 0
+     "answer": 2
     }
    ]
   },
   "c": {
    "facts": [
     {
-     "q": "Why do helium and neon rarely react with other elements?",
+     "q": "Which statement about humans and chimpanzees is correct?",
      "options": [
-      "Their outer electron shells are full",
-      "They are too heavy",
-      "They are too cold"
+      "Humans evolved from modern chimps",
+      "They share a common ancestor",
+      "They are unrelated"
+     ],
+     "answer": 1,
+     "why": "The two lines split roughly 6 to 7 million years ago, and both have kept evolving since. Think of chimpanzees as distant cousins and not as grandparents."
+    },
+    {
+     "q": "How long did it take to prove Fermat's Last Theorem?",
+     "options": [
+      "More than 350 years",
+      "About a week",
+      "It has never been proved"
      ],
      "answer": 0,
-     "why": "Atoms often react by sharing or trading electrons to fill their outer shell. Noble gases are already full, so they have little reason to combine. That makes helium much safer in balloons than hydrogen."
+     "why": "Fermat wrote around 1637 that he had a proof too large for the margin of his book. Andrew Wiles finally published one in 1995, using math that did not exist in Fermat's time."
     },
     {
-     "q": "About how much would a teaspoon of neutron star weigh on Earth?",
+     "q": "🏛️ History: Whose X-ray image gave a key clue to the shape of DNA?",
      "options": [
-      "About one ton",
-      "Less than a feather",
-      "Billions of tons"
+      "Ada Lovelace's",
+      "Marie Curie's",
+      "Rosalind Franklin's"
      ],
      "answer": 2,
-     "why": "A neutron star packs more mass than the Sun into a ball about 12 miles wide. It forms when a massive star's core collapses and its protons and electrons are squeezed together into neutrons."
-    },
-    {
-     "q": "🏛️ History: Why do federal judges serve \"during good behaviour,\" usually for life?",
-     "options": [
-      "So courts save money",
-      "Because they are elected by judges",
-      "So they can rule without fear of losing their job"
-     ],
-     "answer": 2,
-     "why": "The framers wanted courts to be independent of voters' moods and politicians' pressure. A judge can still be removed if the House impeaches and the Senate convicts."
+     "why": "Photo 51 was made in her lab in 1952. It was shown to James Watson without her knowledge. She died in 1958, four years before Watson, Francis Crick and Maurice Wilkins received the Nobel Prize."
     }
    ],
    "news": [
     {
-     "title": "🧸 Squishy toys and a risky microwave trend",
-     "date": "Dec 23",
-     "source": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/smart-news/squishies-are-at-the-top-of-kids-christmas-lists-but-poison-control-logged-21007-potentially-dangerous-exposures-to-the-toys-in-2026-180990111/",
-     "text": "U.S. poison centers logged 21,007 squishy-toy exposures in 2026, up nearly 600 percent from the year before. An online trend urges children to microwave the soft toys, which can make them burst and spray hot gel. The Consumer Product Safety Commission, a federal safety agency, warned against it in August. The maker sued over one brand says its toys are safe when used as intended.",
-     "why": "A viral video can spread a risk quickly. The figures come from other news reports, and an exposure does not always mean a serious injury.",
-     "question": "Who should be responsible for stopping a dangerous online trend?"
+     "title": "✈️ New law aims to help pilots see nearby aircraft",
+     "date": "Dec 31",
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision",
+     "text": "President Trump signed an aviation safety law that passed the Senate unanimously and the House 413-9. It follows a 2025 collision near Washington between a passenger jet and an Army helicopter that killed 67. Aircraft in crowded airspace near airports must carry ADS-B In, which shows pilots nearby traffic. Airlines have until the end of 2031. Military aircraft on high-security missions may avoid broadcasting their location.",
+     "why": "Investigators' findings became law. Victims' families largely welcome it, but one warned that slow agencies and special interests could delay or weaken the changes.",
+     "question": "Why might lawmakers give airlines several years to add new safety equipment?"
     },
     {
-     "title": "🐦 A 1953 shipwreck is oiling seabirds",
-     "date": "Dec 29",
-     "source": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/smart-news/more-than-500-oil-covered-birds-have-been-rescued-in-california-a-1953-shipwreck-near-san-francisco-is-to-blame-180990112/",
-     "text": "By December 28, rescuers in California had taken in 555 oiled birds. The oil matches samples from the S.S. Jacob Luckenbach, a steamship that sank near San Francisco in 1953. Storms and high tides from a strong El Niño, a Pacific warming pattern that shifts weather, likely moved the wreck. A 2002 salvage removed some oil and sealed the rest inside.",
-     "why": "Old wrecks can harm wildlife for decades. The link to storms is likely rather than proven, and the article does not say whether the leak has stopped.",
-     "question": "Is it worth paying to remove all the oil from old wrecks?"
+     "title": "🌎 U.S. tells Congress about airstrikes in Cuba",
+     "date": "Dec 30",
+     "source": "PBS NewsHour (AP)",
+     "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress",
+     "text": "President Trump formally told Congress about U.S. airstrikes on a naval shipyard in Havana, capital of Cuba, an island about 90 miles from Florida. He called them limited and planned to reduce civilian harm, and cited his duty to protect Americans. He said Secretary of State Marco Rubio is in contact with Cuba. Some Cuban Americans in Miami celebrated, while the strikes have also drawn criticism.",
+     "why": "Military action affects how nations deal with each other, and Congress is meant to be told. The U.S. terms and casualty counts were not given.",
+     "question": "What should Congress know before or after a president orders military action?"
     },
     {
-     "title": "♟️ What is game theory?",
+     "title": "🎲 What is entropy?",
      "date": "Explainer",
      "source": "Learn more: Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Game_theory",
-     "text": "Game theory studies choices whose results depend on what others choose. In the Prisoner's Dilemma, two people each do better by betraying the other, yet both end up worse off than if they had cooperated. In repeated games, cooperation often wins, because people remember.",
-     "why": "It is used to study auctions, arms races, sports and even animal behavior.",
-     "question": "When have you cooperated with someone because you knew you would meet again?"
+     "url": "https://en.wikipedia.org/wiki/Entropy",
+     "text": "Entropy measures how many ways the parts of a system can be arranged. A shuffled deck has far more possible orders than a sorted one, so mixing happens on its own and sorting does not. The second law of thermodynamics says that the total entropy of an isolated system never tends to decrease.",
+     "why": "It explains why heat flows from hot to cold and why no engine can be perfectly efficient.",
+     "question": "A refrigerator makes things colder inside. Where does the entropy go?"
     }
    ],
    "quiz": [
     {
-     "q": "What can happen when a squishy toy is microwaved?",
+     "q": "What does ADS-B In do?",
      "options": [
-      "It becomes safer to squeeze",
-      "It can burst and spray hot gel",
-      "It turns into hard plastic"
+      "Records cockpit conversations",
+      "Shows pilots where nearby aircraft are",
+      "Steers the plane automatically"
      ],
      "answer": 1
     },
     {
-     "q": "Where did the oil on the birds come from?",
+     "q": "Who did the president formally notify about the strikes?",
      "options": [
-      "A new offshore drilling rig",
-      "A truck spill on a highway",
-      "A ship that sank in 1953"
+      "State governors",
+      "Congress",
+      "The Supreme Court"
      ],
-     "answer": 2
+     "answer": 1
     },
     {
-     "q": "What often makes cooperation more likely?",
+     "q": "Why does a shuffled deck not sort itself?",
      "options": [
-      "Playing once",
-      "Playing in silence",
-      "Playing repeatedly"
+      "Shuffling adds new cards",
+      "Mixed orders are far more numerous",
+      "Cards are too light"
      ],
-     "answer": 2
+     "answer": 1
     }
    ]
   }
